@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0}html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden}
+.L{position:absolute;inset:0}.L img{width:1920px;height:1080px;display:block}
+#fx{position:absolute;inset:0;width:1920px;height:1080px;z-index:900;pointer-events:none}
+</style></head><body><div id="stage">
+<div class="L" id="A"><img id="ia"></div><div class="L" id="B"><img id="ib"></div>
+<canvas id="fx" width="1920" height="1080"></canvas></div>
+<script src="../engine.js"></script>
+<script>
+// compose(kind, p, seed, srcA, srcB, tone): the engine's own masks over two finished frames
+window.compose = async function(kind, p, seed, a, b, tone){
+  const ia=$("ia"), ib=$("ib"); ia.src=a; ib.src=b; await Promise.all([ia.decode(), ib.decode()]);
+  const el=$("B"); let m;
+  if(kind==="ink") m=maskInk(p,seed); else if(kind==="crt") m=maskCrt(p,seed); else if(kind==="flock") m=maskFlock(p,seed); else m=maskEngrave(p,seed);
+  await applyMask(el, m.mask);
+  el.style.filter = kind==="crt" ? `brightness(${1+0.6*Math.sin(p*Math.PI)})` : "none";
+  const ctx=$("fx").getContext("2d"); ctx.clearRect(0,0,W,H); drawFx(ctx, kind, m, p, tone||"#888");
+  await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+};
+</script></body></html>

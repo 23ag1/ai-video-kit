@@ -1,0 +1,16 @@
+[
+ [
+  "img",
+  "intro2026",
+  "J08_vapes_pile",
+  "pile of bright neon pink, lime and electric blue disposable vapes, silver rings and a cracked phone on black velvet, top-down flash, candid amateur snapshot with harsh direct on-camera flash at night, slightly crooked framing, unbranded, no logos, no text, everyone clearly adult",
+  768,
+  1344,
+  707,
+  {
+   "lora": 0.65,
+   "sampler": "res_multistep",
+   "scheduler": "simple"
+  }
+ ]
+]

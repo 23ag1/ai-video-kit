@@ -1,0 +1,187 @@
+[
+ {
+  "file": "files/studies/studies.md",
+  "source": "~/films/one-drop/studies/studies.md",
+  "what": "Разбор музейных свитков: что берём из каждого (пустота 60%, 3 тона, водопад — полоска бумаги)"
+ },
+ {
+  "file": "files/studies/decisions.md",
+  "source": "~/films/one-drop/studies/decisions.md",
+  "what": "Решения по физике, композиции, пустоте, цвету для «One Drop»"
+ },
+ {
+  "file": "files/murmuration/README.md",
+  "source": "~/films/one-drop/assets/…/murmuration/README.md",
+  "what": "README murmuration: чистая функция от t, рендер двумя половинами"
+ },
+ {
+  "file": "files/murmuration/film.html",
+  "source": "~/films/one-drop/assets/…/murmuration/film.html",
+  "what": "Весь фильм одной страницей: кадр = функция t, ASCII-птицы, FILM.renderFrame"
+ },
+ {
+  "file": "files/murmuration/render.mjs",
+  "source": "~/films/one-drop/assets/…/murmuration/render.mjs",
+  "what": "Playwright + ffmpeg через pipe, режимы stills/film/cues"
+ },
+ {
+  "file": "files/murmuration/sound.py",
+  "source": "~/films/one-drop/assets/…/murmuration/sound.py",
+  "what": "Синтез звука из cues.json (размер стаи, взмахи, посадки)"
+ },
+ {
+  "file": "files/murmuration/cues.json",
+  "source": "~/films/one-drop/assets/…/murmuration/cues.json",
+  "what": "Cues для звука (экспорт из страницы)"
+ },
+ {
+  "file": "files/painting/shaders/common.glsl",
+  "source": "~/films/one-drop/painting/shaders/common.glsl",
+  "what": "Общие функции шейдеров"
+ },
+ {
+  "file": "files/painting/shaders/ink.frag",
+  "source": "~/films/one-drop/painting/shaders/ink.frag",
+  "what": "Композит туши"
+ },
+ {
+  "file": "files/painting/shaders/relief.frag",
+  "source": "~/films/one-drop/painting/shaders/relief.frag",
+  "what": "Рельеф бумаги и косой свет"
+ },
+ {
+  "file": "files/painting/shaders/view.frag",
+  "source": "~/films/one-drop/painting/shaders/view.frag",
+  "what": "Финальный проход вида"
+ },
+ {
+  "file": "files/painting/shaders/hpass.frag",
+  "source": "~/films/one-drop/painting/shaders/hpass.frag",
+  "what": "Проход высоты"
+ },
+ {
+  "file": "files/painting/shaders/birds/bird.frag",
+  "source": "~/films/one-drop/painting/shaders/birds/bird.frag",
+  "what": "Птицы-мазки (инстансинг)"
+ },
+ {
+  "file": "files/painting/shaders/sim/adv.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/adv.frag",
+  "what": "Симуляция: адвекция"
+ },
+ {
+  "file": "files/painting/shaders/sim/dep.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/dep.frag",
+  "what": "Симуляция: осаждение пигмента"
+ },
+ {
+  "file": "files/painting/shaders/sim/div.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/div.frag",
+  "what": "Симуляция: дивергенция"
+ },
+ {
+  "file": "files/painting/shaders/sim/fib.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/fib.frag",
+  "what": "Симуляция: поле волокон бумаги"
+ },
+ {
+  "file": "files/painting/shaders/sim/jac.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/jac.frag",
+  "what": "Симуляция: Якоби для давления"
+ },
+ {
+  "file": "files/painting/shaders/sim/proj.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/proj.frag",
+  "what": "Симуляция: проекция"
+ },
+ {
+  "file": "files/painting/shaders/sim/src.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/src.frag",
+  "what": "Симуляция: источники (капля, кольцо)"
+ },
+ {
+  "file": "files/painting/shaders/sim/wick.frag",
+  "source": "~/films/one-drop/painting/shaders/sim/wick.frag",
+  "what": "Симуляция: капиллярное впитывание вдоль волокон"
+ },
+ {
+  "file": "files/painting/src/sim.js",
+  "source": "~/films/one-drop/painting/src/sim.js",
+  "what": "GPU-симуляция туши на мокрой бумаге, фикс. шаг 1/60"
+ },
+ {
+  "file": "files/painting/src/schedule.js",
+  "source": "~/films/one-drop/painting/src/schedule.js",
+  "what": "«Партитура» первого движения: что делает рисующий и когда"
+ },
+ {
+  "file": "files/painting/src/main.js",
+  "source": "~/films/one-drop/painting/src/main.js",
+  "what": "Главный цикл сцены"
+ },
+ {
+  "file": "files/painting/src/ridges.js",
+  "source": "~/films/one-drop/painting/src/ridges.js",
+  "what": "Хребты из фронтов туши"
+ },
+ {
+  "file": "files/painting/src/birds.js",
+  "source": "~/films/one-drop/painting/src/birds.js",
+  "what": "Стая-мазки"
+ },
+ {
+  "file": "files/painting/tools/render.mjs",
+  "source": "~/films/one-drop/painting/tools/render.mjs",
+  "what": "Рендер одного кадра headless"
+ },
+ {
+  "file": "files/film/engine.js",
+  "source": "~/films/one-drop/film/engine.js",
+  "what": "Общий движок глав: renderAsync(t), seeded hash, без таймеров и CSS-анимаций"
+ },
+ {
+  "file": "files/film/render.mjs",
+  "source": "~/films/one-drop/film/render.mjs",
+  "what": "Рендер страницы главы: stills/seq"
+ },
+ {
+  "file": "files/film/asm/render-chapter.mjs",
+  "source": "~/films/one-drop/film/asm/render-chapter.mjs",
+  "what": "Рендер главы в out/frames/chN"
+ },
+ {
+  "file": "files/film/asm/trans.html",
+  "source": "~/films/one-drop/film/asm/trans.html",
+  "what": "Страница переходов"
+ },
+ {
+  "file": "files/sound/mix.py",
+  "source": "~/films/one-drop/sound/mix.py",
+  "what": "Микшер по cues: типы звуков, LUFS -16, TP -1"
+ },
+ {
+  "file": "files/sound/synth.py",
+  "source": "~/films/one-drop/sound/synth.py",
+  "what": "Процедурный фоли/SFX на numpy/scipy, детерминированный (seed)"
+ },
+ {
+  "file": "files/sound/render_sfx.py",
+  "source": "~/films/one-drop/sound/render_sfx.py",
+  "what": "Рендер эффектов"
+ },
+ {
+  "file": "files/sound/sfx_qc.json",
+  "source": "~/films/one-drop/sound/sfx_qc.json",
+  "what": "QC звуков (пики, спектр)"
+ },
+ {
+  "file": "files/sound/SOURCES.json",
+  "source": "~/films/one-drop/sound/music/SOURCES.json",
+  "what": "Кандидаты фоновой музыки (Mixkit, свободная лицензия), не в финале"
+ },
+ {
+  "file": "files/murmuration-BRIEF-mac.md",
+  "source": "~/films/one-drop/assets/BRIEF-mac.md",
+  "what": "Бриф второй попытки после «пустовато» (адреса сервера убраны)"
+ }
+]

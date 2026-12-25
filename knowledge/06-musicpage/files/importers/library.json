@@ -1,0 +1,13 @@
+[
+ {"type":"lut","name":"lut:fuji-flog-bt709","file":"library/xt3.cube","license":"FUJIFILM sample (via JakubOchnik/Cube-LUT-Loader test data) - test only"},
+ {"type":"lut","name":"lut:lut17","file":"library/lut17.cube","license":"keijiro/CubeLutTest sample - test only"},
+ {"type":"shadertoy","name":"fx:vhs","file":"library/vhs.shadertoy.glsl","license":"CC0 (own)"},
+ {"type":"shadertoy","name":"fx:chromaglitch","file":"library/chromaglitch.shadertoy.glsl","license":"CC0 (own)"},
+ {"type":"isf","name":"fx:badtv","file":"library/badtv.fs","license":"MIT (VIDVOX, header in file)"},
+ {"type":"gl-transition","name":"CrossWarp","file":"library/crosswarp.glsl","license":"MIT"},
+ {"type":"gl-transition","name":"GlitchMemories","file":"library/glitchmemories.glsl","license":"MIT"},
+ {"type":"gl-transition","name":"GlitchDisplace","file":"library/glitchdisplace.glsl","license":"MIT"},
+ {"type":"lottie","name":"lottie:starfish","file":"library/l_starfish.json","license":"airbnb/lottie-web test animation, repo MIT, animation author unverified - test only"}
+,
+ {"type":"isf","name":"isf:mix-transition","file":"library/isf_mix.fs","license":"MIT (msfeldstein/interactive-shader-format-js tests/assets)"}
+]

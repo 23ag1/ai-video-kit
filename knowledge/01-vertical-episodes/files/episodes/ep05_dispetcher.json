@@ -1,0 +1,218 @@
+{
+  "id": "ep05_dispetcher",
+  "title": "Ночная смена на 14-м",
+  "style_suffix": "shot on expired 35mm film with a direct on-camera flash at night, harsh light falloff into pure black, deep crushed shadows, sickly green and amber colour cast, heavy film grain, damp peeling late-soviet interior, chipped paint, cold humid air, police evidence photograph, unglamorous, deteriorated, nobody present, no people, no faces, no bodies",
+  "seed": 5507,
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 2.6,
+      "type": "text",
+      "text": "Лифт вызвали\nс четырнадцатого этажа.\n\nВ доме\nтринадцать этажей.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.4,
+      "type": "image",
+      "move": "in",
+      "prompt": "night dispatcher room in a housing office, a wall of small indicator lamps, one lit amber, worn desk with a cold mug and a rotary phone, dim green paint, nobody at the desk, deserted",
+      "vo": "Зоя Панкратова работала ночным диспетчером. || Двенадцать лет."
+    },
+    {
+      "n": 3,
+      "dur": 2.6,
+      "type": "image",
+      "move": "left",
+      "prompt": "close view of an old lift call panel in a dispatcher room, mechanical floor counter frozen between numbers, worn buttons, harsh flash from close range, nobody, no hands",
+      "vo": "Её работа — следить за вызовами лифтов в четырёх домах."
+    },
+    {
+      "n": 4,
+      "dur": 2.6,
+      "type": "image",
+      "move": "out",
+      "prompt": "closed hardbound ledger lying face down on a dispatcher desk under a lamp, blank cover, no writing anywhere, a cold mug and a pencil beside it, nobody at the desk, deserted",
+      "vo": "Ночью восьмого декабря панель показала вызов."
+    },
+    {
+      "n": 5,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 6,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "lift lobby of a soviet apartment tower at night, scuffed steel doors closed, floor indicator above showing a dark gap between numbers, flickering ceiling tube, deserted, nobody waiting",
+      "vo": "Дом на Тепличной, семь. || Тринадцать этажей и технический."
+    },
+    {
+      "n": 7,
+      "dur": 2.6,
+      "type": "image",
+      "move": "right",
+      "prompt": "narrow technical floor corridor above the top storey, exposed lift machinery, thick cables through a hatch, bare bulb in a cage, oil stains on concrete, deserted, nobody",
+      "vo": "Панель показывала четырнадцатый. || Такой кнопки в лифте нет."
+    },
+    {
+      "n": 8,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "lift car interior at night seen from the open doorway, scratched steel walls, button panel with the top button missing and a blank hole in its place, dim yellow light, empty car, nobody inside",
+      "vo": "Зоя подняла кабину. || Кабина встала между этажами."
+    },
+    {
+      "n": 9,
+      "dur": 2.8,
+      "type": "image",
+      "move": "down",
+      "prompt": "view straight down a lift shaft at night, greasy guide rails vanishing into black, counterweight halfway, water stains on brick, one work lamp far below, nobody in the shaft",
+      "vo": "В шахте слышали шаги. || Сверху вниз, ровно, без остановок."
+    },
+    {
+      "n": 10,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 11,
+      "dur": 2.6,
+      "type": "image",
+      "move": "out",
+      "prompt": "empty lift lobby at dawn, doors standing wide open, floor indicator dark, dusty light through a stairwell window, a single glove dropped on the tiles, deserted, nobody",
+      "vo": "К утру вызов погас сам. || Кабина стояла на первом."
+    },
+    {
+      "n": 12,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "dispatcher desk in the morning, chair pushed back from it, a headset lying on a closed blank ledger, cold mug with a dull film, wall of indicator lamps all dark, nobody at the desk, deserted room",
+      "vo": "Зою нашли утром за столом. || Смена была закрыта по правилам."
+    },
+    {
+      "n": 13,
+      "dur": 3.0,
+      "type": "image",
+      "move": "left",
+      "prompt": "close view of a mechanical floor counter on a dispatcher panel, the digits stopped at fourteen, dust on the glass, harsh flash reflection, deep black around, nobody, no hands",
+      "vo": "Счётчик этажей остановился на четырнадцати. || Механический, без питания."
+    },
+    {
+      "n": 14,
+      "dur": 3.2,
+      "type": "text",
+      "text": "Панель списали\nв девяносто восьмом.\n\nСчётчик\nтак и не сдвинули.",
+      "vo": ""
+    }
+  ]
+}

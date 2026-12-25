@@ -1,0 +1,222 @@
+[
+ {
+  "file": "files/cygnus-x1/CLAUDE.md",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/CLAUDE.md",
+  "what": "Описание проекта: стек, поток данных, вид v3, запуск, конвенции"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/common.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/common.glsl",
+  "what": "Шейдер cygnus-x1: common (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/disk.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/disk.glsl",
+  "what": "Шейдер cygnus-x1: disk (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/down.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/down.glsl",
+  "what": "Шейдер cygnus-x1: down (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/present.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/present.glsl",
+  "what": "Шейдер cygnus-x1: present (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/sky.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/sky.glsl",
+  "what": "Шейдер cygnus-x1: sky (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/star.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/star.glsl",
+  "what": "Шейдер cygnus-x1: star (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/stream.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/stream.glsl",
+  "what": "Шейдер cygnus-x1: stream (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/trace.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/trace.glsl",
+  "what": "Шейдер cygnus-x1: trace (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/glsl/up.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/up.glsl",
+  "what": "Шейдер cygnus-x1: up (трассировка фотонов, диск, звезда, поток, небо, bloom)"
+ },
+ {
+  "file": "files/cygnus-x1/gpu.js",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/gpu.js",
+  "what": "JS cygnus-x1: gpu"
+ },
+ {
+  "file": "files/cygnus-x1/main.js",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/main.js",
+  "what": "JS cygnus-x1: main"
+ },
+ {
+  "file": "files/cygnus-x1/render.js",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/render.js",
+  "what": "JS cygnus-x1: render"
+ },
+ {
+  "file": "files/cygnus-x1/scene.js",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/scene.js",
+  "what": "JS cygnus-x1: scene"
+ },
+ {
+  "file": "files/cygnus-x1/viewer.js",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/viewer.js",
+  "what": "JS cygnus-x1: viewer"
+ },
+ {
+  "file": "files/cygnus-x1/seam_check.sh",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/seam_check.sh",
+  "what": "Проверка шва петли (кадр 0 и 300 должны совпасть)"
+ },
+ {
+  "file": "files/cygnus-x1/serve.py",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/serve.py",
+  "what": "Локальный сервер 127.0.0.1 + сохранение PNG"
+ },
+ {
+  "file": "files/cygnus-x1/index.html",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/index.html",
+  "what": "Страница рендера"
+ },
+ {
+  "file": "files/dirty-storm/CLAUDE.md",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/CLAUDE.md",
+  "what": "Описание проекта: стек, поток данных, ключевые файлы, запуск петли"
+ },
+ {
+  "file": "files/dirty-storm/glsl/ash.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/ash.glsl",
+  "what": "Шейдер dirty-storm: ash"
+ },
+ {
+  "file": "files/dirty-storm/glsl/bake.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/bake.glsl",
+  "what": "Шейдер dirty-storm: bake"
+ },
+ {
+  "file": "files/dirty-storm/glsl/carve.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/carve.glsl",
+  "what": "Шейдер dirty-storm: carve"
+ },
+ {
+  "file": "files/dirty-storm/glsl/clouds.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/clouds.glsl",
+  "what": "Шейдер dirty-storm: clouds"
+ },
+ {
+  "file": "files/dirty-storm/glsl/common.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/common.glsl",
+  "what": "Шейдер dirty-storm: common"
+ },
+ {
+  "file": "files/dirty-storm/glsl/ground.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/ground.glsl",
+  "what": "Шейдер dirty-storm: ground"
+ },
+ {
+  "file": "files/dirty-storm/glsl/lava.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/lava.glsl",
+  "what": "Шейдер dirty-storm: lava"
+ },
+ {
+  "file": "files/dirty-storm/glsl/plume.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/plume.glsl",
+  "what": "Шейдер dirty-storm: plume"
+ },
+ {
+  "file": "files/dirty-storm/glsl/post.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/post.glsl",
+  "what": "Шейдер dirty-storm: post"
+ },
+ {
+  "file": "files/dirty-storm/glsl/scene.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/scene.glsl",
+  "what": "Шейдер dirty-storm: scene"
+ },
+ {
+  "file": "files/dirty-storm/glsl/shadow.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/shadow.glsl",
+  "what": "Шейдер dirty-storm: shadow"
+ },
+ {
+  "file": "files/dirty-storm/glsl/sky.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/sky.glsl",
+  "what": "Шейдер dirty-storm: sky"
+ },
+ {
+  "file": "files/dirty-storm/glsl/terrain.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/terrain.glsl",
+  "what": "Шейдер dirty-storm: terrain"
+ },
+ {
+  "file": "files/dirty-storm/glsl/vol.glsl",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/vol.glsl",
+  "what": "Шейдер dirty-storm: vol"
+ },
+ {
+  "file": "files/dirty-storm/axes.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/axes.js",
+  "what": "JS dirty-storm: axes"
+ },
+ {
+  "file": "files/dirty-storm/gpu.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/gpu.js",
+  "what": "JS dirty-storm: gpu"
+ },
+ {
+  "file": "files/dirty-storm/main.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/main.js",
+  "what": "JS dirty-storm: main"
+ },
+ {
+  "file": "files/dirty-storm/plume.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/plume.js",
+  "what": "JS dirty-storm: plume"
+ },
+ {
+  "file": "files/dirty-storm/render.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/render.js",
+  "what": "JS dirty-storm: render"
+ },
+ {
+  "file": "files/dirty-storm/viewer.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/viewer.js",
+  "what": "JS dirty-storm: viewer"
+ },
+ {
+  "file": "files/dirty-storm/world.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/world.js",
+  "what": "JS dirty-storm: world"
+ },
+ {
+  "file": "files/dirty-storm/world-anim.js",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/world-anim.js",
+  "what": "JS dirty-storm: world-anim"
+ },
+ {
+  "file": "files/dirty-storm/make_loop.sh",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/make_loop.sh",
+  "what": "Склейка бесшовной петли ffmpeg"
+ },
+ {
+  "file": "files/dirty-storm/serve.py",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/serve.py",
+  "what": "Локальный сервер + сохранение PNG"
+ },
+ {
+  "file": "files/dirty-storm/index.html",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/index.html",
+  "what": "Страница рендера"
+ }
+]

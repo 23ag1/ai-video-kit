@@ -1,0 +1,23 @@
+[
+  {
+    "file": "examples/01-vertical-episodes/ep01-07-obzor-listom.jpg",
+    "project": "01-vertical-episodes",
+    "what": "Лист 4×2 с кадрами из всех 7 эпизодов (ep01 sestra, ep02–04 «Ольховая», ep05 «Диспетчер», ep06–07 «Котельная»); восьмая ячейка — второй кадр ep02. Лиц нет.",
+    "made_with": "Статичные ИИ-кадры Z-Image Turbo (draw-things-cli), озвучка ESpeech-TTS-1 (F5), монтаж ffmpeg: zoompan, зерно, аналоговый грейд, синтезированная атмосфера; видео-модели не используются",
+    "source": "~/Desktop/Проекты/tools/files/ep0{1..7}_*.mp4 (ep01_sestra, ep02_olhovaya_p1, ep03_olhovaya_p2, ep04_olhovaya_p3, ep05_dispetcher, ep06_kotelnaya_p1, ep07_kotelnaya_p2)"
+  },
+  {
+    "file": "examples/01-vertical-episodes/ep02-olhovaya-5s.mp4",
+    "project": "01-vertical-episodes",
+    "what": "Отрывок 5 с без звука из ep02 «Ольховая», ч.1 (магнитофон, медленный наезд камеры), исходный звук вырезан",
+    "made_with": "Статичные ИИ-кадры Z-Image Turbo (draw-things-cli), озвучка ESpeech-TTS-1 (F5), монтаж ffmpeg: zoompan, зерно, аналоговый грейд, синтезированная атмосфера; видео-модели не используются",
+    "source": "~/Desktop/Проекты/tools/files/ep02_olhovaya_p1.mp4 (13,5–18,5 с)"
+  },
+  {
+    "file": "examples/01-vertical-episodes/ep06-kotelnaya-5s.mp4",
+    "project": "01-vertical-episodes",
+    "what": "Отрывок 5 с без звука из ep06 «Котельная на Заречной», ч.1 (котёл с цепью и замком)",
+    "made_with": "Статичные ИИ-кадры Z-Image Turbo (draw-things-cli), озвучка ESpeech-TTS-1 (F5), монтаж ffmpeg: zoompan, зерно, аналоговый грейд, синтезированная атмосфера; видео-модели не используются",
+    "source": "~/Desktop/Проекты/tools/files/ep06_kotelnaya_p1.mp4 (13,5–18,5 с)"
+  }
+]

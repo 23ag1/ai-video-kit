@@ -1,0 +1,206 @@
+{
+ "license": "Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree) - commercial use OK, no attribution required (credit anyway recommended)",
+ "status": "NOT in the default score (coordinator decision: foley-first, synthesized bed). Optional via cues.json music:{id,start}. Never auditioned by ear - numbers/spectrograms only.",
+ "tracks": [
+  {
+   "id": 18,
+   "title": "Singing Bowl Meditation",
+   "artist": "Ahjay Stelino",
+   "url": "https://assets.mixkit.co/music/18/18.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/18.mp3",
+   "analysis": {
+    "dur": 131.63,
+    "rms_db_mean": -18.51,
+    "rms_range": 25.3,
+    "centroid_hz": 578.6,
+    "onsets_per_s": 0.96,
+    "bpm": 52.73,
+    "pulse_conf": 0.27,
+    "first5s_db": -23.7,
+    "last5s_db": -71.83
+   },
+   "note": "ALT 1 (best of the lot, optional): sparse sustained bowls, lowest pulse (0.27), centroid ~580 Hz; use excerpt start=90s. Still a 'meditation' track - not used in the default score."
+  },
+  {
+   "id": 148,
+   "title": "Forest Mist Whispers",
+   "artist": "Alejandro Magaña (A. M.)",
+   "url": "https://assets.mixkit.co/music/148/148.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/148.mp3",
+   "analysis": {
+    "dur": 150.94,
+    "rms_db_mean": -18.38,
+    "rms_range": 29.31,
+    "centroid_hz": 1628.84,
+    "onsets_per_s": 0.67,
+    "bpm": 112.35,
+    "pulse_conf": 0.68,
+    "first5s_db": -35.16,
+    "last5s_db": -57.03
+   },
+   "note": "ALT 2: soft textural ambient, fades in from silence, lowest onset density (0.67/s); mid-bright centroid 1.6 kHz"
+  },
+  {
+   "id": 168,
+   "title": "Staring at the Night Sky",
+   "artist": "Alejandro Magaña (A. M.)",
+   "url": "https://assets.mixkit.co/music/168/168.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/168.mp3",
+   "analysis": {
+    "dur": 142.03,
+    "rms_db_mean": -16.0,
+    "rms_range": 40.6,
+    "centroid_hz": 1092.27,
+    "onsets_per_s": 1.27,
+    "bpm": 117.45,
+    "pulse_conf": 0.58,
+    "first5s_db": -19.88,
+    "last5s_db": -80.43
+   },
+   "note": "ALT 3: piano+pad, low centroid, natural fade-out at ~129 s (use start=102); key centre C#/F# - clashes with A-based drone/plucks"
+  },
+  {
+   "id": 22,
+   "title": "Piano Reflections",
+   "artist": "Ahjay Stelino",
+   "url": "https://assets.mixkit.co/music/22/22.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/22.mp3",
+   "analysis": {
+    "dur": 198.86,
+    "rms_db_mean": -13.58,
+    "rms_range": 6.88,
+    "centroid_hz": 692.53,
+    "onsets_per_s": 1.06,
+    "bpm": 60.09,
+    "pulse_conf": 0.6,
+    "first5s_db": -15.27,
+    "last5s_db": -20.84
+   },
+   "note": "not shortlisted"
+  },
+  {
+   "id": 114,
+   "title": "Kodama Night Town",
+   "artist": "Alejandro Magaña (A. M.)",
+   "url": "https://assets.mixkit.co/music/114/114.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/114.mp3",
+   "analysis": {
+    "dur": 184.75,
+    "rms_db_mean": -13.06,
+    "rms_range": 29.17,
+    "centroid_hz": 1462.53,
+    "onsets_per_s": 1.25,
+    "bpm": 69.84,
+    "pulse_conf": 0.48,
+    "first5s_db": -48.7,
+    "last5s_db": -48.25
+   },
+   "note": "not shortlisted"
+  },
+  {
+   "id": 109,
+   "title": "Deep Meditation",
+   "artist": "Alejandro Magaña (A. M.)",
+   "url": "https://assets.mixkit.co/music/109/109.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/109.mp3",
+   "analysis": {
+    "dur": 146.95,
+    "rms_db_mean": -15.61,
+    "rms_range": 12.07,
+    "centroid_hz": 2116.66,
+    "onsets_per_s": 1.65,
+    "bpm": 69.84,
+    "pulse_conf": 0.88,
+    "first5s_db": -18.86,
+    "last5s_db": -70.85
+   },
+   "note": "not shortlisted"
+  },
+  {
+   "id": 184,
+   "title": "Vastness",
+   "artist": "Andrew Ev",
+   "url": "https://assets.mixkit.co/music/184/184.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/184.mp3",
+   "analysis": {
+    "dur": 229.82,
+    "rms_db_mean": -11.36,
+    "rms_range": 6.46,
+    "centroid_hz": 450.4,
+    "onsets_per_s": 0.84,
+    "bpm": 58.73,
+    "pulse_conf": 0.82,
+    "first5s_db": -10.6,
+    "last5s_db": -21.47
+   },
+   "note": "not shortlisted"
+  },
+  {
+   "id": 169,
+   "title": "Zanarkand Forest",
+   "artist": "Alejandro Magaña (A. M.)",
+   "url": "https://assets.mixkit.co/music/169/169.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/169.mp3",
+   "analysis": {
+    "dur": 113.48,
+    "rms_db_mean": -15.09,
+    "rms_range": 19.35,
+    "centroid_hz": 1390.61,
+    "onsets_per_s": 1.13,
+    "bpm": 57.42,
+    "pulse_conf": 0.44,
+    "first5s_db": -10.37,
+    "last5s_db": -69.79
+   },
+   "note": "not shortlisted"
+  },
+  {
+   "id": 863,
+   "title": "A Decade in Beijing",
+   "artist": "(Mixkit; asian tag)",
+   "url": "https://assets.mixkit.co/music/863/863.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/863.mp3",
+   "analysis": {
+    "dur": 116.67,
+    "rms_db_mean": -18.32,
+    "rms_range": 34.87,
+    "centroid_hz": 2235.27,
+    "onsets_per_s": 2.24,
+    "bpm": 89.1,
+    "pulse_conf": 0.84,
+    "first5s_db": -32.22,
+    "last5s_db": -80.65
+   },
+   "note": "rejected: 'asian' tag, 89 bpm pulse 0.84, centroid 2.2 kHz - pastiche"
+  },
+  {
+   "id": 1128,
+   "title": "Asian Clown",
+   "artist": "Michael Ramir C.",
+   "url": "https://assets.mixkit.co/music/1128/1128.mp3",
+   "page_hint": "https://mixkit.co/free-stock-music/ (genre pages: ambient, meditation, asian, piano, cinematic)",
+   "local": "music/cand/1128.mp3",
+   "analysis": {
+    "dur": 110.4,
+    "rms_db_mean": -28.64,
+    "rms_range": 109.72,
+    "centroid_hz": 2802.91,
+    "onsets_per_s": 1.66,
+    "bpm": 66.26,
+    "pulse_conf": 0.64,
+    "first5s_db": -24.34,
+    "last5s_db": -120.0
+   },
+   "note": "rejected: 'asian' tag, wide dynamic gaps, bright, pastiche"
+  }
+ ]
+}

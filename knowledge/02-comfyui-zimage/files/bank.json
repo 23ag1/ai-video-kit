@@ -1,0 +1,910 @@
+{
+ "version": 1,
+ "notes": "Z-Image Turbo: 8 steps res_multistep/simple, CFG 1. Realism presets use FaceDetailer + Detail Daemon + grain. LoRA weights are starting points (0.5-0.95).",
+ "styles": {
+  "photo_day": {
+   "label": "Candid daylight photo",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "head and shoulders portrait of a young woman in a linen shirt on a sunlit city street, full head visible, looking at camera, natural skin texture, visible pores, slight smile, shallow depth of field, 50mm lens, soft afternoon light, realistic colors, photographic",
+   "negative": "",
+   "loras": [
+    [
+     "realism/dejpeg_detailed",
+     0.4
+    ],
+    [
+     "realism/skin_texture_zturbo_v4.5",
+     0.25
+    ],
+    [
+     "realism/grainscape_ultrareal",
+     0.15
+    ]
+   ],
+   "width": 1152,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.35,
+   "grain": 0.05,
+   "detail": 0.12
+  },
+  "photo_night_flash": {
+   "label": "Night flash snapshot",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "amateur flash photo at night, head and shoulders shot of a young woman in a black dress on a city street, full head visible, harsh direct flash, dark background with neon bokeh, candid party snapshot, realistic skin",
+   "negative": "",
+   "loras": [
+    [
+     "realism/amateur_photography_zit_v1",
+     0.7
+    ],
+    [
+     "realism/35mm_photo_zit_v0.2",
+     0.35
+    ]
+   ],
+   "width": 1152,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.3,
+   "grain": 0.14,
+   "detail": 0.12
+  },
+  "photo_film": {
+   "label": "2000s film photo",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "2000s point and shoot film photo, head and shoulders portrait of a young woman on a balcony, full head visible, overcast daylight, kodak gold colors, soft grain, slight halation, nostalgic amateur photography, realistic skin texture",
+   "negative": "",
+   "loras": [
+    [
+     "realism/2000s_analog_core_zit_v1",
+     0.65
+    ],
+    [
+     "realism/sunbleached_photograph",
+     0.35
+    ]
+   ],
+   "width": 1152,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.35,
+   "grain": 0.12,
+   "detail": 0.12
+  },
+  "photo_editorial": {
+   "label": "Editorial portrait",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "editorial studio portrait of a young woman, beauty dish lighting, dark grey seamless background, sharp focus on eyes, detailed skin with freckles, fashion magazine photography, 85mm lens, high dynamic range",
+   "negative": "",
+   "loras": [
+    [
+     "realism/professional_photographer_zit_v1",
+     0.45
+    ],
+    [
+     "realism/dejpeg_detailed",
+     0.25
+    ],
+    [
+     "realism/skin_texture_zturbo_v4.5",
+     0.35
+    ]
+   ],
+   "width": 1024,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.3,
+   "upscale": 0.5,
+   "upscale_model": "4x_ultrasharp.pth",
+   "detail": 0.15
+  },
+  "photo_flash_amateur": {
+   "label": "Amateur mirror selfie",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "amateur mirror selfie in a small bedroom, phone flash, young woman in an oversized t-shirt, full head visible, messy hair, visible skin texture and minor imperfections, candid, slightly tilted composition, realistic smartphone photo",
+   "negative": "",
+   "loras": [
+    [
+     "realism/aesthetic_amateur_photo",
+     0.6
+    ],
+    [
+     "realism/amateur_photography_zit_v1",
+     0.45
+    ],
+    [
+     "realism/skin_texture_zturbo_v4.5",
+     0.3
+    ]
+   ],
+   "width": 1024,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.3,
+   "grain": 0.1,
+   "detail": 0.12
+  },
+  "photo_clean": {
+   "label": "Clean photoreal (no LoRA style)",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "photorealistic portrait of a young woman with freckles, sitting by a window, soft natural light, 85mm f1.8, detailed skin pores, realistic eyes, cinematic color grading, high detail",
+   "negative": "",
+   "loras": [
+    [
+     "realism/dejpeg_detailed",
+     0.35
+    ]
+   ],
+   "width": 1024,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.35,
+   "grain": 0.04,
+   "detail": 0.12
+  },
+  "anime_tv": {
+   "label": "Modern TV anime",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "anime screencap, a young woman with long black hair in a white t-shirt standing on a Tokyo street at night, neon signs, cel shading, clean lineart, detailed background, cinematic composition, high quality anime production",
+   "negative": "",
+   "loras": [
+    [
+     "anime/zimage_anime_01",
+     0.85
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "anime_25d": {
+   "label": "2.5D anime render",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "2.5d anime style illustration of a girl in a school uniform on a rooftop at sunset, soft shading, rim light, semi-realistic rendering, detailed eyes, cinematic anime key visual",
+   "negative": "",
+   "loras": [
+    [
+     "anime/zimage_25d_anime_01",
+     0.85
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "anime_retro": {
+   "label": "90s retro anime",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "1990s retro anime still, a female pilot in a flight suit in a hangar, cel shading, muted colors, film grain, vintage sci-fi anime aesthetic, hand-painted background",
+   "negative": "",
+   "loras": [
+    [
+     "anime/retro_scifi_90s_anime",
+     0.85
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "anime_ghibli": {
+   "label": "Ghibli-like",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "studio ghibli style anime, a girl in a yellow dress standing in a flower meadow, soft watercolor background, warm sunlight, gentle wind, hand-drawn animation still",
+   "negative": "",
+   "loras": [
+    [
+     "anime/ghibli_style",
+     0.8
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "anime_dark": {
+   "label": "Dark cyberpunk anime",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "dark cyberpunk anime illustration, a female hacker with short silver hair in a rainy neon alley, dramatic lighting, detailed mechanical implants, moody atmosphere, high contrast, anime key visual",
+   "negative": "",
+   "loras": [
+    [
+     "anime/neurocore_shadow_circuit_zit",
+     0.8
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "toon_disney": {
+   "label": "Disney-like 3D",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "3d animated movie still, a cheerful young woman with big expressive eyes in a fantasy village, stylized proportions, soft global illumination, disney pixar inspired, detailed hair, vibrant colors",
+   "negative": "",
+   "loras": [
+    [
+     "cartoon/disney_studios_zit",
+     0.8
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "toon_pixar": {
+   "label": "Pixar-like 3D",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "pixar style 3d render of a young female explorer in a jungle temple, cinematic lighting, subsurface scattering skin, stylized character design, movie still, detailed environment",
+   "negative": "",
+   "loras": [
+    [
+     "cartoon/pixar_3d_cinematic_zit_v2.1",
+     0.8
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "toon_flat": {
+   "label": "Flat vector cartoon",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "flat vector cartoon illustration, a young woman riding a bicycle through a park, bold clean shapes, limited palette, minimal shading, modern editorial cartoon style",
+   "negative": "",
+   "loras": [
+    [
+     "cartoon/flat_color_zit_v2.1",
+     0.8
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "toon_comic": {
+   "label": "American comic",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "american comic book panel, a female detective in a rainy alley, bold ink lines, dramatic crosshatching, halftone shading, saturated primary colors, dynamic composition",
+   "negative": "",
+   "loras": [
+    [
+     "cartoon/comic_book_opus_v",
+     0.8
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "toon_saturday": {
+   "label": "Saturday morning cartoon",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "saturday morning cartoon still, a girl and her robot friend in a colorful laboratory, thick outlines, flat bright colors, 1980s tv animation, playful energy",
+   "negative": "",
+   "loras": [
+    [
+     "cartoon/saturday_morning",
+     0.85
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "toon_anime_shot": {
+   "label": "Animation shot (generic 3D)",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "animated feature film still, young woman with curly hair in a cozy bookshop, warm volumetric light, stylized 3d animation, detailed set dressing, cinematic framing",
+   "negative": "",
+   "loras": [
+    [
+     "cartoon/animation_shot_zit_v1",
+     0.8
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "game_cg": {
+   "label": "3D game CG",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "3d game cinematic render, a female warrior in ornate armor standing in a ruined cathedral, unreal engine 5, volumetric god rays, detailed materials, epic scale, character showcase",
+   "negative": "",
+   "loras": [
+    [
+     "game/3d_game_cg_zit",
+     0.8
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "game_concept": {
+   "label": "Dark fantasy concept art",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "dark fantasy concept art, a knight with a greatsword facing a giant monster in a swamp, moody atmosphere, painterly detail, dramatic composition, game concept art, trending on artstation",
+   "negative": "",
+   "loras": [
+    [
+     "game/dnd_darkest_fantasy_zit",
+     0.85
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "game_arcane": {
+   "label": "Arcane-like painterly",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "arcane style illustration, a young woman with violet hair in a steampunk city, painterly brushwork, dramatic rim lighting, stylized proportions, cinematic game art",
+   "negative": "",
+   "loras": [
+    [
+     "game/arcane_violet_zit",
+     0.85
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "game_samurai": {
+   "label": "Stylized samurai",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "stylized 3d game character, a samurai with a glowing blue eye in a bamboo forest, dramatic backlight, detailed armor, cinematic composition, dark fantasy game art",
+   "negative": "",
+   "loras": [
+    [
+     "game/blue_eye_samurai",
+     0.85
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "game_sheet": {
+   "label": "Character design sheet",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "game character design sheet, front view and three-quarter view of a female rogue in leather armor, neutral background, consistent design, detailed costume, concept art",
+   "negative": "",
+   "loras": [
+    [
+     "game/character_design_sheet_zit",
+     0.8
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "ill_ink": {
+   "label": "Ink wash",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "chinese ink wash painting, a lone boat on a misty river with mountains, minimal brush strokes, xuan paper texture, lots of negative space, sumi-e style",
+   "negative": "",
+   "loras": [
+    [
+     "illustration/zen_ink_wash_sumi_e",
+     0.85
+    ]
+   ],
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "ill_pencil": {
+   "label": "Colored pencil",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "hyperdetailed colored pencil drawing of a young woman with curly red hair, visible pencil strokes, paper grain, rich layered colors, artistic portrait",
+   "negative": "",
+   "loras": [
+    [
+     "illustration/hyperdetailed_colored_pencil",
+     0.85
+    ]
+   ],
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0
+  },
+  "anime_redmond": {
+   "negative": "",
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Anime Redmond",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "Anime, AnimedREDAF, anime screencap, a girl with silver hair in a school uniform on a rooftop, sunset, soft shading, clean lineart, detailed background",
+   "loras": [
+    [
+     "anime/redmond_anime",
+     0.8
+    ]
+   ]
+  },
+  "anime_stranger": {
+   "negative": "",
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Anime-Z",
+   "category": "anime",
+   "model": "zimage",
+   "prompt": "Anime-Z, anime key visual, a young woman with red eyes and white hair holding a katana in a snowy city, dramatic lighting, detailed eyes, cinematic composition",
+   "loras": [
+    [
+     "anime/anime_z_strangerzone",
+     0.8
+    ]
+   ]
+  },
+  "toon_clay": {
+   "negative": "",
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Clay animation",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "Clay animation, Clay., stop motion claymation still, a cheerful girl with curly hair in a miniature kitchen, plasticine textures, fingerprints, warm studio light",
+   "loras": [
+    [
+     "cartoon/redmond_clay_animation",
+     0.85
+    ]
+   ]
+  },
+  "toon_render3d": {
+   "negative": "",
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "3D render style",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "3D Render Style, 3DRenderAF, stylized 3d character render, a young female adventurer in a magical forest, smooth materials, soft studio lighting, pixar-like",
+   "loras": [
+    [
+     "cartoon/redmond_3d_render",
+     0.8
+    ]
+   ]
+  },
+  "toon_cute": {
+   "negative": "",
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Cute cartoon",
+   "category": "cartoon",
+   "model": "zimage",
+   "prompt": "CuteCartoonAF, Cute Cartoon., cute cartoon girl with a bunny backpack in a candy shop, big eyes, rounded shapes, pastel colors, playful",
+   "loras": [
+    [
+     "cartoon/redmond_cute_cartoon",
+     0.8
+    ]
+   ]
+  },
+  "game_iso": {
+   "negative": "",
+   "width": 1024,
+   "height": 1024,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Isometric game art",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "ISOMETRIC, ISOMETRICREDM, isometric game art, a cozy fantasy blacksmith shop on a floating island, diorama, detailed props, warm lighting, clean render",
+   "loras": [
+    [
+     "game/redmond_isometric",
+     0.85
+    ]
+   ]
+  },
+  "game_pixel": {
+   "negative": "",
+   "width": 1024,
+   "height": 1024,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Pixel art game",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "Pixel Art, PixArFK, pixel art game scene, a knight resting at a campfire in a dark forest, 16-bit, limited palette, crisp pixels, atmospheric",
+   "loras": [
+    [
+     "game/redmond_pixelart",
+     0.85
+    ]
+   ]
+  },
+  "ill_poster": {
+   "negative": "",
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Poster design",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "Poster, graphic design poster, a female astronaut floating among planets, bold typography space, retro futuristic, high contrast, print texture",
+   "loras": [
+    [
+     "illustration/redmond_poster",
+     0.85
+    ]
+   ]
+  },
+  "ill_watercolor": {
+   "negative": "",
+   "width": 896,
+   "height": 1152,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Watercolor",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "watercolor painting of a girl in a straw hat standing in a lavender field, loose brushstrokes, paper texture, soft edges, luminous colors",
+   "loras": [
+    [
+     "illustration/watercolor_opus_vii",
+     0.8
+    ]
+   ]
+  },
+  "ill_impression": {
+   "negative": "",
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Impressionism",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "impressionist oil painting of a woman with a parasol in a sunlit garden, visible brushstrokes, dappled light, monet inspired, rich colors",
+   "loras": [
+    [
+     "illustration/impressionism",
+     0.8
+    ]
+   ]
+  },
+  "ill_blueprint": {
+   "negative": "",
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Industrial blueprint",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "industrial blueprint sheet, technical drawing of a steampunk airship, orthographic views, annotations, grid paper, blue ink, precise linework",
+   "loras": [
+    [
+     "illustration/industrial_blueprint_sheet",
+     0.8
+    ]
+   ]
+  },
+  "ill_filmstill": {
+   "negative": "",
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Cinematic film still",
+   "category": "illustration",
+   "model": "zimage",
+   "prompt": "CINEMATIC, FILM STILL, a young woman in a red coat standing in a foggy train station, anamorphic lens, moody lighting, film grain, cinematic composition",
+   "loras": [
+    [
+     "illustration/redmond_filmstill",
+     0.7
+    ]
+   ]
+  },
+  "game_ue5": {
+   "negative": "",
+   "width": 1152,
+   "height": 896,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Ultra-real CGI",
+   "category": "game",
+   "model": "zimage",
+   "prompt": "unreal engine 5 cinematic render, a female knight in battered armor in a dark forest, photoreal materials, volumetric fog, ray tracing, epic game trailer still",
+   "loras": [
+    [
+     "game/gemfx_ultra_realist_cgi_v2",
+     0.7
+    ],
+    [
+     "game/3d_game_cg_zit",
+     0.4
+    ]
+   ]
+  },
+  "anima_tag": {
+   "negative": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration",
+   "width": 1024,
+   "height": 1024,
+   "steps": 12,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "label": "Anima Turbo (tag prompt)",
+   "category": "anime",
+   "model": "anima",
+   "prompt": "masterpiece, best quality, score_7, safe, 1girl, solo, portrait, long black hair, blue eyes, looking at viewer, upper body, city street at night, neon lights, detailed face, beautiful detailed eyes, soft smile"
+  },
+  "nova_anime": {
+   "negative": "worst quality, low quality, bad anatomy, bad hands, blurry, jpeg artifacts",
+   "width": 832,
+   "height": 1216,
+   "steps": 28,
+   "cfg": 5.0,
+   "sampler": "dpmpp_2m",
+   "scheduler": "karras",
+   "shift": 3.0,
+   "label": "Nova Anime XL (SDXL)",
+   "category": "anime",
+   "model": "sdxl",
+   "ckpt": "novaAnimeXL_ilV190.safetensors",
+   "prompt": "masterpiece, best quality, 1girl, solo, long black hair, blue eyes, white t-shirt, city street at night, neon signs, looking at viewer, upper body, detailed background, anime screencap"
+  },
+  "photo_dejpeg": {
+   "label": "DeJPEG / plastic fix",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "head and shoulders portrait of a young woman in a linen shirt on a sunlit city street, full head visible, looking at camera, natural skin texture, visible pores, slight smile, shallow depth of field, 50mm lens, soft afternoon light, realistic colors, photographic",
+   "negative": "",
+   "loras": [
+    [
+     "realism/dejpeg_detailed",
+     0.45
+    ]
+   ],
+   "width": 1152,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.35,
+   "detail": 0.15,
+   "grain": 0.06
+  },
+  "photo_analog": {
+   "label": "Analog film portrait",
+   "category": "realism",
+   "model": "zimage",
+   "prompt": "analog film portrait of a young woman in a linen shirt on a city street, full head visible, kodak portra colors, soft grain, halation, natural skin texture, 50mm lens, overcast light, photographic",
+   "negative": "",
+   "loras": [
+    [
+     "realism/reversal_film_gravure_v2",
+     0.4
+    ],
+    [
+     "realism/dejpeg_detailed",
+     0.3
+    ],
+    [
+     "realism/skin_texture_zturbo_v4.5",
+     0.3
+    ]
+   ],
+   "width": 1152,
+   "height": 1536,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": true,
+   "face_denoise": 0.35,
+   "detail": 0.12,
+   "grain": 0.1
+  },
+  "photo_base": {
+   "label": "Z-Image BASE (max realism, slow)",
+   "category": "realism",
+   "model": "zimage-base",
+   "prompt": "head and shoulders portrait of a young woman in a linen shirt on a sunlit city street, full head visible, looking at camera, natural skin texture, visible pores, slight smile, shallow depth of field, 50mm lens, soft afternoon light, realistic colors, photographic",
+   "negative": "blurry, low quality, jpeg artifacts, deformed face, extra fingers, bad anatomy, watermark, text",
+   "loras": [],
+   "width": 1024,
+   "height": 1024,
+   "steps": 24,
+   "cfg": 3.5,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift": 3.0,
+   "face": false,
+   "detail": 0.1,
+   "grain": 0.05
+  }
+ }
+}

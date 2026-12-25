@@ -1,0 +1,207 @@
+{
+ "characters": [
+  {
+   "key": "grandpa",
+   "x": -1.3,
+   "bucket": "elder",
+   "age_years": 70,
+   "macro": {
+    "gender": 1.0,
+    "age": 0.846,
+    "muscle": 0.3,
+    "weight": 0.62,
+    "proportions": 0.5,
+    "height": 0.45,
+    "race": {
+     "asian": 0.0,
+     "caucasian": 1.0,
+     "african": 0.0
+    }
+   },
+   "targets": {
+    "nose/nose-scale-vert-incr": 0.5,
+    "nose/nose-scale-horiz-incr": 0.4,
+    "ears/l-ear-scale-incr": 0.5,
+    "ears/r-ear-scale-incr": 0.5
+   },
+   "skin": "old_caucasian_male",
+   "expr_race": "caucasian",
+   "clothes": [
+    [
+     "clothes",
+     "male_casualsuit05"
+    ],
+    [
+     "clothes",
+     "shoes03"
+    ]
+   ],
+   "hair": {
+    "asset": "short02",
+    "rgb": [
+     0.8,
+     0.8,
+     0.82
+    ],
+    "bald_crown": true
+   },
+   "eyebrows": "eyebrow006",
+   "brow_rgb": [
+    0.78,
+    0.78,
+    0.8
+   ],
+   "iris": [
+    0.24,
+    0.4,
+    0.55
+   ],
+   "beard": true,
+   "glasses": true,
+   "mod": {
+    "waist_w": 1.2,
+    "trunk_d": 1.15,
+    "chest_w": 1.05,
+    "neck_len": 0.85,
+    "sh_w": 0.94
+   },
+   "colours": {
+    "hair": "#C9C7C4",
+    "beard": "#C4C2BE",
+    "brow": "#C4C2BE"
+   }
+  },
+  {
+   "key": "boy",
+   "x": 0.0,
+   "bucket": "child",
+   "age_years": 8,
+   "macro": {
+    "gender": 1.0,
+    "age": 0.16,
+    "muscle": 0.3,
+    "weight": 0.35,
+    "proportions": 0.5,
+    "height": 0.55,
+    "race": {
+     "asian": 0.1,
+     "caucasian": 0.8,
+     "african": 0.1
+    }
+   },
+   "targets": {
+    "nose/nose-point-up": 0.6,
+    "ears/l-ear-scale-incr": 0.5,
+    "ears/r-ear-scale-incr": 0.5
+   },
+   "skin": "young_caucasian_male",
+   "expr_race": "caucasian",
+   "clothes": [
+    [
+     "clothes",
+     "male_casualsuit03"
+    ],
+    [
+     "clothes",
+     "shoes02"
+    ]
+   ],
+   "hair": {
+    "asset": "short01",
+    "rgb": [
+     0.42,
+     0.24,
+     0.1
+    ]
+   },
+   "eyebrows": "eyebrow001",
+   "brow_rgb": [
+    0.3,
+    0.17,
+    0.07
+   ],
+   "iris": [
+    0.38,
+    0.22,
+    0.08
+   ],
+   "tuft": [
+    0.42,
+    0.24,
+    0.1
+   ],
+   "mod": {
+    "hs": 1.06,
+    "leg_t": 0.9,
+    "arm_t": 0.9,
+    "waist_w": 0.92,
+    "hand": 1.1
+   }
+  },
+  {
+   "key": "woman",
+   "x": 1.3,
+   "bucket": "adult",
+   "age_years": 35,
+   "macro": {
+    "gender": 0.0,
+    "age": 0.577,
+    "muscle": 0.35,
+    "weight": 0.45,
+    "proportions": 0.5,
+    "height": 0.48,
+    "race": {
+     "asian": 0.0,
+     "caucasian": 0.0,
+     "african": 1.0
+    }
+   },
+   "targets": {
+    "nose/nose-width1-incr": 0.3
+   },
+   "skin": "middleage_african_female",
+   "expr_race": "african",
+   "clothes": [
+    [
+     "clothes",
+     "female_casualsuit02"
+    ],
+    [
+     "clothes",
+     "shoes01"
+    ]
+   ],
+   "hair": {
+    "asset": "braid01",
+    "rgb": [
+     0.07,
+     0.05,
+     0.05
+    ]
+   },
+   "eyebrows": "eyebrow004",
+   "brow_rgb": [
+    0.05,
+    0.04,
+    0.04
+   ],
+   "iris": [
+    0.22,
+    0.12,
+    0.06
+   ],
+   "mod": {
+    "hip_w": 1.15,
+    "waist_w": 0.9,
+    "sh_w": 0.92,
+    "arm_t": 0.9,
+    "leg_t": 0.95,
+    "neck_len": 1.1
+   },
+   "colours": {
+    "skin": "#8B5A3C",
+    "hair": "#2A1E1B"
+   }
+  }
+ ]
+}

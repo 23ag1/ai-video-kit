@@ -1,0 +1,142 @@
+[
+ {
+  "file": "files/audio/cues.md",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/cues.md",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/dsp.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/dsp.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/instruments.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/instruments.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/mix.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/mix.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/music.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/music.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/sfx.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/sfx.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/sfx_gen.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/sfx_gen.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/audio/timeline.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/timeline.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/package.json",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/package.json",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/scripts/bridge-stills.mjs",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/bridge-stills.mjs",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/scripts/bridge_merge.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/bridge_merge.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/scripts/bridge_shots.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/bridge_shots.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/scripts/sbs_sheet.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/sbs_sheet.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/scripts/short_qa.py",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/short_qa.py",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/Bridge.tsx",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/Bridge.tsx",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/Root.tsx",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/Root.tsx",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/build.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/build.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/cardshade.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/cardshade.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/cast.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/cast.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/grade.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/grade.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/ink.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/ink.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/lensblur.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/lensblur.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/lights.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/lights.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/paint.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/paint.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/shade.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/shade.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/story.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/story.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/toon.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/toon.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ },
+ {
+  "file": "files/src-bridge/world.ts",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/world.ts",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)"
+ }
+]

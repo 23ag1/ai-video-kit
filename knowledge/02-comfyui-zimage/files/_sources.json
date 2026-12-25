@@ -1,0 +1,197 @@
+[
+ {
+  "file": "files/CLAUDE-comfyui.md",
+  "source": "~/comfyui/CLAUDE.md",
+  "what": "Рабочие заметки автора по ComfyUI на Маке: запуск, пресеты, ограничения, Dev Notes"
+ },
+ {
+  "file": "files/INSTRUCTION.md",
+  "source": "~/comfyui/docs/INSTRUCTION.md",
+  "what": "Полная инструкция: модели, флаги run_style.py, настройки по моделям, траблшутинг"
+ },
+ {
+  "file": "files/realism-research.md",
+  "source": "~/comfyui/.planning/realism-research.md",
+  "what": "Ресерч фотореализма (15.10.2026): что проверено, что пробовать, что не работает на Mac"
+ },
+ {
+  "file": "files/LORAS.md",
+  "source": "~/comfyui/bank/LORAS.md",
+  "what": "Каталог 78 LoRA: путь, триггер, вес, источник (HF)"
+ },
+ {
+  "file": "files/lora_index.json",
+  "source": "~/comfyui/bank/lora_index.json",
+  "what": "Машинный индекс LoRA (repo, триггеры, заметки)"
+ },
+ {
+  "file": "files/civitai_meta.json",
+  "source": "~/comfyui/bank/civitai_meta.json",
+  "what": "Метаданные Civitai по 48 версиям LoRA (modelId, версия, триггер-слова, размер, sha256)"
+ },
+ {
+  "file": "files/bank.json",
+  "source": "~/comfyui/styles/bank.json",
+  "what": "42 пресета стилей: промпт, LoRA с весами, шаги/CFG/сэмплер, face/detail/grain"
+ },
+ {
+  "file": "files/workflows/ZIT-Face Detailer.json",
+  "source": "~/comfyui/user/default/workflows/ZIT-Face Detailer.json",
+  "what": "Воркфлоу Smyshnikof ZIT-Face Detailer (база для пайплайна; см. ссылку в README)"
+ },
+ {
+  "file": "files/workflows/ZIT.json",
+  "source": "~/comfyui/user/default/workflows/ZIT.json",
+  "what": "Воркфлоу ZIT (база без FaceDetailer)"
+ },
+ {
+  "file": "files/workflows/Z-Image Batch.json",
+  "source": "~/comfyui/user/default/workflows/Z-Image Batch.json",
+  "what": "Пакетная генерация Z-Image по списку промптов"
+ },
+ {
+  "file": "files/workflows/Florence2_BatchPromptingV2.json",
+  "source": "~/comfyui/user/default/workflows/Florence2_BatchPromptingV2.json",
+  "what": "Описание папки картинок через Florence2 -> промпты"
+ },
+ {
+  "file": "files/workflows/Qwen3VL Prompting.json",
+  "source": "~/comfyui/user/default/workflows/Qwen3VL Prompting.json",
+  "what": "Описание картинок через Qwen3-VL -> промпты"
+ },
+ {
+  "file": "files/workflows/image_z_image_turbo.json",
+  "source": "~/comfyui/workflows/library/image_z_image_turbo.json",
+  "what": "Официальный шаблон Z-Image Turbo (ComfyUI)"
+ },
+ {
+  "file": "files/workflows/image_z_image.json",
+  "source": "~/comfyui/workflows/library/image_z_image.json",
+  "what": "Официальный шаблон Z-Image Base"
+ },
+ {
+  "file": "files/workflows/image_anima_base_v1.json",
+  "source": "~/comfyui/workflows/library/image_anima_base_v1.json",
+  "what": "Официальный шаблон Anima"
+ },
+ {
+  "file": "files/scripts/run_best.py",
+  "source": "~/comfyui/run_best.py",
+  "what": "Лучший пайплайн: база ClownsharK + SeedVR2 + зерно, пресеты day/neon"
+ },
+ {
+  "file": "files/scripts/run_zit.py",
+  "source": "~/comfyui/run_zit.py",
+  "what": "UI-воркфлоу Смышникова -> API с правками под Mac (--gguf, --soft-pre-upscale, --face-*, --grain)"
+ },
+ {
+  "file": "files/scripts/run_style.py",
+  "source": "~/comfyui/run_style.py",
+  "what": "Универсальный раннер стилей (ZIT/Anima/SDXL, LoRA, face, detail, grain, upscale)"
+ },
+ {
+  "file": "files/scripts/run_clown.py",
+  "source": "~/comfyui/run_clown.py",
+  "what": "Граф ClownsharK 10+12 + UltimateSD (статья Diffusion Doodles) и submit() для API"
+ },
+ {
+  "file": "files/scripts/fix_region.py",
+  "source": "~/comfyui/fix_region.py",
+  "what": "Перерисовка прямоугольника (MaskToSEGS + DetailerForEach); на руках работает плохо"
+ },
+ {
+  "file": "files/scripts/lab/phase3b.py",
+  "source": "~/comfyui/lab/phase3b.py",
+  "what": "Доводка готовой базы: кожа -> лицо -> SeedVR2 -> зерно отдельными запусками"
+ },
+ {
+  "file": "files/scripts/lab/phase2.py",
+  "source": "~/comfyui/lab/phase2.py",
+  "what": "Доводка баз (эксперименты phase2)"
+ },
+ {
+  "file": "files/scripts/lab/phase1.sh",
+  "source": "~/comfyui/lab/phase1.sh",
+  "what": "6 баз на разных сидах"
+ },
+ {
+  "file": "files/scripts/lab/bank_test.sh",
+  "source": "~/comfyui/lab/bank_test.sh",
+  "what": "Прогон стилей банка"
+ },
+ {
+  "file": "files/scripts/lab/sheet.py",
+  "source": "~/comfyui/lab/sheet.py",
+  "what": "Лист сравнения (контактный лист вариантов)"
+ },
+ {
+  "file": "files/scripts/bank/check_loras.py",
+  "source": "~/comfyui/bank/check_loras.py",
+  "what": "Проверка обрезанных safetensors"
+ },
+ {
+  "file": "files/scripts/bank/build_index.py",
+  "source": "~/comfyui/bank/build_index.py",
+  "what": "Пересборка индекса LoRA из HF README"
+ },
+ {
+  "file": "files/scripts/bank/download_civarchive.py",
+  "source": "~/comfyui/bank/download_civarchive.py",
+  "what": "Скачивание LoRA через зеркала CivArchive -> HF"
+ },
+ {
+  "file": "files/prompts/girl_clean.txt",
+  "source": "~/comfyui/prompts/girl_clean.txt",
+  "what": "Промпт неон-кадра (без слов про шум) для пресета neon"
+ },
+ {
+  "file": "files/prompts/girl_face.txt",
+  "source": "~/comfyui/prompts/girl_face.txt",
+  "what": "Промпт FaceDetailer для того же кадра"
+ },
+ {
+  "file": "files/prompts/instagirl_neg.txt",
+  "source": "~/comfyui/prompts/instagirl_neg.txt",
+  "what": "Негатив из воркфлоу автора (при CFG 1 игнорируется)"
+ },
+ {
+  "file": "files/prompts/bank/realism.txt",
+  "source": "~/comfyui/prompts/bank/realism.txt",
+  "what": "Банк промптов: реализм"
+ },
+ {
+  "file": "files/prompts/bank/anime_zit.txt",
+  "source": "~/comfyui/prompts/bank/anime_zit.txt",
+  "what": "Банк промптов: аниме на Z-Image"
+ },
+ {
+  "file": "files/prompts/bank/anime_anima.txt",
+  "source": "~/comfyui/prompts/bank/anime_anima.txt",
+  "what": "Банк промптов: аниме на Anima (теги)"
+ },
+ {
+  "file": "files/prompts/bank/anime_nova.txt",
+  "source": "~/comfyui/prompts/bank/anime_nova.txt",
+  "what": "Банк промптов: Nova Anime XL"
+ },
+ {
+  "file": "files/prompts/bank/cartoon.txt",
+  "source": "~/comfyui/prompts/bank/cartoon.txt",
+  "what": "Банк промптов: мультики"
+ },
+ {
+  "file": "files/prompts/bank/game.txt",
+  "source": "~/comfyui/prompts/bank/game.txt",
+  "what": "Банк промптов: игры"
+ },
+ {
+  "file": "files/prompts/bank/illustration.txt",
+  "source": "~/comfyui/prompts/bank/illustration.txt",
+  "what": "Банк промптов: иллюстрации"
+ },
+ {
+  "file": "files/prompts/bank/negative.txt",
+  "source": "~/comfyui/prompts/bank/negative.txt",
+  "what": "Негативы банка"
+ }
+]

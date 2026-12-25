@@ -1,0 +1,430 @@
+{
+ "_doc": "AE matchName -> our technique. status: have (exists in tech/), shader (import GLSL/LUT via importers), partial, needs new technique, n/a. Hand-curated, NOT exhaustive; unlisted names print as unknown.",
+ "effects": {
+  "ADBE Glo2": {
+   "ours": "pass:grade (bloom) / pass:glow",
+   "status": "have",
+   "note": "grade.bloom approximates Glow; true threshold+radius glow = new pass"
+  },
+  "ADBE Glo3": {
+   "ours": "pass:grade (bloom) / pass:glow",
+   "status": "have",
+   "note": "Glow"
+  },
+  "ADBE Turbulent Displace": {
+   "ours": "pass:turbulentDisplace",
+   "status": "needs new technique",
+   "note": "fbm-noise UV displace; ~20 lines GLSL, import as ISF/ShaderToy"
+  },
+  "ADBE Wave Warp": {
+   "ours": "pass:waveWarp",
+   "status": "needs new technique",
+   "note": "sine UV displace; trivial GLSL"
+  },
+  "ADBE Displacement Map": {
+   "ours": "pass:displaceMap",
+   "status": "needs new technique",
+   "note": "needs a second texture; gl-transitions DisplacementMap.glsl is a starting point"
+  },
+  "ADBE Fractal Noise": {
+   "ours": "pass:fractalNoise",
+   "status": "needs new technique",
+   "note": "generator, overlay/blend mode"
+  },
+  "ADBE Noise": {
+   "ours": "pass:grain",
+   "status": "have",
+   "note": "Noise -> grain"
+  },
+  "ADBE Noise2": {
+   "ours": "pass:grain",
+   "status": "have",
+   "note": "Noise"
+  },
+  "ADBE Noise HLS": {
+   "ours": "pass:grain",
+   "status": "have",
+   "note": "Add Grain/Noise HLS"
+  },
+  "ADBE Gaussian Blur 2": {
+   "ours": "pass:blur",
+   "status": "needs new technique",
+   "note": "Gaussian blur; pixi-filters in Remotion layer has it"
+  },
+  "ADBE Box Blur2": {
+   "ours": "pass:blur",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Fast Blur": {
+   "ours": "pass:blur",
+   "status": "needs new technique",
+   "note": "Fast Box Blur"
+  },
+  "ADBE Motion Blur": {
+   "ours": "pass:zoomBlurBurst",
+   "status": "have",
+   "note": "closest: directional/zoom blur"
+  },
+  "ADBE CC Radial Blur": {
+   "ours": "pass:zoomBlurBurst",
+   "status": "have",
+   "note": "CC Radial Fast Blur"
+  },
+  "CS Directional Blur": {
+   "ours": "pass:directionalBlur",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Sharpen": {
+   "ours": "pass:sharpen",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Unsharp Mask2": {
+   "ours": "pass:sharpen",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Brightness & Contrast 2": {
+   "ours": "pass:grade",
+   "status": "have",
+   "note": "contrast/bright"
+  },
+  "ADBE Curves": {
+   "ours": "pass:grade or lut:*",
+   "status": "have",
+   "note": "bake the curve into a .cube LUT and import it"
+  },
+  "ADBE Easy Levels2": {
+   "ours": "pass:grade",
+   "status": "have",
+   "note": "Levels"
+  },
+  "ADBE HUE SATURATION": {
+   "ours": "pass:grade",
+   "status": "have",
+   "note": "sat/hue"
+  },
+  "ADBE Tint": {
+   "ours": "pass:grade",
+   "status": "have",
+   "note": "Tint (black/white map)"
+  },
+  "ADBE Tritone": {
+   "ours": "pass:tritone",
+   "status": "needs new technique",
+   "note": "or a LUT"
+  },
+  "ADBE Colorama": {
+   "ours": "pass:gradientMap",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Lumetri": {
+   "ours": "lut:*",
+   "status": "shader",
+   "note": "Lumetri .cube/.look -> export LUT and import (importers/lut.js)"
+  },
+  "ADBE Invert": {
+   "ours": "pass:invert",
+   "status": "needs new technique",
+   "note": "trivial"
+  },
+  "ADBE Posterize": {
+   "ours": "pass:posterize",
+   "status": "needs new technique",
+   "note": "trivial GLSL"
+  },
+  "ADBE Threshold2": {
+   "ours": "pass:xerox/riso",
+   "status": "have",
+   "note": "Threshold -> xerox/riso look"
+  },
+  "ADBE Mosaic": {
+   "ours": "pass:mosaic",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Vignette": {
+   "ours": "pass:grade (vignette)",
+   "status": "needs new technique",
+   "note": "not in grade params yet"
+  },
+  "ADBE Channel Shift": {
+   "ours": "pass:rgbBurst",
+   "status": "have",
+   "note": "Shift Channels / RGB split"
+  },
+  "ADBE Shift Channels": {
+   "ours": "pass:rgbBurst",
+   "status": "have",
+   "note": ""
+  },
+  "ADBE Offset": {
+   "ours": "pass:offset",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Mirror": {
+   "ours": "pass:mirror",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Geometry2": {
+   "ours": "shot:pushIn",
+   "status": "have",
+   "note": "Transform effect (scale/position/rotate) -> shot or Remotion transform"
+  },
+  "ADBE Transform": {
+   "ours": "shot:pushIn",
+   "status": "have",
+   "note": ""
+  },
+  "ADBE Bulge": {
+   "ours": "pass:bulge",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Spherize": {
+   "ours": "pass:bulge",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Twirl": {
+   "ours": "pass:twirl",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Ripple": {
+   "ours": "pass:ripple",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Roughen Edges": {
+   "ours": "pass:roughen",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Scatter": {
+   "ours": "pass:scatter",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Bevel Alpha": {
+   "ours": "text:*",
+   "status": "needs new technique",
+   "note": "text/shape styling"
+  },
+  "ADBE Drop Shadow": {
+   "ours": "pass:dropShadow",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Echo": {
+   "ours": "pass:echo",
+   "status": "needs new technique",
+   "note": "needs frame history (render in order)"
+  },
+  "ADBE Time Displacement": {
+   "ours": "pass:timeDisplace",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Posterize Time": {
+   "ours": "shot:speedRamp",
+   "status": "have",
+   "note": "Posterize Time = stepped frame rate"
+  },
+  "ADBE Slider Control": {
+   "ours": "(expression control)",
+   "status": "n/a",
+   "note": "carrier for expressions, no pixels; read the expression text"
+  },
+  "ADBE Point Control": {
+   "ours": "(expression control)",
+   "status": "n/a",
+   "note": ""
+  },
+  "ADBE Color Control": {
+   "ours": "(expression control)",
+   "status": "n/a",
+   "note": ""
+  },
+  "ADBE Checkbox Control": {
+   "ours": "(expression control)",
+   "status": "n/a",
+   "note": ""
+  },
+  "ADBE Layer Control": {
+   "ours": "(expression control)",
+   "status": "n/a",
+   "note": ""
+  },
+  "ADBE Linear Wipe": {
+   "ours": "transition:*",
+   "status": "needs new technique",
+   "note": "gl-transitions has directional wipes"
+  },
+  "ADBE Radial Wipe": {
+   "ours": "transition:gl:Radial",
+   "status": "shader",
+   "note": "gl-transitions Radial"
+  },
+  "ADBE Block Dissolve": {
+   "ours": "transition:gl:BlockDissolve",
+   "status": "shader",
+   "note": "gl-transitions BlockDissolve"
+  },
+  "ADBE Gradient Wipe": {
+   "ours": "transition:*",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Venetian Blinds": {
+   "ours": "transition:gl:Blinds",
+   "status": "shader",
+   "note": ""
+  },
+  "ADBE CC Glass": {
+   "ours": "pass:glass",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Optics Compensation": {
+   "ours": "pass:lensDistort",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Lens Flare": {
+   "ours": "pass:lensFlare",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Light Rays": {
+   "ours": "pass:godRays",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "ADBE Cell Pattern": {
+   "ours": "pass:cells",
+   "status": "needs new technique",
+   "note": "generator"
+  },
+  "ADBE Grid": {
+   "ours": "pass:grid",
+   "status": "needs new technique",
+   "note": "generator"
+  },
+  "ADBE 4ColorGradient": {
+   "ours": "pass:gradient",
+   "status": "needs new technique",
+   "note": "generator"
+  },
+  "ADBE Ramp": {
+   "ours": "pass:gradient",
+   "status": "needs new technique",
+   "note": "generator"
+  },
+  "VIDEOCOPILOT Twitch": {
+   "ours": "pass:glitchBurst",
+   "status": "have",
+   "note": "third-party; behaviour guessed, send a video for frame analysis"
+  },
+  "ADBE Text Document": {
+   "ours": "text:*",
+   "status": "needs new technique",
+   "note": "text animators (ADBE Text Animator*) -> Lottie export or tech/text.js"
+  },
+  "ADBE Text Animator": {
+   "ours": "text:*",
+   "status": "partial",
+   "note": "export from AE as Lottie (Bodymovin) and import via importers/lottie.js"
+  },
+  "ADBE Vector Graphic - Fill": {
+   "ours": "lottie",
+   "status": "partial",
+   "note": "shape layers: Lottie"
+  },
+  "ADBE Vector Filter - Trim": {
+   "ours": "lottie",
+   "status": "partial",
+   "note": "Trim Paths: Lottie"
+  },
+  "S_BlurMoCurves": {
+   "ours": "pass:directionalBlur",
+   "status": "needs new technique",
+   "note": "Boris Sapphire motion-blur-by-curves; third-party plug-in, nearest = directional/zoom blur"
+  },
+  "BCC3Directional Blur": {
+   "ours": "pass:directionalBlur",
+   "status": "needs new technique",
+   "note": "Boris FX BCC Directional Blur"
+  },
+  "fusion:MacroOperator": {
+   "ours": "(container)",
+   "status": "n/a",
+   "note": "macro = grouped nodes; read its inner tools"
+  },
+  "fusion:Blur": {
+   "ours": "pass:blur",
+   "status": "needs new technique",
+   "note": ""
+  },
+  "fusion:Glow": {
+   "ours": "pass:grade (bloom)",
+   "status": "have",
+   "note": ""
+  },
+  "fusion:Transform": {
+   "ours": "shot:pushIn",
+   "status": "have",
+   "note": ""
+  },
+  "fusion:ColorCorrector": {
+   "ours": "pass:grade",
+   "status": "have",
+   "note": ""
+  },
+  "fusion:ChromaticAberration": {
+   "ours": "pass:rgbBurst",
+   "status": "have",
+   "note": ""
+  },
+  "fusion:FilmGrain": {
+   "ours": "pass:grain",
+   "status": "have",
+   "note": ""
+  },
+  "fusion:Merge": {
+   "ours": "(compositing)",
+   "status": "n/a",
+   "note": "layer blend"
+  },
+  "fusion:Background": {
+   "ours": "(generator)",
+   "status": "n/a",
+   "note": ""
+  },
+  "fusion:Ellipse": {
+   "ours": "(mask)",
+   "status": "n/a",
+   "note": ""
+  },
+  "fusion:AnalogDamage": {
+   "ours": "pass:vhs",
+   "status": "have",
+   "note": "VHS-style damage; custom Fuse"
+  },
+  "fusion:Custom": {
+   "ours": "pass:<shader>",
+   "status": "shader",
+   "note": "Custom Tool/Fuse code -> paste as ShaderToy/ISF"
+  },
+  "fusion:Fuse.Wrapper": {
+   "ours": "pass:<shader>",
+   "status": "shader",
+   "note": "Fuse (GLSL/OpenCL) -> importable if GLSL"
+  }
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "title": "тёмный принц & silver gloria — web 2.0 (visual by 23ag)",
+ "track": "~/films/showcase/music/user/web20.wav",
+ "grid": "~/films/showcase/music/user/web20.grid.json",
+ "format": "1920x1080 60fps master; 1:1 and 9:16 later",
+ "rules": [
+  "No owner project visuals (no Ornament car, ink, lab captures, 23AG glyph field). A visual for the TRACK.",
+  "World: WEB aesthetics across eras, not only Win98/webpunk: early web 1.0 (Win98 windows from GreatBigFerg/Windows98, <marquee>, under-construction GIFs, visitor counters, guestbooks), WEB 2.0 era as the core because of the song title (glossy gel buttons, wet-floor reflections, 'BETA' starbursts, tag clouds, RSS icons, AJAX spinners, striped backgrounds, rounded gradients — quoted with deadpan precision), forums/imageboards (album 'мрачные треды' = gloomy threads: dark forum thread UI, posts, reply counters, timestamps), and today's web (Chrome offline T-rex page). Each lyric line picks the web artefact that fits it.",
+  "TYPE (owner: DxBurst not required, the font test sheet options were weak): use the ERA-NATIVE system fonts with era treatments, which is what the reference board actually shows — Tahoma/Verdana (XP UI), Trebuchet MS (web 2.0 headings), Lucida Grande (Aqua), Times New Roman italic with soft blue glow ('Weird wide web'), Arial Black/Impact with WordArt presets (blue gradient + bevel + skew/arch, chrome), Comic Sans only as a joke, pixel MS Sans Serif for Win98 dialogs. All have Cyrillic on macOS. No modern display fonts.",
+  "Classic busts/heads: The Met Open Access CC0 photos (marble heads), cut out; low-poly 3D head built in WebGL from a CC0 mesh if needed.",
+  "Palette: near-black desktop + Win98 silver #c0c0c0 / navy title bars #000080 / teal #008080, vaporwave accents magenta #ff2bd6 and cyan #29f3ff, one blood red for the prince. Dark base, neon only on hits.",
+  "Anti-slop: NO explanatory captions/labels (no 'ТРЕБОВАНИЕ · вырезано из газет', no 'AES-256 · ключ утерян'), no ransom-note cliché, no generic stickers, no fake numbers HUD. Jokes come from real Win98 behaviour (error cascades, window trails, copy dialog, BSOD, shutdown screen, Minesweeper, Find Files, 'Портфель').",
+  "Every scene once. Cuts on kicks/beats; hooks = word per beat. Mouse trails, window-drag smears, CRT/VHS only as accents.",
+  "Lyrics on screen at their phrase times, Russian, exactly as sung.",
+  "KEEP from v3 (owner loved them, reuse the v3 scene code): (a) the gold relief car with the '+ 0.0007 BTC' plate (v3 scene 'gold') — use it on «Я получал переводы криптой…» in chunk 2; (b) the glossy WEB 2.0 gel-button badge with reflection, striped light-blue background, orange 'БЕТА' starburst and 'моё тело содержит' (v3 scene 'badge') — use it on «моё тело содержит Web 2.0» in chunk 3. These are allowed exceptions to 'no owner visuals'.",
+  "Opener: KEEP the v3 Chrome offline page with the doubled T-rex ('Вы находитесь вне интернета') — owner loves it. REPLACE the Google-style '23ag' search (that was madk1d's sexyswag cover language) with a Тёмный принц–native thing: the page finally loads as a dark forum thread from 'мрачные треды' (board header, thread title 'web 2.0', OP post), and each 'ха' is a new reply flooding the thread.",
+  "Owner additions: (1) ASCII art WITH effects (ASCII renders of 3D objects/faces/globe, dither, scanline, CRT) is welcome. (2) CRT look welcome (phosphor, scanlines, curvature, rolling bar) — as a treatment, not everywhere. (3) The 23AG logo — his ASCII glyph-field watermark — but METALLIC/chrome (early-2000s chrome bevel, environment-map reflections, specular sweep) for the end mark. (4) Liked visual: the Wikipedia puzzle-globe (3D sphere made of jigsaw pieces covered in multilingual glyphs, missing pieces at the top, early-2000s 3D render look). Make our own: a 3D WebGL puzzle-sphere whose pieces carry lyric fragments/Cyrillic+code glyphs in era fonts, pieces popping out / falling on hook beats — a hook centrepiece (chunk 2 or 5). Don't copy the Wikipedia logo itself.",
+  "Owner on chunk 1: forum looks unnatural → rebuild as an AUTHENTIC Russian imageboard thread (2ch/Makaba or Futaba-style markup: 'Аноним', post №, date, [Ответ], attached image thumbnails with 'filename.jpg (45 Кб, 600×400)', >greentext, >>quote links, sage), posts carry attached pictures; reply variety natural ('ха', 'ахахах', 'ХА', '>>N ха', a reaction picture) — not identical cards. TOO MUCH Win98 → Win98 chrome only where the line literally needs it (Портфель). New reference (owner): dark web-1.0 horror GIF collage — lurid 90s homepage graphics: flaming WordArt 'HOT!!', 'evil inside' parody, skulls, pentagram 'ENTER' splash buttons, 'Back'/'Guest Book' buttons, horror stills, starfield tiles, marquees, visitor counters. That's the 'мрачные треды' night web. Source dark imagery from The Met Open Access CC0 (Goya 'Los Caprichos', Dürer, Bruegel prints, memento mori, skulls) and procedural fire/flame GIF looks; no copyrighted movie stills.",
+  "Owner: (1) ASCII / text-art pictures everywhere as a flashing layer — board-style ASCII art and Unicode text art: skulls, eyes, crosses, pills, crowns (принц/король), broken hearts, padlocks (шифроваться), coins crossed out, police lights, modems, briefcases, cats, kaomoji, 'web 2.0' banners — many different, each tied to the moment (lyric or hit), flashing for 1–4 frames on hits or stacking in bursts; also convert some photos/covers into ASCII renders. NO pedobear or anything sexualising minors (the album has a track named pedobear — never reference it). (2) Lyric TEXT overlaid on the picture is NOT the main device anymore: show the meaning through the images themselves (not literally), use lyric text only at 1–2 strongest moments per chunk, integrated (in-world UI, ASCII, WordArt), never as subtitles on top of everything.",
+  "WEB 2.0 gel-button badge: NOT in hook 1 — keep it for chunk 3 at the same spot as in the owner's original v3 clip («моё тело содержит Web 2.0», ≈43.9–45.8 s).",
+  "Bitcoin/crypto coin: must look high-end AND be processed through Ornament effects (mandatory): render a proper 3D coin (Sketchfab 'Bitcoin' by object CC BY when the owner downloads it — credit required; until then a detailed procedural coin: bevel, reeded edge, embossed ₿ from assets/crypto/bitcoin_logo.png, metal PBR), then run the frame sequence through lab.23ag.one/ornament presets (e.g. Гравюра / Линогравюра / Полутон / Конструктивизм) or ornament-3d gold at a large viewport (export ≥1920 wide), pick the best look; never show the plain coin."
+ ],
+ "chunks": [
+  {
+   "id": 1,
+   "t": [
+    0,
+    15.3
+   ],
+   "name": "Нет связи",
+   "scenes": [
+    {
+     "t": [
+      0,
+      3.9
+     ],
+     "lyric": "Вы находитесь вне интернета",
+     "idea": "v3 Chrome offline page with the doubled T-rex as-is (phone-photo of a screen), 'Вы находитесь вне интернета'; reload spinner; on the 3.9 hit the page loads into a dark forum thread: board 'мрачные треды', thread 'web 2.0', OP post with the first line."
+    },
+    {
+     "t": [
+      3.9,
+      6.5
+     ],
+     "lyric": "ха-ха-ха-ха-ха",
+     "idea": "Each 'ха' = a new reply post slamming into the thread (avatars anonymous, timestamps, '>>' quote links), thread scrolls faster and faster, reply counter jumps."
+    },
+    {
+     "t": [
+      6.5,
+      9.3
+     ],
+     "lyric": "Я больше не сижу в инете, нахуй мне общение?",
+     "idea": "v13 (owner: «пусто и непрофессионально», then «наклон/DOF/тень/камера — слоп, заполни»): cursor clicks «>>48102» → anchor jump to the OP, highlighted, name already «[ОП удалил аккаунт]»; on the kick 7.519 («сижу») hard cut to the board CATALOG (s_catalog.js: vichan/Makaba layout, 9×4 cards fully in frame, thumbnails = Met CC0 prints in assets/cat4 each used once, card 1 = our thread with «Файл удалён», board-voice subjects tied to the song world, «Создать тред» form with the unsent draft «есть кто?»); counters tick on the intro hats 7.596/7.767/7.967/8.043, two «новые» badges blink; HQ ASCII padlock (lock_hq.js, long lens, 2×2 rays/cell, point key + studio env, brass keyhole) resolves from characters with the cut, settles while turning 3/4→front; board lock icons cascade over every card in reading order on the 1/16 before the snap (hat 8.139 → snare 8.2605), shackle pulls up (anticipation), snap = white-hot frame + red frame with a tiny chroma fringe, every icon red at once, thumbnails desaturate; «общение?» 8.761 = hard crop to the form, «есть кто?» backspaced 2 frames/char, caret goes out on the 9.026 snare; padlock crumbles into characters 9.15–9.28, inversion frame, cut to pills.",
+     "why": "«не сижу в инете» = leave the thread for the whole board; «нахуй мне общение» = the whole board shuts and the unsent message is erased."
+    },
+    {
+     "t": [
+      9.3,
+      10.8
+     ],
+     "lyric": "Сплю без дешёвых таблеток",
+     "idea": "Screensaver kicks in: Win98 'Flying windows'/starfield style, but the flying objects are pills; DxBurst line over it."
+    },
+    {
+     "t": [
+      10.8,
+      15.3
+     ],
+     "lyric": "Покажи мне, что сейчас лежит у тебя в портфеле / Знаю, что там не монеты",
+     "idea": "Real Win98 'Портфель' (Briefcase) icon on the desktop; double-click → Explorer window opens: files .exe/.zip/.dll, no coins; 'не монеты' typed into the address bar; vocal pickup 14.46 = screen goes black, cursor only."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "t": [
+    14.46,
+    30.0
+   ],
+   "name": "Хук A",
+   "scenes": [
+    {
+     "t": [
+      14.46,
+      15.298
+     ],
+     "lyric": "(pickup «Звук…»)",
+     "idea": "Transition from chunk 1: after the death hop the ASCII skull grows toward camera, jaw opens wide on «Звук», the camera falls INTO the mouth (characters rush past, darkness) — the drop 15.298 bursts out of the black into hook 1."
+    },
+    {
+     "t": [
+      15.298,
+      18.3
+     ],
+     "lyric": "Звук долбит как Web 2.0, долбит как Web 2.0, долбит как принц",
+     "idea": "Hook 1 NEW (badge moved to chunk 3): the generated night computer-club plate (assets/gen/C_club/club_a): rows of monitors in the dark; each kick lights the screens in a wave along the rows ('долбит'), screens show generic 2000s web pages loading (forum, profile page, video player — era-true, no real brands); on «как Web 2.0» the wave doubles; on «долбит как принц» every screen cuts at once to the мрачные-треды figure and the camera snaps to the one occupied chair seen from behind. Creepy, still, only the screens move."
+    },
+    {
+     "t": [
+      18.3,
+      22.2
+     ],
+     "lyric": "Я получал переводы криптой в перерывах от fuck'анья [слово 18+ вырезано]",
+     "idea": "v3 'gold' scene the owner loved (gold relief car, jump-crops, '+ 0.0007 BTC' plates) re-timed to kicks; incoming-transfer notifications slide in like a 2010s desktop wallet (generic, no real brand); the explicit half is NOT illustrated — the gold image glitches/censors itself (pixelate band) for that phrase."
+    },
+    {
+     "t": [
+      22.2,
+      25.92
+     ],
+     "lyric": "Звук долбит… (hook 2)",
+     "idea": "Hook 2 different: the 3D puzzle globe (own design, glossy early-2000s render, Cyrillic/code glyphs on pieces) rotating; each kick knocks a piece out (pieces fall with physics), by «как принц» the globe has a hole revealing darkness/the figure inside."
+    },
+    {
+     "t": [
+      25.92,
+      30.0
+     ],
+     "lyric": "Захавай таблетку и отдохни дома, я не хочу, чтобы ты была в сети (ха-ха-ха)",
+     "idea": "A login form (era-true, not Win98: a 2008 social-network-style login): password dots typing, 'Запомнить меня' unchecked by itself, status 'в сети' flips to 'не в сети'; one 3D ASCII pill drops onto the form on «таблетку»; «ха-ха-ха» = the form shakes/denies (wrong-password shake) three times on the syllables; cut on 30.0."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "t": [
+    30.0,
+    45.77
+   ],
+   "name": "Система",
+   "scenes": [
+    {
+     "t": [
+      30.0,
+      34.58
+     ],
+     "lyric": "Царапая руки, у тебя не выйдет скопировать всю мою боль (31.25–34.32)",
+     "idea": "REPLACED (owner rejected copy window AND screenshot-block): a CD-R «болванка» — 2000s piracy culture. A real-looking 3D blank CD (thin-film iridescent rainbow shader on the data side, silver/printable top, centre hub, light catching it) spinning in the dark; «Царапая руки» = with each kick a scratch is gouged into the data side (scratches catch the light, rainbow breaks along them); «у тебя не выйдет скопировать всю мою боль» = duplication fails: on kicks a COPY of the disc splits off beside it, but every copy comes out corrupted (datamoshed / pixel-sorted / missing sectors as black wedges) and shatters; by «боль» (34.32) the original is scratched all over and spins with a wobble, the failed copies' shards around it. No text, no dialogs."
+    },
+    {
+     "t": [
+      34.58,
+      38.4
+     ],
+     "lyric": "Застрял на системе, не чувствую мозг, разлагаюсь в инете, ебаный отброс (34.70–38.09)",
+     "idea": "«Застрял на системе» = real system freeze: spinning beach-ball cursor, windows «(не отвечает)», the real Force Quit window (captured). «не чувствую мозг» = a 3D ASCII BRAIN (same ascii3d material as skull/lock) rotating; «разлагаюсь в инете» = the brain decays into falling characters + the whole frame datamoshes/pixel-decays (chunk-1-v2 glitch kit). «ебаный отброс»: «ЕБАНЫЙ» full-screen first (37.34), then «ОТБРОС» slams over it and the two STROBE (alternating every 2–3 frames, then ОТБРОС wins) — bigger than ПРИНЦ, overscaled edge-to-edge, black + mint outline. Real freeze UI (Force Quit, «не отвечает») shown WITHOUT any lyric text inserted into dialogs."
+    },
+    {
+     "t": [
+      38.4,
+      41.96
+     ],
+     "lyric": "Я вышел с подземки на новый этаж, балахон закрывает гнилое лицо",
+     "idea": "subway_d stairs plate (its only use) with whole-frame treatment flips raw→Газета_neg→Гравюра_neg on kicks, climbing feel (slow push up the stairs); «балахон закрывает гнилое лицо» = the B_hood plate (hooded figure, face in shadow, not used elsewhere) — inside the hood's black face the crowned ASCII skull's eyes flicker for a few frames (continuity with «принц»)."
+    },
+    {
+     "t": [
+      41.96,
+      43.9
+     ],
+     "lyric": "Отрезан от реального мира (break 42.0–43.9, low energy)",
+     "idea": "The one deliberate stillness: the last image is CUT — a cursor lasso/scissor line slices across the frame and the cut piece drifts away into black, near-silent, slow; nothing else."
+    },
+    {
+     "t": [
+      43.9,
+      45.77
+     ],
+     "lyric": "моё тело содержит Web 2.0 (принц), Web",
+     "idea": "The owner-loved v3 'badge' scene at its original spot, upgraded to current quality: glossy WEB 2.0 gel button with wet-floor reflection, striped light-blue background, orange «БЕТА» starburst; the slam at 43.9; «(принц)» 45.29 = the starburst flips to «ПРИНЦ» for its duration; slam 45.77 hands over to chunk 4."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "t": [
+    45.77,
+    60.1
+   ],
+   "name": "В сети",
+   "scenes": [
+    {
+     "t": [
+      45.77,
+      49.23
+     ],
+     "lyric": "Перемещаюсь в сети, я не могу чувствовать любовь",
+     "idea": "OWNER REPLACED (traceroute/map dropped): a 3D ASCII SPIDER (ascii3d material, proper 8 legs, alternating-tetrapod gait, hinged leg segments) moving across its WEB — «сеть» = web — stepping from strand to strand on the kicks; the web itself drawn as ASCII strands catching light. Background: an Ornament-processed image (new Met CC0 engraving through lab.23ag.one/ornament, large export) — the spider sits on an Ornament surface. On «любовь» (≈48.6): an ASCII HEART breaks into two halves (zig-zag crack down the middle, halves split apart and drop), the spider freezes.",
+     "built": "Pholcid (cellar spider, owner ref): tiny traced ASCII body, 8 hair-thin long legs as one-glyph 3D polylines (high knee, sharp bend, joint knobs), slow fidget wave + gentle bob, steps on kicks+snares; per-frame extent check ≥88 px margin."
+    },
+    {
+     "t": [
+      49.23,
+      52.66
+     ],
+     "lyric": "Таблетка поедает моё сознание, я не уверен, что проснусь живой",
+     "idea": "OWNER REPLACED (melt-to-cursor rejected: «точно не это»). Game gag (he loved the Mario ?-block gag in chunk 1): the two-tone ASCII capsule becomes a CHOMPER — its red and cream halves are the jaws, hinged at the seam, opening and snapping shut on each kick/8th; it tears through the frame eating rows of ASCII content (the previous scene's web/Ornament background turned into ASCII text rows / a field of ASCII dots), leaving black behind — consciousness eaten row by row, arcade-maze style but our own design (no Pac-Man sprites/ghosts/maze copy). «я не уверен, что проснусь живой»: screen goes black, an arcade CONTINUE screen — big chunky pixel «CONTINUE?» with a countdown 9 → 8 → 7 … ticking on the beats (own pixel font, generic arcade look); on «живой» the countdown freezes on a number for a beat (unresolved), then hard cut to the next scene."
+    },
+    {
+     "t": [
+      52.66,
+      56.75
+     ],
+     "lyric": "Не верю ни Богу, ни людям, ни рыбам, ни сукам, я верю в бабло",
+     "idea": "Rhythmic cut list of The Met CC0 engravings (same family as the catalog thumbnails, new images only): an icon/saint (Бог), a crowd (людям), fish (рыбам), dogs (сукам) — each hard cut on its word and ripped away by the strip-tear glitch on the next kick; «бабло» = full-screen type moment «БАБЛО» (black heavy + mint outline, the liked device) over a public-domain banknote/coin engraving in Гравюра negative.",
+     "built": "Dürer Sudarium (close on «Не верю ни», snap out on «Богу»), Bruegel Kermis at Hoboken (людям), Big Fish Eat Little Fish (рыбам), Burgkmair «Aristotle and Phyllis» (сукам = women, Power-of-Women print, clothed; Met 430781), uncut Continental currency sheet (я верю → в бабло, negative + БАБЛО held to the 56.76 snare). Positive on the noun, Гравюра negative on the next «ни», strip tear on the next noun. Assets in assets/met4d (+manifest)."
+    },
+    {
+     "t": [
+      56.75,
+      60.1
+     ],
+     "lyric": "Они не могут шифроваться вечно, за ними уже выезжает ОМОН",
+     "idea": "A real «-----BEGIN PGP MESSAGE-----» block filling the screen gets decrypted live (characters resolving left→right into a plain line of the board thread), then the policemon plate (unused) with blue/red light strobing across the frame on each kick, getting faster into the 60.1 interlude.",
+     "built": "Board thread (chunk-1 markup) where every post is a real PGP armour block; centre post decrypts (sweep jumps on kicks 57.41/57.68) into a plain board line (>>48117 / забираем в 03:40 у выхода с подземки / нал, телефоны оставить дома — not lyric text), page reflows; police plate from «выезжает» 59.0: room lit blue/red per real hit (screen masked), 3-frame strobe from «ОМОН»."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "t": [
+    60.1,
+    83.9
+   ],
+   "name": "Знай своё место / припев ×2 / не в сети / тег (old chunks 5+6 merged)",
+   "sync": "ha4_syllables 63.113/63.218/63.429/63.559/63.704; chorus 2 = chorus 1 + 7.616 s; line C words and final hit 81.946 in web20.sync.json c5_notes",
+   "scenes": [
+    {
+     "t": [
+      60.07,
+      64.3
+     ],
+     "lyric": "Знай своё место, 3.0-долбоёб (ха-ха-ха)",
+     "idea": "HYPER-PILL eats the crowned skull: one traced 3D scene (skull+crown+two-tone capsule from c4_chomp, hinge jaws). Anticipation → «место» slam pins the skull down, crown knocked off spinning → bites on kicks 60.88/62.05/62.43 (bone removed + ASCII debris, impact frames) → 62.99 gulp → laugh from inside on ha4 (shell jolts/bulges) → swallow ring, settle on the 63.86 snare, hold one beat. Background: unused server-room plate as dim ASCII field.",
+     "why": "owner: «гипер таблетка съедает скелета»; approved motifs capsule + crowned skull"
+    },
+    {
+     "t": [
+      63.86,
+      68.26
+     ],
+     "lyric": "Звук долбит как Web 2.0 ×2, как принц",
+     "idea": "Chorus 1 (v2, LED analyser rejected): the web-2.0 profile of «принц» (real HTML page rendered by Chrome, generic «сеть 2.0», no brands) in a real Chrome window; loads on the 63.86 snare and its player AUTOPLAYS the track (real time/seek). Glitter tiles + Топ-8 (generated anon night avatars, in-engine treatments) flip on 1/8, blocks jolt on kicks, cuts on real hits. «Web 2.0» = lime glossy «web 2.0 β» wordmark slam (64.65) and the mood line (66.22), «принц» = pixel crown on the name. Out: ≤0.15 s pull-back to the desktop (browser over Bitcoin Core), cursor clicks the wallet.",
+     "why": "owner: «не оч нравится» the analyser → autoplay profile = the most web-2.0 thing"
+    },
+    {
+     "t": [
+      68.26,
+      71.46
+     ],
+     "lyric": "Я получал переводы криптой в перерывах от…",
+     "idea": "REAL Bitcoin Core 31.1 wallet (regtest, RU, captured from the app, never used): «Последние транзакции» fill on the kicks, night times 03:14–03:41, last one pending. No adult imagery.",
+     "why": "real crypto artefact, in-world"
+    },
+    {
+     "t": [
+      71.46,
+      75.48
+     ],
+     "lyric": "Звук долбит как Web 2.0 ×2, как принц",
+     "idea": "Chorus 2 = profile pimped: falling glitter, comments flood in on the snares, wordmark bigger (72.26), the page opens itself again in a 2nd window with a 2nd player from 0:00 (73.39), 2nd wordmark (73.84), CSS breaks in 3 steps on 74.35/74.52/74.80 (datamosh only on those hits), «принц» crown on the half-reflowed layout (75.28).",
+     "why": "measured step up: more layers, autoplay doubling, broken CSS"
+    },
+    {
+     "t": [
+      75.48,
+      76.24
+     ],
+     "lyric": "Захавай таблетку",
+     "idea": "one beat of the capsule: rises from the analyser floor, pulls back, rushes into the lens on «таблетку» → black.",
+     "why": "pill echo, justified by the word"
+    },
+    {
+     "t": [
+      76.24,
+      79.57
+     ],
+     "lyric": "…и отдохни дома, я не хочу, чтобы ты была в сети",
+     "idea": "faithful Windows XP Luna desktop at native size (Tahoma 11 px, 28 px captions, 30 px taskbar, Start with 4-colour flag, Quick Launch, tray + clock), generic messenger (menus, toolbar, display pictures, «печатает…», ⊟ groups, status icons by shape). Camera close: chat window → pans to the contact list as each contact goes offline per word → tray toast «Ника вышла из сети» + clock on «сети».",
+     "why": "owner: «пореалистичнее, нет значка в пуске»"
+    },
+    {
+     "t": [
+      79.57,
+      81.93
+     ],
+     "lyric": "(sung tail, music dies 81.25–81.9)",
+     "idea": "full-screen black «WEB 2.0» with mint outline + small «тёмный принц & silver gloria» over the dead messenger; CRT power-off (line → dot → black) as the music decays.",
+     "why": "liked type device; CRT power-off from the old scheme"
+    },
+    {
+     "t": [
+      81.93,
+      83.9
+     ],
+     "lyric": "(final hit 81.946, outro)",
+     "idea": "owner's tag: the 23AG end mark exactly as in the v3 film ending (src/v2/scenes2.js endSlam, unchanged) on the last hit; hard cut at 83.9.",
+     "why": "owner: «мой тег оставь также на последний удар»"
+    }
+   ]
+  }
+ ],
+ "refs": "Owner Pinterest board 'web 2.0 aesthetic': ~/films/showcase/refs/pinterest/sheet.jpg (+ p*.jpg). Motifs: XP Bliss hill (recreate procedurally, don't use the photo), XP/2000s icon clouds, error-popup cascades on the desktop, Aqua glass layouts, YouTube-2007 page, ASCII eye, 'WEB 2.0' globe, 'Weird wide web' glow text, dithered halftone hands with cursor (Creation of Adam), 'Welcome to the World Wide Web' ASCII globe, BSOD over Bliss, 'Totally not a virus' dolphin, iMac G4/Apple 2005.",
+ "album": "Тёмный принц album 'мрачные треды' (gloomy threads) — forum/imageboard threads at night; the track is about web 2.0 and crypto. The 'dark' version of the web-2.0 world: Bliss hill at night, dark forum themes, crypto wallets/transfer screens of the 2010s (blockchain explorer pages, Bitcoin-Qt wallet UI quoted), but lit like a thread at 3 a.m.",
+ "pending_after_final": [
+  "After the owner's final «да»: vertical 9:16 version for TikTok/Reels (1080x1920 or 2160x3840), recomposed per scene, not a centre crop",
+  "Avatar 23ag for TikTok and YouTube (from the 23AG end tag design)"
+ ],
+ "decisions_final": {
+  "1440p_master": "skipped by owner 2026-10-17 («не делай 1440, оставь так»); deliver 1080p horizontal + 1080x1920 vertical"
+ }
+}

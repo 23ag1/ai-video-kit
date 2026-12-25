@@ -1,0 +1,16 @@
+[
+  {
+    "file": "examples/03-madk1d/madk1d-cloth-kadr.jpg",
+    "project": "03-madk1d",
+    "what": "Кадр: логотип «MADK1D КРИПИПАСТЫ» на колышущейся бумаге-ткани, чёрный фон, людей в кадре нет",
+    "made_with": "Кодовый движок клипа: HTML-страница с render(t), ткань-бумага на Verlet (paper.js, three.js/Canvas2D), рендер Playwright (Chrome) + ffmpeg; генеративных моделей в этом фрагменте нет",
+    "source": "~/Desktop/Проекты/art/shorts/madk1d/6_renders/madk1d-cloth-test.mp4 (t=3,4 с)"
+  },
+  {
+    "file": "examples/03-madk1d/madk1d-cloth-5s.mp4",
+    "project": "03-madk1d",
+    "what": "Отрывок 5 с: тот же элемент в движении (тестовый рендер ткани 1080×1080, не финальный клип; финальные версии содержат кадры с людьми и не взяты)",
+    "made_with": "Кодовый движок клипа: HTML-страница с render(t), ткань-бумага на Verlet (paper.js, three.js/Canvas2D), рендер Playwright (Chrome) + ffmpeg; генеративных моделей в этом фрагменте нет",
+    "source": "~/Desktop/Проекты/art/shorts/madk1d/6_renders/madk1d-cloth-test.mp4 (1,8–6,8 с)"
+  }
+]

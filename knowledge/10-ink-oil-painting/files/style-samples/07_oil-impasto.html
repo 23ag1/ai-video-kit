@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>oil impasto</title>
+<style>html,body{margin:0;padding:0;background:#222}canvas{display:block;position:absolute;left:0;top:0;width:1200px;height:1500px}</style></head>
+<body><canvas id="c" width="1200" height="1500"></canvas>
+<script>
+(function(){
+"use strict";
+const W=1200,H=1500,T0=performance.now();
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const R=mulberry32(20261208);
+const PERM=new Uint8Array(512),GR=new Float32Array(512),GRY=new Float32Array(512);
+(function(){const r=mulberry32(77),p=new Uint8Array(256);for(let i=0;i<256;i++)p[i]=i;for(let i=255;i>0;i--){const j=(r()*(i+1))|0,t=p[i];p[i]=p[j];p[j]=t;}for(let i=0;i<512;i++){PERM[i]=p[i&255];const a=(p[i&255]/256)*6.2831853;GR[i]=Math.cos(a);GRY[i]=Math.sin(a);}})();
+function noise(x,y){const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,X=xi&255,Y=yi&255;
+const aa=PERM[PERM[X]+Y],ab=PERM[PERM[X]+Y+1],ba=PERM[PERM[X+1]+Y],bb=PERM[PERM[X+1]+Y+1];
+const u=xf*xf*xf*(xf*(xf*6-15)+10),v=yf*yf*yf*(yf*(yf*6-15)+10);
+const n00=GR[aa]*xf+GRY[aa]*yf,n10=GR[ba]*(xf-1)+GRY[ba]*yf,n01=GR[ab]*xf+GRY[ab]*(yf-1),n11=GR[bb]*(xf-1)+GRY[bb]*(yf-1);
+const a=n00+u*(n10-n00),b=n01+u*(n11-n01);return a+v*(b-a);}
+function fbm(x,y,o){let s=0,a=1,f=1,t=0;for(let i=0;i<o;i++){s+=a*noise(x*f,y*f);t+=a;a*=0.5;f*=2.03;}return 0.5+0.75*(s/t);}
+const sq=x=>x*x,cl=(x,a,b)=>x<a?a:x>b?b:x,mix=(a,b,t)=>a+(b-a)*t;
+const sm=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t);};
+function ramp(S,t,o){const n=S.length;if(t<=S[0][0]){o[0]=S[0][1];o[1]=S[0][2];o[2]=S[0][3];return;}for(let i=1;i<n;i++){if(t<=S[i][0]){const a=S[i-1],b=S[i],u=(t-a[0])/(b[0]-a[0]);o[0]=a[1]+(b[1]-a[1])*u;o[1]=a[2]+(b[2]-a[2])*u;o[2]=a[3]+(b[3]-a[3])*u;return;}}const l=S[n-1];o[0]=l[1];o[1]=l[2];o[2]=l[3];}
+
+/* ---------------- scene definition ---------------- */
+const SUN={x:775,y:812,r:54};
+const VORT=[{x:900,y:290,R:250,s:1.9},{x:640,y:190,R:150,s:-1.6},{x:1090,y:560,R:150,s:1.3}];
+let WX=0,WY=0;
+function warp(x,y){for(let i=0;i<VORT.length;i++){const v=VORT[i],dx=x-v.x,dy=y-v.y,th=v.s*Math.exp(-(dx*dx+dy*dy)/(v.R*v.R)),c=Math.cos(th),s=Math.sin(th);x=v.x+dx*c-dy*s;y=v.y+dx*s+dy*c;}WX=x;WY=y;}
+function cloudD(X,Y){warp(X,Y);const f=fbm(WX*0.0032+3.1,WY*0.0068+1.7,5);const vm=sm(40,260,Y)*(1-sm(560,790,Y));return cl((f-0.47)*3.4+vm*0.5-0.2,0,1);}
+function hillY(X){return 846-170*Math.exp(-sq((X-60)/330))-120*Math.exp(-sq((X-1120)/230))-38*Math.exp(-sq((X-470)/140))+70*(fbm(X*0.004,11.3,3)-0.5)*(0.35+0.65*sm(500,900,Math.abs(X-760)+300))+10*noise(X*0.05,3.3);}
+function fieldY(X){return 872+8*(fbm(X*0.01,2.2,2)-0.5);}
+const PP=[[0,775],[0.12,790],[0.3,848],[0.52,792],[0.76,640],[1,520]];
+function pathX(s){s=cl(s,0,1);const n=PP.length;let i=1;while(i<n-1&&s>PP[i][0])i++;const a=PP[i-1],b=PP[i];
+const m0=i>1?(b[1]-PP[i-2][1])/(b[0]-PP[i-2][0]):(b[1]-a[1])/(b[0]-a[0]);const m1=i<n-1?(PP[i+1][1]-a[1])/(PP[i+1][0]-a[0]):(b[1]-a[1])/(b[0]-a[0]);
+const h=b[0]-a[0],t=(s-a[0])/h,t2=t*t,t3=t2*t;return(2*t3-3*t2+1)*a[1]+(t3-2*t2+t)*h*m0+(-2*t3+3*t2)*b[1]+(t3-t2)*h*m1;}
+function pathHW(s){return 4+235*Math.pow(cl(s,0,1),1.35);}
+const TREES=[[285,790,90],[270,700,100],[300,600,105],[322,500,100],[340,405,90],[350,315,75],[345,240,50],[200,640,70],[210,540,65],[415,640,75],[425,545,70],[405,435,60],[262,425,55],[228,722,60],[385,722,65],[170,720,45],
+[1040,800,62],[1000,832,45],[1088,830,48],[1042,752,45],
+[560,858,30],[600,852,36],[640,860,30],[520,866,26],[690,862,24],[480,868,28]];
+const NT=TREES.length;
+const TRUNK=[[283,1010,21],[281,930,18],[277,860,16],[285,790,13],[1040,905,9],[1040,850,7]];
+function treeBox(X,Y){return(X>60&&X<560&&Y>150&&Y<900)||(X>920&&X<1160&&Y>680&&Y<930)||(Y>800&&Y<900&&X>440&&X<740);}
+let TL=0;
+function treeAt(X,Y){let best=-9,bi=-1;for(let i=0;i<NT;i++){const c=TREES[i],r=c[2],dx=X-c[0];if(dx>r*1.4||dx<-r*1.4)continue;const dy=Y-c[1];if(dy>r*1.4||dy<-r*1.4)continue;const v=1-Math.sqrt(dx*dx+dy*dy)/r;if(v>best){best=v;bi=i;}}
+if(bi<0)return false;best+=(fbm(X*0.028,Y*0.028,2)-0.5)*0.7+(noise(X*0.09,Y*0.09))*0.18;TL=bi;return best>0.04;}
+function trunkAt(X,Y){for(let i=0;i<TRUNK.length;i++){const a=TRUNK[i];if(i%4===3)continue;const b=TRUNK[i+1];if(!b||(i>=4&&i!==4))continue;
+// capsule distance
+const px=X-a[0],py=Y-a[1],bx=b[0]-a[0],by=b[1]-a[1],t=cl((px*bx+py*by)/(bx*bx+by*by),0,1),dx=px-bx*t,dy=py-by*t,r=mix(a[2],b[2],t);if(dx*dx+dy*dy<r*r)return true;}return false;}
+const WARM=[[0,1,.96,.72],[90,1,.88,.45],[170,.98,.68,.26],[290,.92,.46,.26],[430,.72,.36,.46],[620,.38,.34,.62],[900,.22,.30,.62]];
+const TCOL=[[0,.03,.07,.14],[.35,.04,.17,.25],[.6,.11,.32,.28],[.8,.48,.56,.20],[1,.92,.74,.24]];
+const O=[0,0,0],O2=[0,0,0];
+function skyCol(X,Y,o){const dx=X-SUN.x,dy=Y-SUN.y,ds=Math.hypot(dx,dy),t=cl(Y/850,0,1);let r,g,b;
+if(t<0.5){const u=t/0.5;r=mix(.06,.12,u);g=mix(.15,.36,u);b=mix(.50,.72,u);}else{const u=(t-.5)/.5;r=mix(.12,.36,u);g=mix(.36,.70,u);b=mix(.72,.80,u);}
+const nz=fbm(X*0.005,Y*0.008,3)-0.5;r+=nz*0.07;g+=nz*0.10;b+=nz*0.06;
+const gw=Math.exp(-Math.pow(ds/440,1.45)),band=0.5+0.5*Math.sin(ds*0.065+nz*5);
+ramp(WARM,ds+20*band,O);r=mix(r,O[0],gw*0.96);g=mix(g,O[1],gw*0.96);b=mix(b,O[2],gw*0.96);
+const cd=cloudD(X,Y);
+if(cd>0.02){const inv=1/(ds+1),cd2=cloudD(X-dx*inv*24,Y-dy*inv*24),lit=cl(0.5+(cd-cd2)*4.5,0,1),amt=lit*(0.25+0.75*cl(gw*1.8,0,1));
+ramp(WARM,ds*0.7+40,O2);const sr=0.20+nz*0.06,sg=0.20,sb=0.46+nz*0.08;
+const cr=mix(sr,mix(O2[0],1,0.2),amt),cg=mix(sg,mix(O2[1],1,0.2),amt),cb=mix(sb,mix(O2[2],1,0.2),amt),a=sm(0.16,0.6,cd)*0.93;
+r=mix(r,cr,a);g=mix(g,cg,a);b=mix(b,cb,a);}
+if(ds<SUN.r+3){const k=sm(SUN.r+3,SUN.r-3,ds);r=mix(r,1,k);g=mix(g,.96,k);b=mix(b,.72,k);}
+o[0]=r;o[1]=g;o[2]=b;}
+function hillCol(X,Y,o){const ds=Math.hypot(X-SUN.x,Y-SUN.y),f=fbm(X*0.008,Y*0.02,3)-0.5,glow=Math.exp(-ds/520);
+let r=mix(.13,.62,glow)+f*0.10,g=mix(.16,.34,glow)+f*0.08,b=mix(.40,.50,glow)+f*0.12;const dd=cl((Y-hillY(X))/150,0,1);r*=1-0.35*dd;g*=1-0.3*dd;b*=1-0.15*dd;o[0]=r;o[1]=g;o[2]=b;}
+function fieldCol(X,Y,o){const ps=cl((Y-872)/628,0,1),yy=Math.log(1+ps*8)*50,f1=0.5*fbm(X*0.0045,yy*0.35,3)+0.5*(0.5+0.5*Math.sin(yy*0.5+5*noise(X*0.003,yy*0.12))),f2=fbm(X*0.009+9,yy*0.8+3,3);
+const u=sm(.30,.66,f1);let r=mix(.34,.90,u),g=mix(.52,.68,u),b=mix(.20,.22,u);
+let k=sm(.56,.76,f2)*0.8;r=mix(r,.13,k);g=mix(g,.34,k);b=mix(b,.32,k);
+k=sm(.62,.80,fbm(X*0.006+20,yy*0.5,3))*0.6;r=mix(r,.42,k);g=mix(g,.27,k);b=mix(b,.52,k);
+const lit=Math.exp(-Math.hypot((X-775)*0.8,(Y-872)*1.6)/360);k=lit*0.55;r=mix(r,1,k);g=mix(g,.80,k);b=mix(b,.28,k);
+k=lit*0.2;r=mix(r,.96,k);g=mix(g,.5,k);b=mix(b,.15,k);
+const dk=1-0.5*ps*ps-0.22*sm(0.3,1,Math.abs(X-600)/700)*ps;r*=dk;g*=dk;b*=dk;
+// tree shadow
+const sx=X-283,sy=Y-1000;const tp=(sx*-0.27+sy*0.96),lp=(sx*0.96+sy*0.27);
+if(tp>0&&tp<360){const w=22+30*Math.sin(Math.min(tp/360,1)*2.0)*(1+0.4*noise(tp*0.02,3.1));const s=sm(w+10,w-10,Math.abs(lp));if(s>0){r=mix(r,r*0.38,s*0.85);g=mix(g,g*0.4,s*0.85);b=mix(b,b*0.62+0.04,s*0.85);}}
+
+o[0]=r;o[1]=g;o[2]=b;}
+let DXC=0;
+function pathInfo(Y){const s=(Y-872)/628;const xc=pathX(s);DXC=(pathX(s+0.01)-pathX(s-0.01))/(0.02*628);return xc;}
+function sceneAt(X,Y,o){
+if(treeBox(X,Y)){
+ if(trunkAt(X,Y)){const l=cl(0.35+(X-280)*0.012+(noise(X*0.1,Y*0.03)*0.4),0,1);o[0]=mix(.13,.52,l*l);o[1]=mix(.09,.32,l*l);o[2]=mix(.16,.28,l*l);return 4;}
+ if(treeAt(X,Y)){const c=TREES[TL],r=c[2],nx=(X-c[0])/r,ny=(Y-c[1])/r,right=TL<16;const lx=right?0.8:0.8,ly=right?0.3:0.55;
+ let lit=0.5+0.5*(nx*lx+ny*ly)+0.5*(fbm(X*0.03,Y*0.03,3)-0.5)+0.35*(fbm(X*0.075,Y*0.075,2)-0.5);lit=cl(lit-(TL<16?0.2:0.05)+(X>c[0]+r*0.3?0.1:0),0,1);ramp(TCOL,lit,o);return 4;}}
+if(Y<hillY(X)){skyCol(X,Y,o);return 0;}
+if(Y<fieldY(X)){hillCol(X,Y,o);return 1;}
+fieldCol(X,Y,o);
+const s=(Y-872)/628;if(s>0){const xc=pathInfo(Y),hw=pathHW(s),dx=X-xc,ad=Math.abs(dx),jit=(fbm(X*0.03,Y*0.03,2)-0.5)*hw*0.35;
+ const e=sm(hw*1.05+jit,hw*0.8+jit,ad);if(e>0){let pr=.94,pg=.72,pb=.54;const near=Math.exp(-s*3.2);pr=mix(pr,1,near);pg=mix(pg,.88,near);pb=mix(pb,.60,near);
+ const rut=Math.exp(-sq((ad-hw*0.5)/(hw*0.12+2)));pr=mix(pr,.45,rut*0.55);pg=mix(pg,.31,rut*0.55);pb=mix(pb,.55,rut*0.55);
+ const tx=(fbm(X*0.02,Y*0.05,3)-0.5)*0.25;pr+=tx;pg+=tx*0.7;pb+=tx*0.4;
+ const dk=1-0.35*s*s;o[0]=mix(o[0],pr*dk,e);o[1]=mix(o[1],pg*dk,e);o[2]=mix(o[2],pb*dk,e);return e>0.5?3:2;}}
+return 2;}
+
+const RW=600,RH=750;
+const refS=new Float32Array(RW*RH*3),lay=new Uint8Array(RW*RH);
+{const o=[0,0,0];for(let py=0;py<RH;py++)for(let px=0;px<RW;px++){const L=sceneAt(px*2+1,py*2+1,o),i=py*RW+px;lay[i]=L;refS[i*3]=o[0];refS[i*3+1]=o[1];refS[i*3+2]=o[2];}}
+function boxBlur(src,w,h,ch,r){const tmp=new Float32Array(src.length),dst=new Float32Array(src.length),n=2*r+1;
+for(let y=0;y<h;y++)for(let c=0;c<ch;c++){let s=0;for(let k=-r;k<=r;k++)s+=src[(y*w+cl(k,0,w-1))*ch+c];for(let x=0;x<w;x++){tmp[(y*w+x)*ch+c]=s/n;s+=src[(y*w+cl(x+r+1,0,w-1))*ch+c]-src[(y*w+cl(x-r,0,w-1))*ch+c];}}
+for(let x=0;x<w;x++)for(let c=0;c<ch;c++){let s=0;for(let k=-r;k<=r;k++)s+=tmp[(cl(k,0,h-1)*w+x)*ch+c];for(let y=0;y<h;y++){dst[(y*w+x)*ch+c]=s/n;s+=tmp[(cl(y+r+1,0,h-1)*w+x)*ch+c]-tmp[(cl(y-r,0,h-1)*w+x)*ch+c];}}return dst;}
+const refB1=boxBlur(refS,RW,RH,3,5),refB2=boxBlur(refS,RW,RH,3,2);
+const detail=new Float32Array(RW*RH);for(let y=1;y<RH-1;y++)for(let x=1;x<RW-1;x++){const i=(y*RW+x)*3;let d=0;for(let c=0;c<3;c++)d+=Math.abs(refS[i+3+c]-refS[i-3+c])+Math.abs(refS[i+RW*3+c]-refS[i-RW*3+c]);detail[y*RW+x]=d;}
+function refIdx(x,y){let px=(x*0.5)|0,py=(y*0.5)|0;if(px<0)px=0;else if(px>=RW)px=RW-1;if(py<0)py=0;else if(py>=RH)py=RH-1;return py*RW+px;}
+function layerOf(x,y){if(x<0||y<0||x>=W||y>=H)return 255;return lay[refIdx(x,y)];}
+console.log('ref done',(performance.now()-T0)|0);
+
+/* ---------------- direction field ---------------- */
+let DX=1,DY=0;
+function dirAt(x,y,L){let ax,ay;
+if(L===0){const a0=0.2+1.1*noise(x*0.0022,y*0.0035);ax=Math.cos(a0)*0.9;ay=Math.sin(a0)*0.9;
+ let dx=x-SUN.x,dy=y-SUN.y,r=Math.hypot(dx,dy)+1e-3,sw=1.35*Math.exp(-sq(r/340));ax+=-dy/r*sw;ay+=dx/r*sw;
+ for(let i=0;i<VORT.length;i++){const v=VORT[i];dx=x-v.x;dy=y-v.y;r=Math.hypot(dx,dy)+1e-3;const w=1.5*Math.exp(-sq(r/(v.R*0.9)));ax+=-dy/r*w;ay+=dx/r*w;}
+ {const sdx=x-SUN.x,sdy=y-SUN.y,sr=Math.hypot(sdx,sdy),wd=sm(78,40,sr);if(wd>0){ax=ax*(1-wd)+Math.cos(-0.45)*1.6*wd;ay=ay*(1-wd)+Math.sin(-0.45)*1.6*wd;}}}
+else if(L===1){const a=0.1*noise(x*0.01,y*0.02)*2+0.05*Math.sin(x*0.02);ax=Math.cos(a);ay=Math.sin(a);}
+else if(L===4){const a=-1.5708+(fbm(x*0.03,y*0.03,2)-0.5)*2.2;ax=Math.cos(a);ay=Math.sin(a);}
+else{const ps=cl((y-872)/628,0,1);let a=0.1*(x-775)/600*ps+(noise(x*0.004,y*0.01))*0.35;ax=Math.cos(a);ay=Math.sin(a);
+ if(ps>0.01){const xc=pathInfo(y),hw=pathHW(ps),w=sm(hw*1.2,hw*0.7,Math.abs(x-xc));if(w>0){let tx=DXC,ty=1;const l=Math.hypot(tx,ty);tx/=l;ty/=l;
+ if(tx*ax+ty*ay<0){tx=-tx;ty=-ty;}ax=mix(ax,tx,w);ay=mix(ay,ty,w);}}}
+const l=Math.hypot(ax,ay)||1;DX=ax/l;DY=ay/l;}
+
+/* ---------------- buffers ---------------- */
+const col=new Float32Array(W*H*3),hgt=new Float32Array(W*H),wv=new Float32Array(W*H),bare=new Float32Array(W*H);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const e=Math.min(x,y,W-x,H-y),ef=sm(150,0,e);bare[y*W+x]=sm(0.73,0.84,fbm(x*0.011+50,y*0.011+9,3)+0.10*ef);}
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const px=x/4.6,py=y/4.6,ix=Math.floor(px),iy=Math.floor(py),fx=px-ix,fy=py-iy;let hv;
+if(((ix+iy)&1)===0){hv=Math.sin(Math.PI*fy)*(0.65+0.35*Math.sin(Math.PI*fx));}else{hv=Math.sin(Math.PI*fx)*(0.65+0.35*Math.sin(Math.PI*fy));}
+const i=y*W+x;wv[i]=cl(0.1+0.8*hv+0.2*noise(x*0.21,y*0.21),0,1);const g=0.88+0.2*wv[i];col[i*3]=0.74*g;col[i*3+1]=0.56*g;col[i*3+2]=0.37*g;}
+console.log('buffers',(performance.now()-T0)|0);
+
+/* ---------------- stroke engine ---------------- */
+const MAXN=1400;
+const TP=new Float32Array(MAXN*2),SX=new Float32Array(MAXN),SY=new Float32Array(MAXN),NX=new Float32Array(MAXN),NY=new Float32Array(MAXN);
+const BO=new Float32Array(64),BE=new Float32Array(64),BL=new Float32Array(64),BCR=new Float32Array(64),BCG=new Float32Array(64),BCB=new Float32Array(64),BH=new Float32Array(64),BRAD=new Float32Array(64);
+function resample(np){let n=1,carry=0;SX[0]=TP[0];SY[0]=TP[1];
+for(let i=1;i<np;i++){const ax=TP[2*i-2],ay=TP[2*i-1];let dx=TP[2*i]-ax,dy=TP[2*i+1]-ay;const len=Math.hypot(dx,dy);if(len<1e-6)continue;dx/=len;dy/=len;let s=1-carry;
+while(s<=len&&n<MAXN){SX[n]=ax+dx*s;SY[n]=ay+dy*s;n++;s+=1;}carry=len-(s-1);}return n;}
+function drawStroke(np,w,C0,C1,C2,load0,hs,spc,rB){
+const n=resample(np);if(n<5)return;
+for(let i=0;i<n;i++){const a=i>3?i-3:0,b=i<n-4?i+3:n-1,tx=SX[b]-SX[a],ty=SY[b]-SY[a],l=Math.hypot(tx,ty)||1;NX[i]=-ty/l;NY[i]=tx/l;}
+const nb=Math.max(3,Math.min(60,Math.round(w/spc)));
+for(let j=0;j<nb;j++){BO[j]=((j+0.5)/nb-0.5)*w+(R()-0.5)*spc*0.6;BE[j]=n*(0.7+0.3*R());BL[j]=load0*(0.72+0.5*R());const jv=1+(R()-0.5)*0.2;
+BCR[j]=C0*jv+(R()-0.5)*0.03;BCG[j]=C1*jv+(R()-0.5)*0.03;BCB[j]=C2*jv+(R()-0.5)*0.03;BH[j]=0.65+0.7*R();BRAD[j]=rB*(0.8+0.5*R());}
+for(let i=0;i<n;i++){const cx=SX[i],cy=SY[i],nx=NX[i],ny=NY[i],sb=i<5?1.3:1;
+ for(let j=0;j<nb;j++){const be=BE[j];if(i>=be)continue;const off=BO[j],px=cx+nx*off,py=cy+ny*off,ix=(px+0.5)|0,iy=(py+0.5)|0;
+  if(ix<1||iy<1||ix>=W-1||iy>=H-1)continue;
+  const fall=1-i/be,L=BL[j]*(0.12+0.88*Math.sqrt(fall)),c0=(iy*W+ix)*3,pk=0.012+0.05*(1-L)*(1-L);
+  const br=BCR[j]+(col[c0]-BCR[j])*pk,bg=BCG[j]+(col[c0+1]-BCG[j])*pk,bb=BCB[j]+(col[c0+2]-BCB[j])*pk;BCR[j]=br;BCG[j]=bg;BCB[j]=bb;
+  const rr=BRAD[j]+0.55,hT=hs*(0.55+0.45*L)*BH[j]*sb*((j===0||j===nb-1)?1.3:1),dl=0.2+1.15*L,thr=L<0.5?0.2+(0.5-L)*1.5:-1;
+  for(let dy=-1;dy<=1;dy++){const yy=iy+dy,fy=yy-py;for(let dx=-1;dx<=1;dx++){const xx=ix+dx,fx=xx-px;let wg=1-Math.sqrt(fx*fx+fy*fy)/rr;if(wg<=0)continue;
+   const idx=yy*W+xx;let d=wg*dl;if(d>1)d=1;if(wv[idx]<thr)d*=0.1;{const bq=bare[idx];if(bq>0){let be=(bq-0.9*wv[idx])*8;be=be<0?0:be>1?1:be;d*=1-0.97*be;}}const ci=idx*3;
+   col[ci]+=(br-col[ci])*d;col[ci+1]+=(bg-col[ci+1])*d;col[ci+2]+=(bb-col[ci+2])*d;hgt[idx]+=(hT-hgt[idx])*d*0.9;}}}}
+// edge ridges of displaced paint
+if(w>=9&&load0>0.6){const rw=w*0.5+1.4;for(let i=2;i<n-2;i++){const fall=1-i/n;for(let s=-1;s<=1;s+=2){if(R()<0.25)continue;const px=SX[i]+NX[i]*rw*s,py=SY[i]+NY[i]*rw*s,ix=(px+0.5)|0,iy=(py+0.5)|0;if(ix<1||iy<1||ix>=W-1||iy>=H-1)continue;const idx=iy*W+ix,t=hs*(0.5+0.35*R())*(0.4+0.6*fall);if(hgt[idx]<t)hgt[idx]+=(t-hgt[idx])*0.4;}}}
+}
+// trace half stroke, returns count; writes into arr starting at idx0
+const HA=new Float32Array(1200),HB=new Float32Array(1200);
+function traceHalf(x,y,sg,maxLen,step,thr,rf,L,sr,sgc,sb,arr,minPts){let n=0,cx=x,cy=y,px=0,py=0;arr[0]=x;arr[1]=y;n=1;
+const steps=Math.min(500,(maxLen/step)|0);
+for(let k=0;k<steps;k++){dirAt(cx,cy,L);let dx=DX*sg,dy=DY*sg;if(k>0){if(dx*px+dy*py<0){dx=-dx;dy=-dy;}dx=0.62*dx+0.38*px;dy=0.62*dy+0.38*py;const l=Math.hypot(dx,dy)||1;dx/=l;dy/=l;}else if(k===0){}
+ cx+=dx*step;cy+=dy*step;px=dx;py=dy;if(cx<0||cy<0||cx>=W||cy>=H)break;
+ if(n>=minPts){if(layerOf(cx,cy)!==L)break;const i=refIdx(cx,cy)*3,d=Math.abs(rf[i]-sr)+Math.abs(rf[i+1]-sgc)+Math.abs(rf[i+2]-sb);if(d>thr)break;}
+ arr[2*n]=cx;arr[2*n+1]=cy;n++;}
+return n;}
+function buildStroke(x,y,len,thr,rf,L,sr,sg,sb,step){const half=len*0.5;const na=traceHalf(x,y,1,half,step,thr,rf,L,sr,sg,sb,HA,2),nb=traceHalf(x,y,-1,half,step,thr,rf,L,sr,sg,sb,HB,2);
+let n=0;for(let i=nb-1;i>=1;i--){TP[2*n]=HB[2*i];TP[2*n+1]=HB[2*i+1];n++;}for(let i=0;i<na;i++){TP[2*n]=HA[2*i];TP[2*n+1]=HA[2*i+1];n++;}return n;}
+const CC=[0,0,0];
+function pickColor(x,y,rf,jit){let sx=x,sy=y;if(R()<0.16){const a=R()*6.283,d=20+R()*70;sx+=Math.cos(a)*d;sy+=Math.sin(a)*d;}
+const i=refIdx(sx,sy)*3;let r=rf[i],g=rf[i+1],b=rf[i+2];const s=(R()-0.5)*2*jit,v=(R()-0.5)*2*jit;r+=s*0.6+v*0.5;g+=v*0.5;b+=-s*0.6+v*0.5;
+const l=0.3*r+0.59*g+0.11*b,sat=1.06+R()*0.24;r=l+(r-l)*sat;g=l+(g-l)*sat;b=l+(b-l)*sat;CC[0]=cl(r,0,1);CC[1]=cl(g,0,1);CC[2]=cl(b,0,1);}
+const LORD=[0,1,2,3,4];
+function widthScale(x,y,L){if(L===0)return 1;if(L===1)return 0.62;if(L===4)return 0.7;const ps=cl((y-872)/628,0,1);return 0.42+0.95*ps;}
+function runPass(cfg){const items=[];const g=cfg.grid;
+for(let gy=-g;gy<H+g;gy+=g)for(let gx=-g;gx<W+g;gx+=g){const x=gx+(R()-0.5)*g*1.1,y=gy+(R()-0.5)*g*1.1;if(x<0||y<0||x>=W||y>=H)continue;
+ if(cfg.keep){const p=cfg.keep(x,y);if(R()>p)continue;}items.push({x:x,y:y,L:layerOf(x,y),k:R()});}
+items.sort((a,b)=>(a.L-b.L)||(a.k-b.k));const gt=(L)=>(L===2||L===3)?1.5:1;
+for(let q=0;q<items.length;q++){const it=items[q],L=it.L,fp=widthScale(it.x,it.y,L),w=cfg.w*fp*(0.8+0.4*R()),len=cfg.len*(L===0?1.35:Math.sqrt(fp))*(0.7+0.6*R());
+ if(cfg.skip&&R()<cfg.skip)continue;pickColor(it.x,it.y,cfg.rf,cfg.jit);const sr=refS[refIdx(it.x,it.y)*3];
+ const i0=refIdx(it.x,it.y)*3,n=buildStroke(it.x,it.y,len*((L===2)?1.25:1),cfg.thr*gt(L),cfg.rf,L,cfg.rf[i0],cfg.rf[i0+1],cfg.rf[i0+2],3);if(n<2)continue;
+ drawStroke(n,Math.max(5,w),CC[0],CC[1],CC[2],cfg.load*(0.85+0.3*R()),cfg.hs,cfg.spc*Math.max(0.7,Math.sqrt(fp)),cfg.rB);}}
+// accent: stroke along explicit polyline given by function
+function arcStroke(cx,cy,r,a0,len,w,c,load,hs,spc,rB){let n=0;const da=3/r;for(let s=0;s<len;s+=3){const a=a0+s/r;TP[2*n]=cx+Math.cos(a)*r;TP[2*n+1]=cy+Math.sin(a)*r;n++;}if(n>=3)drawStroke(n,w,c[0],c[1],c[2],load,hs,spc,rB);}
+function dabAt(x,y,ang,len,w,c,load,hs,spc,rB){let n=0;const dx=Math.cos(ang),dy=Math.sin(ang);for(let s=-len/2;s<=len/2;s+=3){TP[2*n]=x+dx*s;TP[2*n+1]=y+dy*s;n++;}if(n>=3)drawStroke(n,w,c[0],c[1],c[2],load,hs,spc,rB);}
+function flowStroke(x,y,len,w,c,load,hs,spc,rB){const L=layerOf(x,y);if(L===255)return;const i0=refIdx(x,y)*3;const n=buildStroke(x,y,len,0.5,refS,L,refS[i0],refS[i0+1],refS[i0+2],3);if(n>=2)drawStroke(n,w,c[0],c[1],c[2],load,hs,spc,rB);}
+
+// pass 1: toned underpainting (thin)
+runPass({grid:24,w:46,len:130,thr:0.5,rf:refB1,jit:0.05,load:0.62,hs:0.28,spc:3.6,rB:1.5});
+console.log('pass1',(performance.now()-T0)|0);
+// pass 2: body colour
+runPass({grid:15,w:28,len:95,thr:0.5,rf:refB2,jit:0.09,load:0.9,hs:0.8,spc:2.9,rB:1.05,skip:0.04});
+console.log('pass2',(performance.now()-T0)|0);
+// pass 3: detail, impasto
+runPass({grid:10,w:14,len:52,thr:0.3,rf:refS,jit:0.13,load:1.0,hs:1.0,spc:2.3,rB:0.9,keep:(x,y)=>{const d=detail[refIdx(x,y)];return cl(0.16+3.0*d,0,0.8);}});
+console.log('pass3',(performance.now()-T0)|0);
+
+/* ---------------- accents ---------------- */
+const tmpc=[0,0,0];
+// sun disc core
+for(let k=0;k<7;k++){const a0=R()*6.28;arcStroke(SUN.x,SUN.y,60,a0,40+R()*60,6+R()*3,[.99,.66,.24],1,1.1,2.2,0.9);}
+for(let k=0;k<16;k++){const a=R()*6.28,d=Math.sqrt(R())*34;const cs=[[1,1,.94],[1,.99,.88],[1,1,.97],[1,.97,.80]];const c=cs[(R()*4)|0];dabAt(SUN.x+Math.cos(a)*d,SUN.y+Math.sin(a)*d,-0.45+(R()-0.5)*0.4,34+R()*26,11+R()*5,c,1,1.2,2.6,1.0);}
+// halo rings
+for(let k=0;k<190;k++){const r=76+Math.pow(R(),0.85)*240,a=R()*6.283;ramp(WARM,r*1.05+(R()-0.5)*50,O);const j=(R()-0.5)*0.08;tmpc[0]=cl(O[0]+j,0,1);tmpc[1]=cl(O[1]+j*0.6,0,1);tmpc[2]=cl(O[2]+j*0.3,0,1);
+ const len=34+R()*80,ya=SUN.y+Math.sin(a)*r;if(ya>hillY(SUN.x+Math.cos(a)*r)-8)continue;arcStroke(SUN.x,SUN.y,r,a,len,10+R()*8,tmpc,0.95,1.0,2.4,0.95);}
+// cloud accents following the flow
+for(let k=0;k<420;k++){const x=R()*W,y=R()*(hillY(x)-30);if(layerOf(x,y)!==0)continue;const cd=cloudD(x,y);if(cd<0.25)continue;const i=refIdx(x,y)*3;
+ let r=refS[i],g=refS[i+1],b=refS[i+2];const push=1.28;r=cl(0.5+(r-0.5)*push,0,1);g=cl(0.5+(g-0.5)*push,0,1);b=cl(0.5+(b-0.5)*push,0,1);tmpc[0]=r;tmpc[1]=g;tmpc[2]=b;flowStroke(x,y,70,13+R()*8,tmpc,0.95,1.0,2.6,1.0);}
+// tree rim light + dark accents
+for(let k=0;k<900;k++){const x=60+R()*500,y=170+R()*730;if(layerOf(x,y)!==4)continue;
+ if(layerOf(x+9,y-2)===4&&layerOf(x+9,y+7)===4)continue;const cs=[[.80,.78,.25],[.94,.70,.22],[.62,.72,.28],[.97,.84,.40]];const c=cs[(R()*4)|0];
+ dabAt(x,y,-1.3+(R()-0.5)*1.2,16+R()*14,6+R()*5,c,0.95,1.0,2.0,0.85);}
+for(let k=0;k<260;k++){const x=120+R()*420,y=200+R()*600;if(layerOf(x,y)!==4)continue;if(layerOf(x+14,y)!==4||layerOf(x-14,y)!==4)continue;
+ const cs=[[.05,.12,.22],[.10,.22,.34],[.20,.14,.36],[.04,.16,.18]];const c=cs[(R()*4)|0];dabAt(x,y,-1.5+(R()-0.5)*1.4,16+R()*16,7+R()*5,c,0.95,1.0,2.2,0.9);}
+// field accents
+for(let k=0;k<620;k++){const y=905+Math.pow(R(),0.8)*590,x=R()*W;const L=layerOf(x,y);if(L!==2)continue;if(fbm(x*0.006+7,y*0.008,3)<0.56)continue;const ps=cl((y-872)/628,0,1);
+ const cs=[[.86,.18,.10],[.93,.40,.10],[.98,.82,.30],[.84,.2,.14],[.55,.72,.26],[.98,.9,.55],[.80,.16,.12]];const c=cs[(R()*7)|0];
+ dabAt(x,y,(R()-0.5)*0.7,(10+R()*18)*(0.5+ps),(5+R()*5)*(0.45+0.9*ps),c,0.95,1.1,2.0,0.9);}
+// path highlights
+for(let k=0;k<110;k++){const s=0.04+R()*0.9,y=872+s*628,xc=pathX(s),hw=pathHW(s),x=xc+(R()-0.5)*hw*1.2;const cs=[[1,.88,.66],[.98,.74,.60],[.92,.62,.62],[1,.94,.78]];const c=cs[(R()*4)|0];
+ pathInfo(y);const a=Math.atan2(1,DXC);dabAt(x,y,a,(18+R()*26)*(0.4+s),(6+8*s)*(0.6+R()*0.6),c,0.95,1.0,2.2,0.9);}
+// sky dark accents in upper corners
+for(let k=0;k<180;k++){const x=R()*W,y=R()*320;if(layerOf(x,y)!==0)continue;const cs=[[.08,.12,.42],[.14,.20,.58],[.22,.18,.50]];const c=cs[(R()*3)|0];flowStroke(x,y,70,13+R()*8,c,0.9,0.9,2.7,1.0);}
+console.log('accents',(performance.now()-T0)|0);
+
+/* ---------------- lighting ---------------- */
+const hl=new Float32Array(W*H);
+for(let i=0;i<W*H;i++){hl[i]=hgt[i]+0.07*wv[i]*(1-cl(hgt[i]/0.25,0,1));}
+const hb=boxBlur(hgt,W,H,1,4);
+const img=new ImageData(W,H),px=img.data;
+const S=2.4;let Lx=-0.52,Ly=-0.62,Lz=0.58;{const l=Math.hypot(Lx,Ly,Lz);Lx/=l;Ly/=l;Lz/=l;}
+let Hx=Lx,Hy=Ly,Hz=Lz+1;{const l=Math.hypot(Hx,Hy,Hz);Hx/=l;Hy/=l;Hz/=l;}
+for(let y=0;y<H;y++){const ym=y>0?y-1:0,yp=y<H-1?y+1:y;for(let x=0;x<W;x++){const xm=x>0?x-1:0,xp=x<W-1?x+1:x,i=y*W+x;
+ const gx=(hl[y*W+xp]-hl[y*W+xm])*0.5*S,gy=(hl[yp*W+x]-hl[ym*W+x])*0.5*S,inv=1/Math.sqrt(gx*gx+gy*gy+1);
+ const nl=(-gx*Lx-gy*Ly+Lz)*inv;let sh=1+1.5*(nl-Lz);sh=cl(sh,0.5,1.6);
+ const nh=(-gx*Hx-gy*Hy+Hz)*inv;let sp=0;if(nh>0){sp=Math.pow(nh,34)*0.3*cl(hgt[i]*1.3,0.1,1.2);}
+ const ao=1-cl((hb[i]-hgt[i])*1.1,0,0.3);
+ const ci=i*3,k=i*4;let r=col[ci]*sh*ao+sp*1.0,g=col[ci+1]*sh*ao+sp*0.96,b=col[ci+2]*sh*ao+sp*0.88;
+ px[k]=cl(r*255,0,255);px[k+1]=cl(g*255,0,255);px[k+2]=cl(b*255,0,255);px[k+3]=255;}}
+document.getElementById('c').getContext('2d').putImageData(img,0,0);
+console.log('done',(performance.now()-T0)|0);
+})();
+</script></body></html>

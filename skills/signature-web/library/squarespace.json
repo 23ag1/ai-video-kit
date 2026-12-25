@@ -1,0 +1,122 @@
+{
+  "url": "https://brand.squarespace.com/",
+  "data": {
+    "fontSize": {
+      "15px": 1,
+      "24px": 17,
+      "85px": 6,
+      "20px": 4,
+      "80px": 2,
+      "9.6px": 7
+    },
+    "lineHeight": {
+      "22px": 4,
+      "64px": 2,
+      "26.4px": 1,
+      "12.48px": 3
+    },
+    "letterSpacing": {
+      "-0.48px": 9,
+      "-3.4px": 6,
+      "-0.8px": 4,
+      "-3.2px": 2,
+      "-0.96px": 8,
+      "-0.16px": 1
+    },
+    "fontFamily": {
+      "ClarksonSerifLightItalic": 1,
+      "Clarkson": 30,
+      "ClarksonLight": 6
+    },
+    "fontWeight": {
+      "300": 1,
+      "400": 36
+    },
+    "spacing": {
+      "90px": 1,
+      "5px": 1,
+      "-5px": 5,
+      "normal 20px": 3,
+      "10px": 4,
+      "25px": 2,
+      "48px": 2,
+      "2.4px": 1,
+      "-450px": 12,
+      "88px": 4,
+      "11.2px": 2,
+      "20px": 4,
+      "19px": 1,
+      "17px": 1,
+      "7px": 2
+    },
+    "radius": {
+      "50%": 1
+    },
+    "shadow": {},
+    "transition": {
+      "0s": 149,
+      "0.3s": 5,
+      "0.2s": 6,
+      "0.4s": 6,
+      "2s": 2,
+      "0.5s": 4,
+      "0.6s": 1
+    },
+    "easing": {
+      "ease": 164,
+      "cubic-bezier(0.215, 0.61, 0.355, 1)": 6,
+      "cubic-bezier(0.645, 0.045, 0.355, 1)": 2,
+      "cubic-bezier(0.39, 0.575, 0.565, 1)": 1
+    },
+    "colorText": {
+      "rgb(255, 255, 255)": 30,
+      "rgb(207, 207, 207)": 7
+    },
+    "colorBg": {
+      "rgb(17, 17, 17)": 9,
+      "rgb(255, 255, 255)": 2,
+      "rgb(0, 0, 0)": 4,
+      "rgb(42, 26, 13)": 1,
+      "rgba(0, 0, 0, 0.5)": 2
+    },
+    "animation": {}
+  },
+  "canvases": [
+    {
+      "w": 305,
+      "h": 371
+    }
+  ],
+  "textNodes": 43,
+  "sections": [],
+  "container": [
+    1440,
+    1440
+  ],
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 901,
+  "fontsLoaded": [
+    "Clarkson 300",
+    "Clarkson 400",
+    "Clarkson 500",
+    "Clarkson 600",
+    "Clarkson 700",
+    "ClarksonSerifLight 300",
+    "ClarksonSerifLightItalic 300",
+    "ClarksonSerifRegular 400",
+    "ClarksonSerifRegularItalic 400",
+    "ClarksonSerifMedium 500",
+    "ClarksonSerifMediumItalic 500",
+    "ClarksonCondensed 900"
+  ],
+  "weights": {
+    "js": 0,
+    "css": 320,
+    "image": 40442,
+    "font": 0,
+    "total": 53807
+  }
+}

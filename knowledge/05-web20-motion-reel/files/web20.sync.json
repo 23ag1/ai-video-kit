@@ -1,0 +1,4582 @@
+{
+ "encode_offset_ms": 0.0,
+ "fix": "Не нужен. Кросс-корреляция аудио chunk1_v5.mp4 с web20.wav[0:15.3] даёт 0.00 ms (подвыборочно, ρ=0.997, одинаково на окнах 0/4/8/12 с); start_time аудио и видео = 0. Рассинхрон не из кодирования.",
+ "visual_lead_s": 0.0167,
+ "grid_correction": {
+  "beat_shift_s": 0.0166,
+  "note": "kick-транзиенты в грув-части (15.3–84 с) в среднем на +17 мс ПОЗЖЕ beats из web20.grid.json; сдвиньте beats/bars на +0.015 с"
+ },
+ "key_events": {
+  "stab": {
+   "t": 3.878,
+   "grid": 3.855,
+   "delta_ms": 23
+  },
+  "drop1": {
+   "t": 15.298,
+   "grid": 15.283,
+   "delta_ms": 15
+  },
+  "drop2": {
+   "t": 22.917,
+   "grid": 22.902,
+   "delta_ms": 15
+  }
+ },
+ "kicks_precise": [
+  {
+   "t": 0.8555,
+   "strength": 0.1325,
+   "nearest_grid_beat": 0.997,
+   "delta_ms": -141.5351
+  },
+  {
+   "t": 1.3465,
+   "strength": 0.1639,
+   "nearest_grid_beat": 1.474,
+   "delta_ms": -127.4921
+  },
+  {
+   "t": 1.7648,
+   "strength": 0.1688,
+   "nearest_grid_beat": 1.95,
+   "delta_ms": -185.2381
+  },
+  {
+   "t": 2.1232,
+   "strength": 0.194,
+   "nearest_grid_beat": 1.95,
+   "delta_ms": 173.1973
+  },
+  {
+   "t": 2.7197,
+   "strength": 0.2004,
+   "nearest_grid_beat": 2.902,
+   "delta_ms": -182.2948
+  },
+  {
+   "t": 7.519,
+   "strength": 0.2001,
+   "nearest_grid_beat": 7.664,
+   "delta_ms": -145.0204
+  },
+  {
+   "t": 10.8445,
+   "strength": 0.2517,
+   "nearest_grid_beat": 10.997,
+   "delta_ms": -152.4649
+  },
+  {
+   "t": 13.1793,
+   "strength": 0.1793,
+   "nearest_grid_beat": 13.378,
+   "delta_ms": -198.6576
+  },
+  {
+   "t": 15.2996,
+   "strength": 0.9733,
+   "nearest_grid_beat": 15.283,
+   "delta_ms": 16.6372
+  },
+  {
+   "t": 15.5062,
+   "strength": 0.8971,
+   "nearest_grid_beat": 15.283,
+   "delta_ms": 223.2132
+  },
+  {
+   "t": 16.7296,
+   "strength": 0.9762,
+   "nearest_grid_beat": 16.712,
+   "delta_ms": 17.5918
+  },
+  {
+   "t": 16.937,
+   "strength": 0.943,
+   "nearest_grid_beat": 16.712,
+   "delta_ms": 224.9841
+  },
+  {
+   "t": 17.3766,
+   "strength": 0.8294,
+   "nearest_grid_beat": 17.188,
+   "delta_ms": 188.576
+  },
+  {
+   "t": 17.6827,
+   "strength": 0.8652,
+   "nearest_grid_beat": 17.664,
+   "delta_ms": 18.6984
+  },
+  {
+   "t": 18.7497,
+   "strength": 0.21,
+   "nearest_grid_beat": 18.616,
+   "delta_ms": 133.7052
+  },
+  {
+   "t": 19.1131,
+   "strength": 0.9532,
+   "nearest_grid_beat": 19.093,
+   "delta_ms": 20.0612
+  },
+  {
+   "t": 19.3026,
+   "strength": 0.8343,
+   "nearest_grid_beat": 19.093,
+   "delta_ms": 209.6304
+  },
+  {
+   "t": 20.0644,
+   "strength": 0.9581,
+   "nearest_grid_beat": 20.045,
+   "delta_ms": 19.3764
+  },
+  {
+   "t": 20.2626,
+   "strength": 0.8383,
+   "nearest_grid_beat": 20.045,
+   "delta_ms": 217.6304
+  },
+  {
+   "t": 21.0117,
+   "strength": 0.7723,
+   "nearest_grid_beat": 20.997,
+   "delta_ms": 14.6553
+  },
+  {
+   "t": 21.4873,
+   "strength": 0.8044,
+   "nearest_grid_beat": 21.474,
+   "delta_ms": 13.2562
+  },
+  {
+   "t": 22.9178,
+   "strength": 0.9601,
+   "nearest_grid_beat": 22.902,
+   "delta_ms": 15.7551
+  },
+  {
+   "t": 24.3494,
+   "strength": 0.9728,
+   "nearest_grid_beat": 24.331,
+   "delta_ms": 18.4331
+  },
+  {
+   "t": 24.5472,
+   "strength": 0.9506,
+   "nearest_grid_beat": 24.331,
+   "delta_ms": 216.1655
+  },
+  {
+   "t": 24.7822,
+   "strength": 0.7896,
+   "nearest_grid_beat": 24.807,
+   "delta_ms": -24.7778
+  },
+  {
+   "t": 25.0011,
+   "strength": 0.826,
+   "nearest_grid_beat": 24.807,
+   "delta_ms": 194.1338
+  },
+  {
+   "t": 25.3018,
+   "strength": 0.8673,
+   "nearest_grid_beat": 25.283,
+   "delta_ms": 18.8367
+  },
+  {
+   "t": 26.7324,
+   "strength": 1.0046,
+   "nearest_grid_beat": 26.712,
+   "delta_ms": 20.4036
+  },
+  {
+   "t": 26.93,
+   "strength": 0.8262,
+   "nearest_grid_beat": 26.712,
+   "delta_ms": 218.0454
+  },
+  {
+   "t": 27.6399,
+   "strength": 0.9402,
+   "nearest_grid_beat": 27.664,
+   "delta_ms": -24.1361
+  },
+  {
+   "t": 27.8814,
+   "strength": 0.8221,
+   "nearest_grid_beat": 27.664,
+   "delta_ms": 217.3832
+  },
+  {
+   "t": 28.275,
+   "strength": 0.9421,
+   "nearest_grid_beat": 28.14,
+   "delta_ms": 135.0113
+  },
+  {
+   "t": 28.631,
+   "strength": 0.78,
+   "nearest_grid_beat": 28.616,
+   "delta_ms": 15.0431
+  },
+  {
+   "t": 28.8206,
+   "strength": 0.8729,
+   "nearest_grid_beat": 28.616,
+   "delta_ms": 204.6349
+  },
+  {
+   "t": 29.11,
+   "strength": 0.8269,
+   "nearest_grid_beat": 29.093,
+   "delta_ms": 17.0227
+  },
+  {
+   "t": 29.7642,
+   "strength": 0.2368,
+   "nearest_grid_beat": 29.569,
+   "delta_ms": 195.2177
+  },
+  {
+   "t": 30.0634,
+   "strength": 0.1937,
+   "nearest_grid_beat": 30.045,
+   "delta_ms": 18.4467
+  },
+  {
+   "t": 30.4998,
+   "strength": 0.5809,
+   "nearest_grid_beat": 30.521,
+   "delta_ms": -21.1587
+  },
+  {
+   "t": 30.9212,
+   "strength": 0.728,
+   "nearest_grid_beat": 30.997,
+   "delta_ms": -75.7528
+  },
+  {
+   "t": 31.9302,
+   "strength": 0.6945,
+   "nearest_grid_beat": 31.95,
+   "delta_ms": -19.7959
+  },
+  {
+   "t": 32.1375,
+   "strength": 0.5621,
+   "nearest_grid_beat": 31.95,
+   "delta_ms": 187.4603
+  },
+  {
+   "t": 32.5038,
+   "strength": 0.3316,
+   "nearest_grid_beat": 32.426,
+   "delta_ms": 77.8095
+  },
+  {
+   "t": 32.9223,
+   "strength": 0.7205,
+   "nearest_grid_beat": 32.902,
+   "delta_ms": 20.3356
+  },
+  {
+   "t": 33.2598,
+   "strength": 0.5103,
+   "nearest_grid_beat": 33.378,
+   "delta_ms": -118.1814
+  },
+  {
+   "t": 33.7431,
+   "strength": 0.534,
+   "nearest_grid_beat": 33.855,
+   "delta_ms": -111.8934
+  },
+  {
+   "t": 34.1113,
+   "strength": 0.6027,
+   "nearest_grid_beat": 34.331,
+   "delta_ms": -219.7302
+  },
+  {
+   "t": 34.5408,
+   "strength": 0.7803,
+   "nearest_grid_beat": 34.331,
+   "delta_ms": 209.7937
+  },
+  {
+   "t": 36.248,
+   "strength": 0.7824,
+   "nearest_grid_beat": 36.235,
+   "delta_ms": 13.0499
+  },
+  {
+   "t": 36.422,
+   "strength": 0.7399,
+   "nearest_grid_beat": 36.235,
+   "delta_ms": 186.9955
+  },
+  {
+   "t": 36.7303,
+   "strength": 0.8235,
+   "nearest_grid_beat": 36.712,
+   "delta_ms": 18.3175
+  },
+  {
+   "t": 37.2042,
+   "strength": 0.4354,
+   "nearest_grid_beat": 37.188,
+   "delta_ms": 16.1723
+  },
+  {
+   "t": 37.685,
+   "strength": 0.7852,
+   "nearest_grid_beat": 37.664,
+   "delta_ms": 21.034
+  },
+  {
+   "t": 38.1563,
+   "strength": 0.9266,
+   "nearest_grid_beat": 38.14,
+   "delta_ms": 16.3265
+  },
+  {
+   "t": 38.3569,
+   "strength": 0.8159,
+   "nearest_grid_beat": 38.14,
+   "delta_ms": 216.9388
+  },
+  {
+   "t": 38.6805,
+   "strength": 0.8069,
+   "nearest_grid_beat": 38.616,
+   "delta_ms": 64.5215
+  },
+  {
+   "t": 39.4203,
+   "strength": 0.9443,
+   "nearest_grid_beat": 39.569,
+   "delta_ms": -148.6599
+  },
+  {
+   "t": 39.8997,
+   "strength": 0.9236,
+   "nearest_grid_beat": 40.045,
+   "delta_ms": -145.3401
+  },
+  {
+   "t": 40.2306,
+   "strength": 0.718,
+   "nearest_grid_beat": 40.045,
+   "delta_ms": 185.6349
+  },
+  {
+   "t": 40.5376,
+   "strength": 0.5757,
+   "nearest_grid_beat": 40.521,
+   "delta_ms": 16.5737
+  },
+  {
+   "t": 41.2537,
+   "strength": 0.8364,
+   "nearest_grid_beat": 41.474,
+   "delta_ms": -220.2812
+  },
+  {
+   "t": 41.4899,
+   "strength": 0.9234,
+   "nearest_grid_beat": 41.474,
+   "delta_ms": 15.8639
+  },
+  {
+   "t": 43.8688,
+   "strength": 0.857,
+   "nearest_grid_beat": 43.855,
+   "delta_ms": 13.8435
+  },
+  {
+   "t": 44.0586,
+   "strength": 0.8137,
+   "nearest_grid_beat": 43.855,
+   "delta_ms": 203.5714
+  },
+  {
+   "t": 44.3473,
+   "strength": 0.8481,
+   "nearest_grid_beat": 44.331,
+   "delta_ms": 16.3469
+  },
+  {
+   "t": 45.2966,
+   "strength": 0.2396,
+   "nearest_grid_beat": 45.283,
+   "delta_ms": 13.5986
+  },
+  {
+   "t": 45.7777,
+   "strength": 0.9577,
+   "nearest_grid_beat": 45.759,
+   "delta_ms": 18.7324
+  },
+  {
+   "t": 46.4892,
+   "strength": 0.5565,
+   "nearest_grid_beat": 46.712,
+   "delta_ms": -222.7937
+  },
+  {
+   "t": 48.8734,
+   "strength": 0.8657,
+   "nearest_grid_beat": 49.093,
+   "delta_ms": -219.5533
+  },
+  {
+   "t": 49.5447,
+   "strength": 0.9313,
+   "nearest_grid_beat": 49.569,
+   "delta_ms": -24.3288
+  },
+  {
+   "t": 49.7761,
+   "strength": 0.8619,
+   "nearest_grid_beat": 49.569,
+   "delta_ms": 207.0771
+  },
+  {
+   "t": 51.4933,
+   "strength": 0.8808,
+   "nearest_grid_beat": 51.474,
+   "delta_ms": 19.3107
+  },
+  {
+   "t": 51.8472,
+   "strength": 1.0154,
+   "nearest_grid_beat": 51.95,
+   "delta_ms": -102.7664
+  },
+  {
+   "t": 52.4397,
+   "strength": 0.7826,
+   "nearest_grid_beat": 52.426,
+   "delta_ms": 13.7279
+  },
+  {
+   "t": 52.6791,
+   "strength": 0.8906,
+   "nearest_grid_beat": 52.902,
+   "delta_ms": -222.8844
+  },
+  {
+   "t": 53.5188,
+   "strength": 0.2756,
+   "nearest_grid_beat": 53.378,
+   "delta_ms": 140.7755
+  },
+  {
+   "t": 54.351,
+   "strength": 0.7173,
+   "nearest_grid_beat": 54.331,
+   "delta_ms": 19.9977
+  },
+  {
+   "t": 55.316,
+   "strength": 0.7938,
+   "nearest_grid_beat": 55.283,
+   "delta_ms": 32.9864
+  },
+  {
+   "t": 56.4877,
+   "strength": 0.8746,
+   "nearest_grid_beat": 56.712,
+   "delta_ms": -224.2902
+  },
+  {
+   "t": 57.4073,
+   "strength": 0.8621,
+   "nearest_grid_beat": 57.188,
+   "delta_ms": 219.3469
+  },
+  {
+   "t": 57.6747,
+   "strength": 0.7814,
+   "nearest_grid_beat": 57.664,
+   "delta_ms": 10.6712
+  },
+  {
+   "t": 59.2836,
+   "strength": 0.7377,
+   "nearest_grid_beat": 59.093,
+   "delta_ms": 190.6054
+  },
+  {
+   "t": 59.5868,
+   "strength": 0.7356,
+   "nearest_grid_beat": 59.569,
+   "delta_ms": 17.78
+  },
+  {
+   "t": 60.5597,
+   "strength": 0.216,
+   "nearest_grid_beat": 60.521,
+   "delta_ms": 38.7279
+  },
+  {
+   "t": 60.8808,
+   "strength": 0.1831,
+   "nearest_grid_beat": 60.997,
+   "delta_ms": -116.1837
+  },
+  {
+   "t": 62.0526,
+   "strength": 0.1559,
+   "nearest_grid_beat": 61.95,
+   "delta_ms": 102.6077
+  },
+  {
+   "t": 62.4334,
+   "strength": 0.2476,
+   "nearest_grid_beat": 62.426,
+   "delta_ms": 7.4014
+  },
+  {
+   "t": 62.9938,
+   "strength": 0.2726,
+   "nearest_grid_beat": 62.902,
+   "delta_ms": 91.8095
+  },
+  {
+   "t": 63.4562,
+   "strength": 0.2935,
+   "nearest_grid_beat": 63.378,
+   "delta_ms": 78.2358
+  },
+  {
+   "t": 63.68,
+   "strength": 0.1566,
+   "nearest_grid_beat": 63.855,
+   "delta_ms": -175.0
+  },
+  {
+   "t": 64.8224,
+   "strength": 0.9919,
+   "nearest_grid_beat": 64.807,
+   "delta_ms": 15.449
+  },
+  {
+   "t": 65.0249,
+   "strength": 0.9203,
+   "nearest_grid_beat": 64.807,
+   "delta_ms": 217.8753
+  },
+  {
+   "t": 65.7795,
+   "strength": 0.9669,
+   "nearest_grid_beat": 65.759,
+   "delta_ms": 20.5011
+  },
+  {
+   "t": 65.9778,
+   "strength": 0.8363,
+   "nearest_grid_beat": 65.759,
+   "delta_ms": 218.7551
+  },
+  {
+   "t": 66.2523,
+   "strength": 0.9618,
+   "nearest_grid_beat": 66.235,
+   "delta_ms": 17.2902
+  },
+  {
+   "t": 66.8764,
+   "strength": 0.8677,
+   "nearest_grid_beat": 66.712,
+   "delta_ms": 164.4172
+  },
+  {
+   "t": 67.2056,
+   "strength": 0.8763,
+   "nearest_grid_beat": 67.188,
+   "delta_ms": 17.5782
+  },
+  {
+   "t": 68.2736,
+   "strength": 0.9661,
+   "nearest_grid_beat": 68.14,
+   "delta_ms": 133.6281
+  },
+  {
+   "t": 68.5873,
+   "strength": 0.9456,
+   "nearest_grid_beat": 68.616,
+   "delta_ms": -28.7211
+  },
+  {
+   "t": 68.8249,
+   "strength": 0.7917,
+   "nearest_grid_beat": 68.616,
+   "delta_ms": 208.9433
+  },
+  {
+   "t": 69.7766,
+   "strength": 0.9567,
+   "nearest_grid_beat": 69.569,
+   "delta_ms": 207.644
+  },
+  {
+   "t": 70.3208,
+   "strength": 0.3638,
+   "nearest_grid_beat": 70.521,
+   "delta_ms": -200.229
+  },
+  {
+   "t": 70.6326,
+   "strength": 0.8206,
+   "nearest_grid_beat": 70.521,
+   "delta_ms": 111.585
+  },
+  {
+   "t": 71.0153,
+   "strength": 0.8021,
+   "nearest_grid_beat": 70.997,
+   "delta_ms": 18.2834
+  },
+  {
+   "t": 72.4418,
+   "strength": 0.9622,
+   "nearest_grid_beat": 72.426,
+   "delta_ms": 15.7914
+  },
+  {
+   "t": 73.3926,
+   "strength": 1.0013,
+   "nearest_grid_beat": 73.378,
+   "delta_ms": 14.6304
+  },
+  {
+   "t": 73.5979,
+   "strength": 0.8352,
+   "nearest_grid_beat": 73.378,
+   "delta_ms": 219.9138
+  },
+  {
+   "t": 73.8717,
+   "strength": 0.972,
+   "nearest_grid_beat": 73.855,
+   "delta_ms": 16.7007
+  },
+  {
+   "t": 74.3481,
+   "strength": 0.7794,
+   "nearest_grid_beat": 74.331,
+   "delta_ms": 17.1406
+  },
+  {
+   "t": 74.518,
+   "strength": 0.8374,
+   "nearest_grid_beat": 74.331,
+   "delta_ms": 186.9819
+  },
+  {
+   "t": 74.8237,
+   "strength": 0.868,
+   "nearest_grid_beat": 74.807,
+   "delta_ms": 16.7415
+  },
+  {
+   "t": 76.2549,
+   "strength": 0.9316,
+   "nearest_grid_beat": 76.235,
+   "delta_ms": 19.8753
+  },
+  {
+   "t": 76.4533,
+   "strength": 0.8286,
+   "nearest_grid_beat": 76.235,
+   "delta_ms": 218.2653
+  },
+  {
+   "t": 77.0505,
+   "strength": 0.9203,
+   "nearest_grid_beat": 77.188,
+   "delta_ms": -137.5238
+  },
+  {
+   "t": 77.8407,
+   "strength": 0.9501,
+   "nearest_grid_beat": 77.664,
+   "delta_ms": 176.7483
+  },
+  {
+   "t": 78.1533,
+   "strength": 0.7663,
+   "nearest_grid_beat": 78.14,
+   "delta_ms": 13.288
+  },
+  {
+   "t": 78.3388,
+   "strength": 0.719,
+   "nearest_grid_beat": 78.14,
+   "delta_ms": 198.7982
+  },
+  {
+   "t": 78.6388,
+   "strength": 0.8203,
+   "nearest_grid_beat": 78.616,
+   "delta_ms": 22.8435
+  },
+  {
+   "t": 79.2937,
+   "strength": 0.1911,
+   "nearest_grid_beat": 79.093,
+   "delta_ms": 200.6735
+  },
+  {
+   "t": 79.5864,
+   "strength": 0.1979,
+   "nearest_grid_beat": 79.569,
+   "delta_ms": 17.3946
+  },
+  {
+   "t": 80.0609,
+   "strength": 0.9308,
+   "nearest_grid_beat": 80.045,
+   "delta_ms": 15.8617
+  },
+  {
+   "t": 80.2632,
+   "strength": 0.8874,
+   "nearest_grid_beat": 80.045,
+   "delta_ms": 218.1519
+  },
+  {
+   "t": 81.2108,
+   "strength": 0.5045,
+   "nearest_grid_beat": 80.997,
+   "delta_ms": 213.771
+  },
+  {
+   "t": 81.9633,
+   "strength": 1.0162,
+   "nearest_grid_beat": 81.95,
+   "delta_ms": 13.2653
+  },
+  {
+   "t": 82.1563,
+   "strength": 0.9056,
+   "nearest_grid_beat": 81.95,
+   "delta_ms": 206.3492
+  },
+  {
+   "t": 82.4349,
+   "strength": 0.8641,
+   "nearest_grid_beat": 82.426,
+   "delta_ms": 8.898
+  }
+ ],
+ "snares_precise": [
+  {
+   "t": 0.1946,
+   "strength": 0.1117,
+   "ratio": 4.714
+  },
+  {
+   "t": 0.4185,
+   "strength": 0.0718,
+   "ratio": 63.1859
+  },
+  {
+   "t": 0.6618,
+   "strength": 0.0334,
+   "ratio": 5.2062
+  },
+  {
+   "t": 0.8743,
+   "strength": 0.0832,
+   "ratio": 4.3408
+  },
+  {
+   "t": 1.0809,
+   "strength": 0.0824,
+   "ratio": 7.1743
+  },
+  {
+   "t": 1.2931,
+   "strength": 0.0611,
+   "ratio": 19.1478
+  },
+  {
+   "t": 1.5782,
+   "strength": 0.0507,
+   "ratio": 5.4922
+  },
+  {
+   "t": 1.9521,
+   "strength": 0.1168,
+   "ratio": 6.0787
+  },
+  {
+   "t": 2.2039,
+   "strength": 0.0491,
+   "ratio": 43.5403
+  },
+  {
+   "t": 2.3979,
+   "strength": 0.0737,
+   "ratio": 11.1906
+  },
+  {
+   "t": 2.5946,
+   "strength": 0.0457,
+   "ratio": 7.9471
+  },
+  {
+   "t": 2.9487,
+   "strength": 0.0796,
+   "ratio": 13.9277
+  },
+  {
+   "t": 3.2691,
+   "strength": 0.0434,
+   "ratio": 6.4127
+  },
+  {
+   "t": 3.6569,
+   "strength": 0.1426,
+   "ratio": 41.2512
+  },
+  {
+   "t": 3.8652,
+   "strength": 0.0949,
+   "ratio": 4.0679
+  },
+  {
+   "t": 4.1226,
+   "strength": 0.1157,
+   "ratio": 6.1185
+  },
+  {
+   "t": 4.3307,
+   "strength": 0.0317,
+   "ratio": 6.5715
+  },
+  {
+   "t": 4.6688,
+   "strength": 0.0355,
+   "ratio": 26.1271
+  },
+  {
+   "t": 5.4586,
+   "strength": 0.0242,
+   "ratio": 29.4259
+  },
+  {
+   "t": 6.2318,
+   "strength": 0.0398,
+   "ratio": 4.2215
+  },
+  {
+   "t": 6.5674,
+   "strength": 0.0331,
+   "ratio": 45.2003
+  },
+  {
+   "t": 7.023,
+   "strength": 0.2106,
+   "ratio": 143.2197
+  },
+  {
+   "t": 7.3298,
+   "strength": 0.0862,
+   "ratio": 3.27
+  },
+  {
+   "t": 7.5374,
+   "strength": 0.0545,
+   "ratio": 6.8377
+  },
+  {
+   "t": 7.7257,
+   "strength": 0.1311,
+   "ratio": 7.2983
+  },
+  {
+   "t": 8.2605,
+   "strength": 0.1341,
+   "ratio": 12.235
+  },
+  {
+   "t": 8.5965,
+   "strength": 0.0453,
+   "ratio": 9.9151
+  },
+  {
+   "t": 9.0263,
+   "strength": 0.1541,
+   "ratio": 5.6391
+  },
+  {
+   "t": 9.3644,
+   "strength": 0.045,
+   "ratio": 9.624
+  },
+  {
+   "t": 9.5494,
+   "strength": 0.0699,
+   "ratio": 7.1999
+  },
+  {
+   "t": 9.8704,
+   "strength": 0.0721,
+   "ratio": 5.1638
+  },
+  {
+   "t": 10.1032,
+   "strength": 0.0239,
+   "ratio": 9.3775
+  },
+  {
+   "t": 10.329,
+   "strength": 0.1431,
+   "ratio": 340.6081
+  },
+  {
+   "t": 10.5544,
+   "strength": 0.0482,
+   "ratio": 3.3761
+  },
+  {
+   "t": 10.7734,
+   "strength": 0.0976,
+   "ratio": 10.2638
+  },
+  {
+   "t": 11.4641,
+   "strength": 0.0873,
+   "ratio": 49.9459
+  },
+  {
+   "t": 11.6405,
+   "strength": 0.0498,
+   "ratio": 5.3129
+  },
+  {
+   "t": 11.921,
+   "strength": 0.1246,
+   "ratio": 15.6888
+  },
+  {
+   "t": 12.0863,
+   "strength": 0.1056,
+   "ratio": 6.4035
+  },
+  {
+   "t": 12.4007,
+   "strength": 0.1289,
+   "ratio": 57.8229
+  },
+  {
+   "t": 12.7144,
+   "strength": 0.079,
+   "ratio": 75.4184
+  },
+  {
+   "t": 12.9127,
+   "strength": 0.0908,
+   "ratio": 106.208
+  },
+  {
+   "t": 13.1418,
+   "strength": 0.0645,
+   "ratio": 3.9792
+  },
+  {
+   "t": 13.3943,
+   "strength": 0.0374,
+   "ratio": 3.7725
+  },
+  {
+   "t": 13.6088,
+   "strength": 0.1234,
+   "ratio": 4.1914
+  },
+  {
+   "t": 13.8577,
+   "strength": 0.1386,
+   "ratio": 32.7037
+  },
+  {
+   "t": 14.1656,
+   "strength": 0.0934,
+   "ratio": 5.6155
+  },
+  {
+   "t": 14.3596,
+   "strength": 0.0439,
+   "ratio": 3.7651
+  },
+  {
+   "t": 14.5791,
+   "strength": 0.0649,
+   "ratio": 6.454
+  },
+  {
+   "t": 14.7902,
+   "strength": 0.1277,
+   "ratio": 95.4853
+  },
+  {
+   "t": 15.0631,
+   "strength": 0.1386,
+   "ratio": 29.1415
+  },
+  {
+   "t": 15.2752,
+   "strength": 0.1084,
+   "ratio": 22.1802
+  },
+  {
+   "t": 15.5746,
+   "strength": 0.0707,
+   "ratio": 31.9388
+  },
+  {
+   "t": 15.9316,
+   "strength": 0.0865,
+   "ratio": 11.9663
+  },
+  {
+   "t": 16.2329,
+   "strength": 0.0385,
+   "ratio": 5.1841
+  },
+  {
+   "t": 16.5041,
+   "strength": 0.1748,
+   "ratio": 46.9199
+  },
+  {
+   "t": 16.7159,
+   "strength": 0.1037,
+   "ratio": 41.6009
+  },
+  {
+   "t": 17.0043,
+   "strength": 0.0633,
+   "ratio": 39.387
+  },
+  {
+   "t": 17.1817,
+   "strength": 0.0486,
+   "ratio": 8.1032
+  },
+  {
+   "t": 17.3681,
+   "strength": 0.054,
+   "ratio": 8.5589
+  },
+  {
+   "t": 17.6374,
+   "strength": 0.0797,
+   "ratio": 11.7052
+  },
+  {
+   "t": 17.9348,
+   "strength": 0.1071,
+   "ratio": 66.9133
+  },
+  {
+   "t": 18.2221,
+   "strength": 0.1167,
+   "ratio": 4.565
+  },
+  {
+   "t": 18.4223,
+   "strength": 0.1491,
+   "ratio": 82.3233
+  },
+  {
+   "t": 18.6439,
+   "strength": 0.0688,
+   "ratio": 3.6026
+  },
+  {
+   "t": 19.0806,
+   "strength": 0.2729,
+   "ratio": 14.5554
+  },
+  {
+   "t": 19.4136,
+   "strength": 0.0674,
+   "ratio": 8.0374
+  },
+  {
+   "t": 19.8114,
+   "strength": 0.1083,
+   "ratio": 36.1894
+  },
+  {
+   "t": 20.0354,
+   "strength": 0.1701,
+   "ratio": 37.2766
+  },
+  {
+   "t": 20.2475,
+   "strength": 0.0927,
+   "ratio": 15.6421
+  },
+  {
+   "t": 20.5104,
+   "strength": 0.0821,
+   "ratio": 21.476
+  },
+  {
+   "t": 20.7241,
+   "strength": 0.0578,
+   "ratio": 5.6312
+  },
+  {
+   "t": 20.9535,
+   "strength": 0.1283,
+   "ratio": 61.1839
+  },
+  {
+   "t": 21.1617,
+   "strength": 0.1067,
+   "ratio": 66.2163
+  },
+  {
+   "t": 21.3214,
+   "strength": 0.0839,
+   "ratio": 4.4315
+  },
+  {
+   "t": 21.5795,
+   "strength": 0.0305,
+   "ratio": 8.3557
+  },
+  {
+   "t": 21.8544,
+   "strength": 0.0561,
+   "ratio": 36.5986
+  },
+  {
+   "t": 22.1479,
+   "strength": 0.0467,
+   "ratio": 4.5169
+  },
+  {
+   "t": 22.424,
+   "strength": 0.1407,
+   "ratio": 99.2968
+  },
+  {
+   "t": 22.6945,
+   "strength": 0.2806,
+   "ratio": 36.7015
+  },
+  {
+   "t": 22.9008,
+   "strength": 0.0653,
+   "ratio": 9.8144
+  },
+  {
+   "t": 23.1176,
+   "strength": 0.0322,
+   "ratio": 5.215
+  },
+  {
+   "t": 23.3402,
+   "strength": 0.0451,
+   "ratio": 13.7175
+  },
+  {
+   "t": 23.5983,
+   "strength": 0.0491,
+   "ratio": 5.4137
+  },
+  {
+   "t": 23.8285,
+   "strength": 0.0301,
+   "ratio": 11.3002
+  },
+  {
+   "t": 24.1233,
+   "strength": 0.173,
+   "ratio": 74.412
+  },
+  {
+   "t": 24.3379,
+   "strength": 0.1597,
+   "ratio": 126.734
+  },
+  {
+   "t": 24.6241,
+   "strength": 0.07,
+   "ratio": 19.9522
+  },
+  {
+   "t": 24.828,
+   "strength": 0.0489,
+   "ratio": 9.6425
+  },
+  {
+   "t": 25.0706,
+   "strength": 0.0738,
+   "ratio": 6.9447
+  },
+  {
+   "t": 25.2742,
+   "strength": 0.0864,
+   "ratio": 9.4564
+  },
+  {
+   "t": 25.5541,
+   "strength": 0.1314,
+   "ratio": 48.1308
+  },
+  {
+   "t": 25.8794,
+   "strength": 0.0883,
+   "ratio": 7.819
+  },
+  {
+   "t": 26.1588,
+   "strength": 0.0773,
+   "ratio": 5.7595
+  },
+  {
+   "t": 26.3624,
+   "strength": 0.0486,
+   "ratio": 4.4206
+  },
+  {
+   "t": 26.7173,
+   "strength": 0.2815,
+   "ratio": 10.7238
+  },
+  {
+   "t": 27.0453,
+   "strength": 0.0555,
+   "ratio": 13.2955
+  },
+  {
+   "t": 27.3798,
+   "strength": 0.1331,
+   "ratio": 7.4352
+  },
+  {
+   "t": 27.6391,
+   "strength": 0.0993,
+   "ratio": 1306.5405
+  },
+  {
+   "t": 27.8722,
+   "strength": 0.0516,
+   "ratio": 5.6442
+  },
+  {
+   "t": 28.1357,
+   "strength": 0.0622,
+   "ratio": 34.3791
+  },
+  {
+   "t": 28.3944,
+   "strength": 0.12,
+   "ratio": 190.7281
+  },
+  {
+   "t": 28.5977,
+   "strength": 0.0887,
+   "ratio": 9.4094
+  },
+  {
+   "t": 28.9249,
+   "strength": 0.1224,
+   "ratio": 313.1964
+  },
+  {
+   "t": 29.3015,
+   "strength": 0.0352,
+   "ratio": 5.1275
+  },
+  {
+   "t": 29.6184,
+   "strength": 0.1168,
+   "ratio": 6.3499
+  },
+  {
+   "t": 30.0591,
+   "strength": 0.4267,
+   "ratio": 1774.347
+  },
+  {
+   "t": 30.3762,
+   "strength": 0.0875,
+   "ratio": 1040.0215
+  },
+  {
+   "t": 30.5922,
+   "strength": 0.0615,
+   "ratio": 5.0365
+  },
+  {
+   "t": 30.9557,
+   "strength": 0.0433,
+   "ratio": 8.0282
+  },
+  {
+   "t": 31.2533,
+   "strength": 0.0795,
+   "ratio": 5.3625
+  },
+  {
+   "t": 31.4791,
+   "strength": 0.0545,
+   "ratio": 21.0657
+  },
+  {
+   "t": 31.6678,
+   "strength": 0.0595,
+   "ratio": 10.6577
+  },
+  {
+   "t": 32.0891,
+   "strength": 0.206,
+   "ratio": 9.1672
+  },
+  {
+   "t": 32.3933,
+   "strength": 0.0973,
+   "ratio": 103.7238
+  },
+  {
+   "t": 32.7138,
+   "strength": 0.0305,
+   "ratio": 23.8144
+  },
+  {
+   "t": 33.0107,
+   "strength": 0.0744,
+   "ratio": 61.4321
+  },
+  {
+   "t": 33.1709,
+   "strength": 0.0803,
+   "ratio": 5.3328
+  },
+  {
+   "t": 33.4741,
+   "strength": 0.0375,
+   "ratio": 9.7372
+  },
+  {
+   "t": 33.8124,
+   "strength": 0.0732,
+   "ratio": 6.511
+  },
+  {
+   "t": 34.1116,
+   "strength": 0.079,
+   "ratio": 3.8555
+  },
+  {
+   "t": 34.3361,
+   "strength": 0.0608,
+   "ratio": 107.832
+  },
+  {
+   "t": 34.5334,
+   "strength": 0.0593,
+   "ratio": 15.0658
+  },
+  {
+   "t": 34.7629,
+   "strength": 0.0432,
+   "ratio": 5.6296
+  },
+  {
+   "t": 35.0905,
+   "strength": 0.0612,
+   "ratio": 12.8873
+  },
+  {
+   "t": 35.2883,
+   "strength": 0.0944,
+   "ratio": 11.4751
+  },
+  {
+   "t": 35.4804,
+   "strength": 0.0383,
+   "ratio": 4.4855
+  },
+  {
+   "t": 35.7473,
+   "strength": 0.1207,
+   "ratio": 3.9945
+  },
+  {
+   "t": 36.0025,
+   "strength": 0.0513,
+   "ratio": 3.6348
+  },
+  {
+   "t": 36.2399,
+   "strength": 0.0714,
+   "ratio": 5.9218
+  },
+  {
+   "t": 36.5111,
+   "strength": 0.0554,
+   "ratio": 25.4458
+  },
+  {
+   "t": 36.7057,
+   "strength": 0.0578,
+   "ratio": 61.3722
+  },
+  {
+   "t": 36.9995,
+   "strength": 0.1137,
+   "ratio": 15.5326
+  },
+  {
+   "t": 37.1949,
+   "strength": 0.0328,
+   "ratio": 13.1383
+  },
+  {
+   "t": 37.4597,
+   "strength": 0.1046,
+   "ratio": 6.5487
+  },
+  {
+   "t": 37.6627,
+   "strength": 0.0851,
+   "ratio": 42.3974
+  },
+  {
+   "t": 38.1183,
+   "strength": 0.1217,
+   "ratio": 928.2435
+  },
+  {
+   "t": 38.4448,
+   "strength": 0.067,
+   "ratio": 39.4818
+  },
+  {
+   "t": 38.6402,
+   "strength": 0.054,
+   "ratio": 5.3045
+  },
+  {
+   "t": 38.9289,
+   "strength": 0.0511,
+   "ratio": 432.463
+  },
+  {
+   "t": 39.0911,
+   "strength": 0.1072,
+   "ratio": 19.9356
+  },
+  {
+   "t": 39.2724,
+   "strength": 0.1555,
+   "ratio": 14.9739
+  },
+  {
+   "t": 39.5779,
+   "strength": 0.0687,
+   "ratio": 21.8405
+  },
+  {
+   "t": 39.7628,
+   "strength": 0.0621,
+   "ratio": 8.2649
+  },
+  {
+   "t": 40.0859,
+   "strength": 0.1007,
+   "ratio": 198.2089
+  },
+  {
+   "t": 40.3899,
+   "strength": 0.0529,
+   "ratio": 6.517
+  },
+  {
+   "t": 40.8122,
+   "strength": 0.0528,
+   "ratio": 278.6966
+  },
+  {
+   "t": 41.0058,
+   "strength": 0.0936,
+   "ratio": 49.4787
+  },
+  {
+   "t": 41.3267,
+   "strength": 0.0969,
+   "ratio": 31.5924
+  },
+  {
+   "t": 41.7003,
+   "strength": 0.0525,
+   "ratio": 6.2946
+  },
+  {
+   "t": 42.0135,
+   "strength": 0.0572,
+   "ratio": 7.2846
+  },
+  {
+   "t": 42.2145,
+   "strength": 0.0516,
+   "ratio": 10.6991
+  },
+  {
+   "t": 42.4136,
+   "strength": 0.1056,
+   "ratio": 60.4081
+  },
+  {
+   "t": 42.6806,
+   "strength": 0.0927,
+   "ratio": 14.6512
+  },
+  {
+   "t": 42.8993,
+   "strength": 0.1298,
+   "ratio": 9.4748
+  },
+  {
+   "t": 43.2559,
+   "strength": 0.0322,
+   "ratio": 5.0758
+  },
+  {
+   "t": 43.47,
+   "strength": 0.0559,
+   "ratio": 11.1948
+  },
+  {
+   "t": 43.7221,
+   "strength": 0.0273,
+   "ratio": 4.6378
+  },
+  {
+   "t": 43.9938,
+   "strength": 0.0603,
+   "ratio": 21.822
+  },
+  {
+   "t": 44.3058,
+   "strength": 0.036,
+   "ratio": 6.8811
+  },
+  {
+   "t": 44.5141,
+   "strength": 0.1156,
+   "ratio": 6.1825
+  },
+  {
+   "t": 44.8287,
+   "strength": 0.1394,
+   "ratio": 81.3231
+  },
+  {
+   "t": 45.1247,
+   "strength": 0.1681,
+   "ratio": 31.3423
+  },
+  {
+   "t": 45.3883,
+   "strength": 0.0893,
+   "ratio": 6.4806
+  },
+  {
+   "t": 45.7131,
+   "strength": 0.1536,
+   "ratio": 3.1949
+  },
+  {
+   "t": 46.2082,
+   "strength": 0.0593,
+   "ratio": 28.162
+  },
+  {
+   "t": 46.3729,
+   "strength": 0.0365,
+   "ratio": 3.047
+  },
+  {
+   "t": 46.6977,
+   "strength": 0.0725,
+   "ratio": 6.4362
+  },
+  {
+   "t": 47.0366,
+   "strength": 0.0386,
+   "ratio": 21.5348
+  },
+  {
+   "t": 47.2155,
+   "strength": 0.0905,
+   "ratio": 5.0618
+  },
+  {
+   "t": 47.5351,
+   "strength": 0.0465,
+   "ratio": 7.1728
+  },
+  {
+   "t": 47.8222,
+   "strength": 0.0905,
+   "ratio": 94.4684
+  },
+  {
+   "t": 48.1351,
+   "strength": 0.0587,
+   "ratio": 13.7897
+  },
+  {
+   "t": 48.479,
+   "strength": 0.0951,
+   "ratio": 16.7727
+  },
+  {
+   "t": 48.8208,
+   "strength": 0.0502,
+   "ratio": 6.4252
+  },
+  {
+   "t": 49.1198,
+   "strength": 0.0551,
+   "ratio": 6.62
+  },
+  {
+   "t": 49.5326,
+   "strength": 0.0844,
+   "ratio": 7.2145
+  },
+  {
+   "t": 49.8134,
+   "strength": 0.0679,
+   "ratio": 7.4822
+  },
+  {
+   "t": 50.0639,
+   "strength": 0.0524,
+   "ratio": 5.7831
+  },
+  {
+   "t": 50.301,
+   "strength": 0.0287,
+   "ratio": 12.5156
+  },
+  {
+   "t": 50.5125,
+   "strength": 0.1002,
+   "ratio": 8.4538
+  },
+  {
+   "t": 50.7077,
+   "strength": 0.0633,
+   "ratio": 10.2831
+  },
+  {
+   "t": 50.9651,
+   "strength": 0.0905,
+   "ratio": 10.697
+  },
+  {
+   "t": 51.195,
+   "strength": 0.0829,
+   "ratio": 11.4295
+  },
+  {
+   "t": 51.457,
+   "strength": 0.0925,
+   "ratio": 3.0731
+  },
+  {
+   "t": 51.7826,
+   "strength": 0.1334,
+   "ratio": 26.5741
+  },
+  {
+   "t": 52.0914,
+   "strength": 0.0829,
+   "ratio": 20.6244
+  },
+  {
+   "t": 52.4385,
+   "strength": 0.0782,
+   "ratio": 60.196
+  },
+  {
+   "t": 52.6017,
+   "strength": 0.0852,
+   "ratio": 6.7842
+  },
+  {
+   "t": 52.9471,
+   "strength": 0.0336,
+   "ratio": 5.4425
+  },
+  {
+   "t": 53.2127,
+   "strength": 0.0738,
+   "ratio": 25.3142
+  },
+  {
+   "t": 53.3927,
+   "strength": 0.0563,
+   "ratio": 6.6492
+  },
+  {
+   "t": 53.7387,
+   "strength": 0.0854,
+   "ratio": 17.4566
+  },
+  {
+   "t": 53.9971,
+   "strength": 0.0615,
+   "ratio": 16.3436
+  },
+  {
+   "t": 54.3294,
+   "strength": 0.1347,
+   "ratio": 8.6929
+  },
+  {
+   "t": 54.6466,
+   "strength": 0.0294,
+   "ratio": 53.5931
+  },
+  {
+   "t": 54.999,
+   "strength": 0.0304,
+   "ratio": 14.0071
+  },
+  {
+   "t": 55.268,
+   "strength": 0.0504,
+   "ratio": 9.1415
+  },
+  {
+   "t": 55.514,
+   "strength": 0.0863,
+   "ratio": 5.5949
+  },
+  {
+   "t": 55.7499,
+   "strength": 0.0391,
+   "ratio": 14.6116
+  },
+  {
+   "t": 56.0498,
+   "strength": 0.0543,
+   "ratio": 24.4981
+  },
+  {
+   "t": 56.2311,
+   "strength": 0.103,
+   "ratio": 7.9918
+  },
+  {
+   "t": 56.4344,
+   "strength": 0.0505,
+   "ratio": 4.1314
+  },
+  {
+   "t": 56.7621,
+   "strength": 0.0468,
+   "ratio": 8.1145
+  },
+  {
+   "t": 56.9846,
+   "strength": 0.0367,
+   "ratio": 19.655
+  },
+  {
+   "t": 57.175,
+   "strength": 0.0491,
+   "ratio": 7.7974
+  },
+  {
+   "t": 57.4819,
+   "strength": 0.1243,
+   "ratio": 60.8408
+  },
+  {
+   "t": 57.6803,
+   "strength": 0.0404,
+   "ratio": 10.9116
+  },
+  {
+   "t": 58.0071,
+   "strength": 0.0383,
+   "ratio": 3.1059
+  },
+  {
+   "t": 58.1979,
+   "strength": 0.078,
+   "ratio": 9.8747
+  },
+  {
+   "t": 58.5516,
+   "strength": 0.0288,
+   "ratio": 18.8229
+  },
+  {
+   "t": 58.7444,
+   "strength": 0.0509,
+   "ratio": 18.0177
+  },
+  {
+   "t": 59.0917,
+   "strength": 0.0829,
+   "ratio": 5.0485
+  },
+  {
+   "t": 59.5054,
+   "strength": 0.0877,
+   "ratio": 5.2737
+  },
+  {
+   "t": 59.8653,
+   "strength": 0.0674,
+   "ratio": 10.0815
+  },
+  {
+   "t": 60.1175,
+   "strength": 0.052,
+   "ratio": 5.6385
+  },
+  {
+   "t": 60.5009,
+   "strength": 0.1942,
+   "ratio": 5.0287
+  },
+  {
+   "t": 60.7658,
+   "strength": 0.0843,
+   "ratio": 6.5227
+  },
+  {
+   "t": 61.0035,
+   "strength": 0.0317,
+   "ratio": 5.3474
+  },
+  {
+   "t": 61.2658,
+   "strength": 0.0567,
+   "ratio": 10.9565
+  },
+  {
+   "t": 61.6267,
+   "strength": 0.0708,
+   "ratio": 4.0565
+  },
+  {
+   "t": 61.8322,
+   "strength": 0.0796,
+   "ratio": 3.9608
+  },
+  {
+   "t": 62.0599,
+   "strength": 0.0721,
+   "ratio": 118.1297
+  },
+  {
+   "t": 62.2467,
+   "strength": 0.0684,
+   "ratio": 4.9814
+  },
+  {
+   "t": 62.5463,
+   "strength": 0.0475,
+   "ratio": 4.8613
+  },
+  {
+   "t": 62.7598,
+   "strength": 0.093,
+   "ratio": 38.6021
+  },
+  {
+   "t": 63.1543,
+   "strength": 0.0801,
+   "ratio": 8.474
+  },
+  {
+   "t": 63.3644,
+   "strength": 0.0932,
+   "ratio": 7.2725
+  },
+  {
+   "t": 63.6256,
+   "strength": 0.0712,
+   "ratio": 5.5946
+  },
+  {
+   "t": 63.8624,
+   "strength": 0.1398,
+   "ratio": 345.6828
+  },
+  {
+   "t": 64.0346,
+   "strength": 0.1013,
+   "ratio": 15.951
+  },
+  {
+   "t": 64.3154,
+   "strength": 0.1705,
+   "ratio": 32.082
+  },
+  {
+   "t": 64.5865,
+   "strength": 0.1849,
+   "ratio": 181.365
+  },
+  {
+   "t": 64.802,
+   "strength": 0.1821,
+   "ratio": 51.1975
+  },
+  {
+   "t": 65.102,
+   "strength": 0.0759,
+   "ratio": 50.4411
+  },
+  {
+   "t": 65.3811,
+   "strength": 0.0641,
+   "ratio": 10.383
+  },
+  {
+   "t": 65.7522,
+   "strength": 0.1089,
+   "ratio": 12.2104
+  },
+  {
+   "t": 66.0361,
+   "strength": 0.1125,
+   "ratio": 13.7591
+  },
+  {
+   "t": 66.2424,
+   "strength": 0.1716,
+   "ratio": 265.7802
+  },
+  {
+   "t": 66.5364,
+   "strength": 0.0934,
+   "ratio": 48.2972
+  },
+  {
+   "t": 66.7098,
+   "strength": 0.0431,
+   "ratio": 11.7277
+  },
+  {
+   "t": 66.8911,
+   "strength": 0.0597,
+   "ratio": 13.3973
+  },
+  {
+   "t": 67.1796,
+   "strength": 0.0997,
+   "ratio": 18.9384
+  },
+  {
+   "t": 67.4569,
+   "strength": 0.1477,
+   "ratio": 85.379
+  },
+  {
+   "t": 67.7486,
+   "strength": 0.0847,
+   "ratio": 7.375
+  },
+  {
+   "t": 67.9472,
+   "strength": 0.1553,
+   "ratio": 85.1375
+  },
+  {
+   "t": 68.1077,
+   "strength": 0.1784,
+   "ratio": 3.3589
+  },
+  {
+   "t": 68.3248,
+   "strength": 0.0186,
+   "ratio": 13.9004
+  },
+  {
+   "t": 68.6024,
+   "strength": 0.2788,
+   "ratio": 15.0322
+  },
+  {
+   "t": 68.9351,
+   "strength": 0.0667,
+   "ratio": 9.4211
+  },
+  {
+   "t": 69.3458,
+   "strength": 0.0883,
+   "ratio": 23.2954
+  },
+  {
+   "t": 69.568,
+   "strength": 0.1112,
+   "ratio": 91.0873
+  },
+  {
+   "t": 69.762,
+   "strength": 0.1312,
+   "ratio": 14.1952
+  },
+  {
+   "t": 70.0268,
+   "strength": 0.1177,
+   "ratio": 34.6202
+  },
+  {
+   "t": 70.2329,
+   "strength": 0.0319,
+   "ratio": 4.1587
+  },
+  {
+   "t": 70.4848,
+   "strength": 0.0725,
+   "ratio": 38.9476
+  },
+  {
+   "t": 70.6853,
+   "strength": 0.0933,
+   "ratio": 82.2185
+  },
+  {
+   "t": 70.8477,
+   "strength": 0.1036,
+   "ratio": 6.839
+  },
+  {
+   "t": 71.064,
+   "strength": 0.0274,
+   "ratio": 6.5503
+  },
+  {
+   "t": 71.2576,
+   "strength": 0.0374,
+   "ratio": 8.1495
+  },
+  {
+   "t": 71.4802,
+   "strength": 0.1251,
+   "ratio": 18.8499
+  },
+  {
+   "t": 71.7186,
+   "strength": 0.0754,
+   "ratio": 7.9974
+  },
+  {
+   "t": 71.9343,
+   "strength": 0.1616,
+   "ratio": 459.9156
+  },
+  {
+   "t": 72.206,
+   "strength": 0.1957,
+   "ratio": 139.6754
+  },
+  {
+   "t": 72.4193,
+   "strength": 0.1323,
+   "ratio": 47.116
+  },
+  {
+   "t": 72.7249,
+   "strength": 0.0727,
+   "ratio": 56.8418
+  },
+  {
+   "t": 72.8956,
+   "strength": 0.0484,
+   "ratio": 9.8565
+  },
+  {
+   "t": 73.0801,
+   "strength": 0.0759,
+   "ratio": 5.8516
+  },
+  {
+   "t": 73.3399,
+   "strength": 0.0901,
+   "ratio": 10.2014
+  },
+  {
+   "t": 73.6521,
+   "strength": 0.1328,
+   "ratio": 16.6881
+  },
+  {
+   "t": 73.8607,
+   "strength": 0.1381,
+   "ratio": 623.487
+  },
+  {
+   "t": 74.159,
+   "strength": 0.086,
+   "ratio": 83.5349
+  },
+  {
+   "t": 74.3282,
+   "strength": 0.0627,
+   "ratio": 18.0411
+  },
+  {
+   "t": 74.5082,
+   "strength": 0.0511,
+   "ratio": 10.0796
+  },
+  {
+   "t": 74.7982,
+   "strength": 0.067,
+   "ratio": 12.85
+  },
+  {
+   "t": 75.0769,
+   "strength": 0.1474,
+   "ratio": 69.4682
+  },
+  {
+   "t": 75.3682,
+   "strength": 0.0847,
+   "ratio": 6.6295
+  },
+  {
+   "t": 75.7037,
+   "strength": 0.1381,
+   "ratio": 5.8206
+  },
+  {
+   "t": 76.0543,
+   "strength": 0.0998,
+   "ratio": 36.3647
+  },
+  {
+   "t": 76.2469,
+   "strength": 0.3764,
+   "ratio": 10.6194
+  },
+  {
+   "t": 76.4696,
+   "strength": 0.0474,
+   "ratio": 19.2677
+  },
+  {
+   "t": 76.6689,
+   "strength": 0.0368,
+   "ratio": 5.87
+  },
+  {
+   "t": 76.9303,
+   "strength": 0.1365,
+   "ratio": 7.2908
+  },
+  {
+   "t": 77.2021,
+   "strength": 0.0516,
+   "ratio": 13.0233
+  },
+  {
+   "t": 77.5597,
+   "strength": 0.0331,
+   "ratio": 5.9995
+  },
+  {
+   "t": 77.7649,
+   "strength": 0.1153,
+   "ratio": 63.5229
+  },
+  {
+   "t": 77.9572,
+   "strength": 0.1354,
+   "ratio": 42.7278
+  },
+  {
+   "t": 78.1575,
+   "strength": 0.0419,
+   "ratio": 11.0673
+  },
+  {
+   "t": 78.5002,
+   "strength": 0.1901,
+   "ratio": 9.6294
+  },
+  {
+   "t": 78.901,
+   "strength": 0.0402,
+   "ratio": 7.0161
+  },
+  {
+   "t": 79.1977,
+   "strength": 0.163,
+   "ratio": 8.6399
+  },
+  {
+   "t": 79.5815,
+   "strength": 0.4154,
+   "ratio": 7783.995
+  },
+  {
+   "t": 79.8986,
+   "strength": 0.0897,
+   "ratio": 445.5307
+  },
+  {
+   "t": 80.2276,
+   "strength": 0.0551,
+   "ratio": 19.6716
+  },
+  {
+   "t": 80.4363,
+   "strength": 0.0517,
+   "ratio": 8.8432
+  },
+  {
+   "t": 81.0121,
+   "strength": 0.1225,
+   "ratio": 155.3052
+  },
+  {
+   "t": 81.9625,
+   "strength": 0.069,
+   "ratio": 16186.0797
+  },
+  {
+   "t": 82.427,
+   "strength": 0.0184,
+   "ratio": 12.6786
+  },
+  {
+   "t": 82.9158,
+   "strength": 0.1711,
+   "ratio": 117.9522
+  },
+  {
+   "t": 83.0753,
+   "strength": 0.0336,
+   "ratio": 9.6033
+  },
+  {
+   "t": 83.5507,
+   "strength": 0.0524,
+   "ratio": 69.4854
+  }
+ ],
+ "words_precise": [
+  {
+   "t": 0.1292,
+   "end": 0.3323,
+   "text": "Вы",
+   "line": 1,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 0.0
+  },
+  {
+   "t": 0.3323,
+   "end": 1.1624,
+   "text": "находитесь",
+   "line": 1,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 0.34
+  },
+  {
+   "t": 1.1624,
+   "end": 1.5311,
+   "text": "вне",
+   "line": 1,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 1.24
+  },
+  {
+   "t": 1.5311,
+   "end": 2.7311,
+   "text": "интернета",
+   "line": 1,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 1.58
+  },
+  {
+   "t": 6.5611,
+   "end": 7.0139,
+   "text": "Я",
+   "line": 2,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 6.5
+  },
+  {
+   "t": 7.0139,
+   "end": 7.3564,
+   "text": "больше",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 7.06
+  },
+  {
+   "t": 7.3564,
+   "end": 7.4928,
+   "text": "не",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 7.38
+  },
+  {
+   "t": 7.4928,
+   "end": 7.9862,
+   "text": "сижу",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 7.54
+  },
+  {
+   "t": 7.9862,
+   "end": 8.053,
+   "text": "в",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 7.86
+  },
+  {
+   "t": 8.053,
+   "end": 8.3142,
+   "text": "инете,",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 8.04
+  },
+  {
+   "t": 8.3142,
+   "end": 8.6132,
+   "text": "нахуй",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 8.4
+  },
+  {
+   "t": 8.6132,
+   "end": 8.7612,
+   "text": "мне",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 8.68
+  },
+  {
+   "t": 8.7612,
+   "end": 9.3,
+   "text": "общение?",
+   "line": 2,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 8.84
+  },
+  {
+   "t": 9.3,
+   "end": 9.5652,
+   "text": "Сплю",
+   "line": 3,
+   "low_conf": true,
+   "flags": [
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 9.3
+  },
+  {
+   "t": 9.5652,
+   "end": 9.7219,
+   "text": "без",
+   "line": 3,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 9.62
+  },
+  {
+   "t": 9.7219,
+   "end": 10.3227,
+   "text": "дешёвых",
+   "line": 3,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 9.8
+  },
+  {
+   "t": 10.3227,
+   "end": 10.6652,
+   "text": "таблеток",
+   "line": 3,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 10.26
+  },
+  {
+   "t": 10.6652,
+   "end": 11.1906,
+   "text": "Покажи",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 10.78
+  },
+  {
+   "t": 11.1906,
+   "end": 11.4663,
+   "text": "мне,",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 11.14
+  },
+  {
+   "t": 11.4663,
+   "end": 11.5244,
+   "text": "что",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 11.42
+  },
+  {
+   "t": 11.5244,
+   "end": 11.9597,
+   "text": "сейчас",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 11.54
+  },
+  {
+   "t": 11.9597,
+   "end": 12.2413,
+   "text": "лежит",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 11.82
+  },
+  {
+   "t": 12.2413,
+   "end": 12.2964,
+   "text": "у",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 12.26
+  },
+  {
+   "t": 12.2964,
+   "end": 12.5518,
+   "text": "тебя",
+   "line": 4,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 12.34
+  },
+  {
+   "t": 12.5518,
+   "end": 12.8247,
+   "text": "в",
+   "line": 4,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 12.58
+  },
+  {
+   "t": 12.8247,
+   "end": 12.9872,
+   "text": "портфеле",
+   "line": 4,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 12.78
+  },
+  {
+   "t": 12.9872,
+   "end": 13.7041,
+   "text": "Знаю,",
+   "line": 5,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 13.08
+  },
+  {
+   "t": 13.7041,
+   "end": 13.7883,
+   "text": "что",
+   "line": 5,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 13.64
+  },
+  {
+   "t": 13.7883,
+   "end": 14.0205,
+   "text": "там",
+   "line": 5,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 13.76
+  },
+  {
+   "t": 14.0205,
+   "end": 14.1163,
+   "text": "не",
+   "line": 5,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 13.98
+  },
+  {
+   "t": 14.1163,
+   "end": 14.28,
+   "text": "монеты",
+   "line": 5,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 14.1
+  },
+  {
+   "t": 14.28,
+   "end": 14.4733,
+   "text": "akkiru",
+   "line": 5,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 14.28
+  },
+  {
+   "t": 14.4733,
+   "end": 14.7839,
+   "text": "Звук",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 14.46
+  },
+  {
+   "t": 14.7839,
+   "end": 14.9551,
+   "text": "долбит",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 14.74
+  },
+  {
+   "t": 14.9551,
+   "end": 15.3556,
+   "text": "как",
+   "line": 6,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 14.98
+  },
+  {
+   "t": 15.3556,
+   "end": 15.8868,
+   "text": "Web 2.0,",
+   "line": 6,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 15.22
+  },
+  {
+   "t": 15.8868,
+   "end": 16.3918,
+   "text": "долбит",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 15.82
+  },
+  {
+   "t": 16.3918,
+   "end": 16.7111,
+   "text": "как",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 16.44
+  },
+  {
+   "t": 16.7111,
+   "end": 17.1755,
+   "text": "Web 2.0,",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 16.66
+  },
+  {
+   "t": 17.1755,
+   "end": 17.8199,
+   "text": "долбит",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 17.28
+  },
+  {
+   "t": 17.8199,
+   "end": 18.1449,
+   "text": "как",
+   "line": 6,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 17.86
+  },
+  {
+   "t": 18.1449,
+   "end": 18.3,
+   "text": "принц",
+   "line": 6,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 18.08
+  },
+  {
+   "t": 18.3,
+   "end": 18.6122,
+   "text": "Я",
+   "line": 7,
+   "low_conf": true,
+   "flags": [
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 18.3
+  },
+  {
+   "t": 18.6122,
+   "end": 19.2566,
+   "text": "получал",
+   "line": 7,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 18.7
+  },
+  {
+   "t": 19.2566,
+   "end": 19.7239,
+   "text": "переводы",
+   "line": 7,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 19.18
+  },
+  {
+   "t": 19.7239,
+   "end": 20.0345,
+   "text": "криптой",
+   "line": 7,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 19.7
+  },
+  {
+   "t": 20.0345,
+   "end": 20.1941,
+   "text": "в",
+   "line": 7,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 19.98
+  },
+  {
+   "t": 20.1941,
+   "end": 20.9284,
+   "text": "перерывах",
+   "line": 7,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 20.12
+  },
+  {
+   "t": 20.9284,
+   "end": 21.1868,
+   "text": "от",
+   "line": 7,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 20.93
+  },
+  {
+   "t": 21.1868,
+   "end": 21.686,
+   "text": "[слово 18+ вырезано]",
+   "line": 7,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 21.1325
+  },
+  {
+   "t": 21.686,
+   "end": 22.2055,
+   "text": "[слово 18+ вырезано]",
+   "line": 7,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 21.74
+  },
+  {
+   "t": 22.2055,
+   "end": 22.4145,
+   "text": "Звук",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 22.2
+  },
+  {
+   "t": 22.4145,
+   "end": 22.5654,
+   "text": "долбит",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 22.38
+  },
+  {
+   "t": 22.5654,
+   "end": 22.7367,
+   "text": "как",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 22.62
+  },
+  {
+   "t": 22.7367,
+   "end": 23.4797,
+   "text": "Web 2.0,",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 22.82
+  },
+  {
+   "t": 23.4797,
+   "end": 24.0138,
+   "text": "долбит",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 23.46
+  },
+  {
+   "t": 24.0138,
+   "end": 24.3302,
+   "text": "как",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 24.06
+  },
+  {
+   "t": 24.3302,
+   "end": 24.96,
+   "text": "Web 2.0,",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 24.28
+  },
+  {
+   "t": 24.96,
+   "end": 25.4505,
+   "text": "долбит",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 24.9
+  },
+  {
+   "t": 25.4505,
+   "end": 25.6682,
+   "text": "как",
+   "line": 8,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 25.46
+  },
+  {
+   "t": 25.6682,
+   "end": 25.8366,
+   "text": "принц",
+   "line": 8,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 25.69
+  },
+  {
+   "t": 25.8366,
+   "end": 26.4925,
+   "text": "Захавай",
+   "line": 9,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 25.92
+  },
+  {
+   "t": 26.4925,
+   "end": 27.0121,
+   "text": "таблетку",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 26.44
+  },
+  {
+   "t": 27.0121,
+   "end": 27.0701,
+   "text": "и",
+   "line": 9,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 27.02
+  },
+  {
+   "t": 27.0701,
+   "end": 27.5635,
+   "text": "отдохни",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 27.16
+  },
+  {
+   "t": 27.5635,
+   "end": 27.8102,
+   "text": "дома,",
+   "line": 9,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 27.54
+  },
+  {
+   "t": 27.8102,
+   "end": 28.0802,
+   "text": "я",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 27.82
+  },
+  {
+   "t": 28.0802,
+   "end": 28.2224,
+   "text": "не",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 28.06
+  },
+  {
+   "t": 28.2224,
+   "end": 28.5678,
+   "text": "хочу,",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 28.2
+  },
+  {
+   "t": 28.5678,
+   "end": 28.7855,
+   "text": "чтобы",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 28.54
+  },
+  {
+   "t": 28.7855,
+   "end": 28.9132,
+   "text": "ты",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 28.8
+  },
+  {
+   "t": 28.9132,
+   "end": 29.0815,
+   "text": "была",
+   "line": 9,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 28.8733
+  },
+  {
+   "t": 29.0815,
+   "end": 29.5372,
+   "text": "в",
+   "line": 9,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 29.02
+  },
+  {
+   "t": 29.5372,
+   "end": 29.9,
+   "text": "сети",
+   "line": 9,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 29.52
+  },
+  {
+   "t": 29.9,
+   "end": 31.1,
+   "text": "(",
+   "line": 9,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 29.7733
+  },
+  {
+   "t": 31.2497,
+   "end": 31.8999,
+   "text": "Царапая",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 31.26
+  },
+  {
+   "t": 31.8999,
+   "end": 32.1466,
+   "text": "руки,",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 31.86
+  },
+  {
+   "t": 32.1466,
+   "end": 32.4165,
+   "text": "у",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 32.16
+  },
+  {
+   "t": 32.4165,
+   "end": 32.5471,
+   "text": "тебя",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 32.34
+  },
+  {
+   "t": 32.5471,
+   "end": 32.7068,
+   "text": "не",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 32.6
+  },
+  {
+   "t": 32.7068,
+   "end": 33.1334,
+   "text": "выйдет",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 32.78
+  },
+  {
+   "t": 33.1334,
+   "end": 33.6472,
+   "text": "скопировать",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 33.1
+  },
+  {
+   "t": 33.6472,
+   "end": 33.978,
+   "text": "всю",
+   "line": 10,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 33.7
+  },
+  {
+   "t": 33.978,
+   "end": 34.3176,
+   "text": "мою",
+   "line": 10,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 33.96
+  },
+  {
+   "t": 34.3176,
+   "end": 34.7037,
+   "text": "боль",
+   "line": 10,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 34.22
+  },
+  {
+   "t": 34.7037,
+   "end": 34.872,
+   "text": "Застрял",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 34.58
+  },
+  {
+   "t": 34.872,
+   "end": 35.1274,
+   "text": "на",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 34.8943
+  },
+  {
+   "t": 35.1274,
+   "end": 35.4786,
+   "text": "системе,",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 35.0514
+  },
+  {
+   "t": 35.4786,
+   "end": 35.6151,
+   "text": "не",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 35.5229
+  },
+  {
+   "t": 35.6151,
+   "end": 36.152,
+   "text": "чувствую",
+   "line": 11,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 35.68
+  },
+  {
+   "t": 36.152,
+   "end": 36.4568,
+   "text": "мозг,",
+   "line": 11,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 36.14
+  },
+  {
+   "t": 36.4568,
+   "end": 36.956,
+   "text": "разлагаюсь",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 36.46
+  },
+  {
+   "t": 36.956,
+   "end": 37.0663,
+   "text": "в",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 36.93
+  },
+  {
+   "t": 37.0663,
+   "end": 37.3362,
+   "text": "инете,",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 37.0475
+  },
+  {
+   "t": 37.3362,
+   "end": 38.0909,
+   "text": "ебаный",
+   "line": 11,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 37.4
+  },
+  {
+   "t": 38.0909,
+   "end": 38.416,
+   "text": "отброс",
+   "line": 11,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 38.0
+  },
+  {
+   "t": 38.416,
+   "end": 38.6075,
+   "text": "Я",
+   "line": 12,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 38.4
+  },
+  {
+   "t": 38.6075,
+   "end": 38.9152,
+   "text": "вышел",
+   "line": 12,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 38.54
+  },
+  {
+   "t": 38.9152,
+   "end": 38.982,
+   "text": "с",
+   "line": 12,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 38.84
+  },
+  {
+   "t": 38.982,
+   "end": 39.2577,
+   "text": "подземки",
+   "line": 12,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 38.94
+  },
+  {
+   "t": 39.2577,
+   "end": 39.34,
+   "text": "на",
+   "line": 12,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 39.24
+  },
+  {
+   "t": 39.34,
+   "end": 39.7018,
+   "text": "новый",
+   "line": 12,
+   "low_conf": true,
+   "flags": [
+    "weak_match",
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 39.34
+  },
+  {
+   "t": 39.7018,
+   "end": 40.0472,
+   "text": "этаж,",
+   "line": 12,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 39.7114
+  },
+  {
+   "t": 40.0472,
+   "end": 40.6944,
+   "text": "балахон",
+   "line": 12,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 40.0829
+  },
+  {
+   "t": 40.6944,
+   "end": 41.1617,
+   "text": "закрывает",
+   "line": 12,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 40.64
+  },
+  {
+   "t": 41.1617,
+   "end": 41.6493,
+   "text": "гнилое",
+   "line": 12,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 41.26
+  },
+  {
+   "t": 41.6493,
+   "end": 41.9599,
+   "text": "лицо",
+   "line": 12,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 41.72
+  },
+  {
+   "t": 41.9599,
+   "end": 42.8742,
+   "text": "Отрезан",
+   "line": 13,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 42.04
+  },
+  {
+   "t": 42.8742,
+   "end": 42.8942,
+   "text": "от",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 42.78
+  },
+  {
+   "t": 42.8942,
+   "end": 43.3589,
+   "text": "реального",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms",
+    "forced_monotone"
+   ],
+   "t_whisper": 42.88
+  },
+  {
+   "t": 43.3589,
+   "end": 43.5447,
+   "text": "мира,",
+   "line": 13,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 43.28
+  },
+  {
+   "t": 43.5447,
+   "end": 43.8901,
+   "text": "моё",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 43.5
+  },
+  {
+   "t": 43.8901,
+   "end": 44.28,
+   "text": "тело",
+   "line": 13,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 43.9
+  },
+  {
+   "t": 44.28,
+   "end": 45.1614,
+   "text": "содержит",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 44.28
+  },
+  {
+   "t": 45.1614,
+   "end": 45.2862,
+   "text": "Web 2.0",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 45.14
+  },
+  {
+   "t": 45.2862,
+   "end": 45.768,
+   "text": "(принц),",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 45.4267
+  },
+  {
+   "t": 45.768,
+   "end": 46.3224,
+   "text": "Web",
+   "line": 13,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 45.7133
+  },
+  {
+   "t": 46.3224,
+   "end": 46.6997,
+   "text": "Перемещаюсь",
+   "line": 14,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 46.36
+  },
+  {
+   "t": 46.6997,
+   "end": 47.0073,
+   "text": "в",
+   "line": 14,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 46.7975
+  },
+  {
+   "t": 47.0073,
+   "end": 47.0741,
+   "text": "сети,",
+   "line": 14,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 46.885
+  },
+  {
+   "t": 47.0741,
+   "end": 47.1554,
+   "text": "я",
+   "line": 14,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 47.06
+  },
+  {
+   "t": 47.1554,
+   "end": 47.54,
+   "text": "не",
+   "line": 14,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 47.14
+  },
+  {
+   "t": 47.54,
+   "end": 47.7997,
+   "text": "могу",
+   "line": 14,
+   "low_conf": true,
+   "flags": [
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 47.54
+  },
+  {
+   "t": 47.7997,
+   "end": 48.6269,
+   "text": "чувствовать",
+   "line": 14,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 47.84
+  },
+  {
+   "t": 48.6269,
+   "end": 49.2423,
+   "text": "любовь",
+   "line": 14,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 48.656
+  },
+  {
+   "t": 49.2423,
+   "end": 49.399,
+   "text": "Таблетка",
+   "line": 15,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 49.2
+  },
+  {
+   "t": 49.399,
+   "end": 49.7212,
+   "text": "поедает",
+   "line": 15,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 49.36
+  },
+  {
+   "t": 49.7212,
+   "end": 50.351,
+   "text": "моё",
+   "line": 15,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 49.82
+  },
+  {
+   "t": 50.351,
+   "end": 50.9054,
+   "text": "сознание,",
+   "line": 15,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 50.24
+  },
+  {
+   "t": 50.9054,
+   "end": 51.0941,
+   "text": "я",
+   "line": 15,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 50.8
+  },
+  {
+   "t": 51.0941,
+   "end": 51.24,
+   "text": "не",
+   "line": 15,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 51.08
+  },
+  {
+   "t": 51.24,
+   "end": 51.7849,
+   "text": "уверен,",
+   "line": 15,
+   "low_conf": true,
+   "flags": [
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 51.24
+  },
+  {
+   "t": 51.7849,
+   "end": 51.9271,
+   "text": "что",
+   "line": 15,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 51.74
+  },
+  {
+   "t": 51.9271,
+   "end": 52.2144,
+   "text": "проснусь",
+   "line": 15,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 51.8867
+  },
+  {
+   "t": 52.2144,
+   "end": 52.7514,
+   "text": "живой",
+   "line": 15,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 52.18
+  },
+  {
+   "t": 52.7514,
+   "end": 52.8617,
+   "text": "Не",
+   "line": 16,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 52.76
+  },
+  {
+   "t": 52.8617,
+   "end": 53.2506,
+   "text": "верю",
+   "line": 16,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 52.84
+  },
+  {
+   "t": 53.2506,
+   "end": 53.3812,
+   "text": "ни",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 53.24
+  },
+  {
+   "t": 53.3812,
+   "end": 53.5728,
+   "text": "Богу,",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 53.28
+  },
+  {
+   "t": 53.5728,
+   "end": 53.8572,
+   "text": "ни",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 53.6
+  },
+  {
+   "t": 53.8572,
+   "end": 54.3536,
+   "text": "людям,",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 53.78
+  },
+  {
+   "t": 54.3536,
+   "end": 54.46,
+   "text": "ни",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 54.2333
+  },
+  {
+   "t": 54.46,
+   "end": 54.9108,
+   "text": "рыбам,",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 54.46
+  },
+  {
+   "t": 54.9108,
+   "end": 55.1866,
+   "text": "ни",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 54.9133
+  },
+  {
+   "t": 55.1866,
+   "end": 55.381,
+   "text": "сукам,",
+   "line": 16,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 55.14
+  },
+  {
+   "t": 55.381,
+   "end": 55.6974,
+   "text": "я",
+   "line": 16,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 55.5
+  },
+  {
+   "t": 55.6974,
+   "end": 55.86,
+   "text": "верю",
+   "line": 16,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 55.66
+  },
+  {
+   "t": 55.86,
+   "end": 56.037,
+   "text": "в",
+   "line": 16,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms"
+   ],
+   "t_whisper": 55.86
+  },
+  {
+   "t": 56.037,
+   "end": 56.304,
+   "text": "бабло",
+   "line": 16,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 55.96
+  },
+  {
+   "t": 56.304,
+   "end": 56.9513,
+   "text": "Они",
+   "line": 17,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 56.38
+  },
+  {
+   "t": 56.9513,
+   "end": 57.0239,
+   "text": "не",
+   "line": 17,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 56.92
+  },
+  {
+   "t": 57.0239,
+   "end": 57.4215,
+   "text": "могут",
+   "line": 17,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 57.1
+  },
+  {
+   "t": 57.4215,
+   "end": 58.0717,
+   "text": "шифроваться",
+   "line": 17,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 57.4
+  },
+  {
+   "t": 58.0717,
+   "end": 58.3097,
+   "text": "вечно,",
+   "line": 17,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 58.0171
+  },
+  {
+   "t": 58.3097,
+   "end": 58.5244,
+   "text": "за",
+   "line": 17,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor"
+   ],
+   "t_whisper": 58.3257
+  },
+  {
+   "t": 58.5244,
+   "end": 58.6928,
+   "text": "ними",
+   "line": 17,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 58.48
+  },
+  {
+   "t": 58.6928,
+   "end": 59.0121,
+   "text": "уже",
+   "line": 17,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 58.68
+  },
+  {
+   "t": 59.0121,
+   "end": 59.8944,
+   "text": "выезжает",
+   "line": 17,
+   "low_conf": false,
+   "flags": [],
+   "t_whisper": 59.04
+  },
+  {
+   "t": 59.8944,
+   "end": 60.0715,
+   "text": "ОМОН",
+   "line": 17,
+   "low_conf": true,
+   "flags": [
+    "weak_match"
+   ],
+   "t_whisper": 59.84
+  },
+  {
+   "t": 60.0715,
+   "end": 60.4575,
+   "text": "Знай",
+   "line": 18,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 60.22
+  },
+  {
+   "t": 60.4575,
+   "end": 60.5736,
+   "text": "своё",
+   "line": 18,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 60.356
+  },
+  {
+   "t": 60.5736,
+   "end": 60.8145,
+   "text": "место,",
+   "line": 18,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 60.628
+  },
+  {
+   "t": 60.8145,
+   "end": 62.0145,
+   "text": "3.0-долбоёб",
+   "line": 18,
+   "low_conf": true,
+   "flags": [
+    "weak_match",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 60.9
+  },
+  {
+   "t": 63.1075,
+   "end": 63.8563,
+   "text": "(",
+   "line": 18,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 63.225
+  },
+  {
+   "t": 63.8563,
+   "end": 64.1667,
+   "text": "Звук",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 64.0
+  },
+  {
+   "t": 64.1667,
+   "end": 64.4746,
+   "text": "долбит",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 64.1667
+  },
+  {
+   "t": 64.4746,
+   "end": 64.6458,
+   "text": "как",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "weak_match",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 64.5
+  },
+  {
+   "t": 64.6458,
+   "end": 65.2785,
+   "text": "Web 2.0,",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "weak_match",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 64.72
+  },
+  {
+   "t": 65.2785,
+   "end": 66.0593,
+   "text": "долбит",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 65.3
+  },
+  {
+   "t": 66.0593,
+   "end": 66.2248,
+   "text": "как",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 66.04
+  },
+  {
+   "t": 66.2248,
+   "end": 66.8024,
+   "text": "Web 2.0,",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 66.16
+  },
+  {
+   "t": 66.8024,
+   "end": 67.4496,
+   "text": "долбит",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 66.78
+  },
+  {
+   "t": 67.4496,
+   "end": 67.6586,
+   "text": "как",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 67.46
+  },
+  {
+   "t": 67.6586,
+   "end": 68.1868,
+   "text": "принц",
+   "line": 19,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 67.73
+  },
+  {
+   "t": 68.1868,
+   "end": 68.2068,
+   "text": "Я",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "weak_match",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 68.16
+  },
+  {
+   "t": 68.2068,
+   "end": 68.7761,
+   "text": "получал",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s",
+    "forced_monotone"
+   ],
+   "t_whisper": 68.16
+  },
+  {
+   "t": 68.7761,
+   "end": 69.3362,
+   "text": "переводы",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 68.7
+  },
+  {
+   "t": 69.3362,
+   "end": 69.5104,
+   "text": "криптой",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 69.26
+  },
+  {
+   "t": 69.5104,
+   "end": 69.7339,
+   "text": "в",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 69.54
+  },
+  {
+   "t": 69.7339,
+   "end": 70.4479,
+   "text": "перерывах",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 69.68
+  },
+  {
+   "t": 70.4479,
+   "end": 70.6772,
+   "text": "от",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 70.47
+  },
+  {
+   "t": 70.6772,
+   "end": 71.1967,
+   "text": "[слово 18+ вырезано]",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 70.6675
+  },
+  {
+   "t": 71.1967,
+   "end": 71.7511,
+   "text": "[слово 18+ вырезано]",
+   "line": 20,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 71.26
+  },
+  {
+   "t": 71.7511,
+   "end": 71.7711,
+   "text": "Звук",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 71.7
+  },
+  {
+   "t": 71.7711,
+   "end": 72.1981,
+   "text": "долбит",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s",
+    "forced_monotone"
+   ],
+   "t_whisper": 71.7
+  },
+  {
+   "t": 72.1981,
+   "end": 72.2678,
+   "text": "как",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 72.18
+  },
+  {
+   "t": 72.2678,
+   "end": 73.4678,
+   "text": "Web 2.0,",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 72.32
+  },
+  {
+   "t": 74.1428,
+   "end": 75.0658,
+   "text": "долбит",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 74.22
+  },
+  {
+   "t": 75.0658,
+   "end": 75.1935,
+   "text": "как",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 75.06
+  },
+  {
+   "t": 75.1935,
+   "end": 75.2863,
+   "text": "Web 2.0,",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 75.2
+  },
+  {
+   "t": 75.2863,
+   "end": 75.4953,
+   "text": "долбит",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 75.26
+  },
+  {
+   "t": 75.4953,
+   "end": 75.5153,
+   "text": "как",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 75.38
+  },
+  {
+   "t": 75.5153,
+   "end": 75.6027,
+   "text": "принц",
+   "line": 21,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms",
+    "whisper_degraded_after_60s",
+    "forced_monotone"
+   ],
+   "t_whisper": 75.44
+  },
+  {
+   "t": 75.6027,
+   "end": 76.0497,
+   "text": "Захавай",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "weak_match",
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 75.5
+  },
+  {
+   "t": 76.0497,
+   "end": 76.5925,
+   "text": "таблетку",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 76.0
+  },
+  {
+   "t": 76.5925,
+   "end": 76.8305,
+   "text": "и",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 76.56
+  },
+  {
+   "t": 76.8305,
+   "end": 77.7448,
+   "text": "отдохни",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "whisper_degraded_after_60s"
+   ],
+   "t_whisper": 76.7
+  },
+  {
+   "t": 77.7448,
+   "end": 78.453,
+   "text": "дома,",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 77.75
+  },
+  {
+   "t": 78.453,
+   "end": 78.8042,
+   "text": "я",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 78.45
+  },
+  {
+   "t": 78.8042,
+   "end": 79.0973,
+   "text": "не",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 78.8
+  },
+  {
+   "t": 79.0973,
+   "end": 79.8897,
+   "text": "хочу,",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 79.15
+  },
+  {
+   "t": 79.8897,
+   "end": 80.4441,
+   "text": "чтобы",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 79.85
+  },
+  {
+   "t": 80.4441,
+   "end": 80.8591,
+   "text": "ты",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 80.55
+  },
+  {
+   "t": 80.8591,
+   "end": 81.6,
+   "text": "была",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 80.9
+  },
+  {
+   "t": 81.6,
+   "end": 81.9737,
+   "text": "в",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "no_vocal_onset_within_150ms",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 81.6
+  },
+  {
+   "t": 81.9737,
+   "end": 82.6035,
+   "text": "сети",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 81.95
+  },
+  {
+   "t": 82.6035,
+   "end": 83.8035,
+   "text": "(",
+   "line": 22,
+   "low_conf": true,
+   "flags": [
+    "no_whisper_anchor",
+    "whisper_degraded_after_60s",
+    "after_77s_reconstructed"
+   ],
+   "t_whisper": 82.65
+  }
+ ],
+ "ha_syllables": {
+  "primary_5": [
+   4.956,
+   5.609,
+   5.914,
+   6.082,
+   6.242
+  ],
+  "candidates": [
+   {
+    "t": 4.326,
+    "rise": "weak"
+   },
+   {
+    "t": 4.811,
+    "rise": "weak"
+   },
+   {
+    "t": 4.956,
+    "rise": "strong"
+   },
+   {
+    "t": 5.609,
+    "rise": "medium"
+   },
+   {
+    "t": 5.914,
+    "rise": "medium"
+   },
+   {
+    "t": 6.082,
+    "rise": "strong"
+   },
+   {
+    "t": 6.242,
+    "rise": "medium"
+   },
+   {
+    "t": 6.561,
+    "rise": "weak, maybe start of «Я»"
+   }
+  ],
+  "confidence": "LOW: смех не имеет чистых атак, выбор 5 из 8 кандидатов по росту RMS; ускоряющийся рисунок 0.65/0.30/0.17/0.16 с правдоподобен, но проверить на слух"
+ },
+ "notes": [
+  "Время в секундах от начала web20.wav.",
+  "В интро 0–15.3 регулярного кика НЕТ: kicks_precise там — одиночные суб-удары (0.86,1.35,1.76,2.12,2.72,7.52,10.84,13.18), все лежат вне сетки на -125…-200 мс от beats; стаб 3.878; настоящая сетка начинается с дропа 15.298.",
+  "Onset = точка пересечения 20%% огибающей <150 Hz (а не пик). Для снейров — HPSS P-компонента 1.5–5 кГц; в куплете снейры замусорены вокалом (низкая уверенность).",
+  "Слова: whisper-старты выровнены на текст из web20_lyrics.json (DP по схожести + интерполяция по слогам), затем привязка к ближайшему вокальному onset (±150 мс, вес по силе). Привязка статистически слабая: onset-плотность ~9/с, поэтому ожидаемая случайная невязка уже ~40 мс. Флаги low_conf: нет якоря whisper / нет onset / принудительная монотонность / после 60 с.",
+  "Whisper после ~60 с деградировал (hook B, концовка) — тайминги строк 18–22 реконструированы (хук по 64.0/71.7), считать приблизительными.",
+  "ха-ха-ха из строк 9, 18, 22 в words_precise не включены.",
+  "Перцептивный лид: визуальные события ставить на 1 кадр (0.0167 с) РАНЬШЕ аудио-транзиента: t_visual = t_audio - 0.0167."
+ ],
+ "old_vs_new": {
+  "grid_beats_vs_kicks": {
+   "n": 57,
+   "median": 16.6,
+   "mean_abs": 18.1,
+   "max_abs": 38.7
+  },
+  "old_kick_onsets_vs_new": {
+   "n": 81,
+   "median": 15.8,
+   "mean_abs": 18.0,
+   "max_abs": 67.8
+  },
+  "whisper_word_vs_vocal_onset": {
+   "n": 149,
+   "median": 16.3,
+   "mean_abs": 51.9,
+   "max_abs": 140.5
+  }
+ },
+ "ha2_syllables": {
+  "primary_3": [
+   29.68,
+   29.8,
+   29.87
+  ],
+  "candidates": [
+   29.68,
+   29.69,
+   29.8,
+   29.84,
+   29.87
+  ],
+  "method": "10 ms RMS rise (>0.012 over 20 ms) in web20.wav 29.4–30.1; the slam at 30.06 (strength 0.38) is the drop, not a ха",
+  "confidence": "MEDIUM: laugh is short; spacing 0.12/0.07 s"
+ },
+ "ha3_syllables": {
+  "primary": [
+   30.211,
+   30.372,
+   30.505
+  ],
+  "candidates": [
+   {
+    "t": 30.211,
+    "flux": 0.75
+   },
+   {
+    "t": 30.372,
+    "flux": 0.81
+   },
+   {
+    "t": 30.466,
+    "flux": 0.26
+   },
+   {
+    "t": 30.505,
+    "note": "energy rise 30.50-30.54, masked by the 30.500 kick"
+   },
+   {
+    "t": 30.693,
+    "flux": 0.39,
+    "note": "inside the long 3rd syllable, probably not a new one"
+   },
+   {
+    "t": 31.025,
+    "flux": 0.27
+   }
+  ],
+  "method": "HPSS harmonic, 250-4000 Hz log-spectral flux (hop 64) + vocal-band energy dips, 30.05-31.25; 31.179 excluded (onset of «Царапая»)",
+  "confidence": "2 clear + 1 medium (3rd overlaps a kick)"
+ },
+ "ha4_syllables": {
+  "primary": [
+   63.113,
+   63.218,
+   63.429,
+   63.559,
+   63.704
+  ],
+  "method": "HPSS harmonic 250-4000 Hz log-spectral flux (hop 64) + vocal-band energy dips, 62.0-64.2 (scratchpad c5/ha/ha4.py, comfyui venv librosa); syllable = energy rise after a dip (dips 63.04/63.18/63.40/63.52/63.68/63.84)",
+  "confidence": "medium: 63.218/63.429/63.559 clear; 63.113 short (may be breath); 63.704 overlaps the 63.68 kick"
+ },
+ "c5_notes": {
+  "chorus2_offset_s": 7.616,
+  "chorus2_note": "chorus 2 = chorus 1 shifted +7.616 s (vocal-envelope xcorr 0.82; kicks match): Звук 71.47, Web 2.0 72.26, Web 2.0 73.84, принц 75.28 (words_precise after 72.3 are wrong)",
+  "line_c_words": {
+   "Захавай": 75.5,
+   "таблетку": 75.98,
+   "отдохни": 76.7,
+   "дома": 76.95,
+   "я": 77.3,
+   "не": 77.58,
+   "хочу": 77.76,
+   "чтобы": 78.1,
+   "ты": 78.4,
+   "была": 78.58,
+   "в": 78.78,
+   "сети": 79.02
+  },
+  "line_c_note": "whisper on 77.3-81.7 windows + vocal energy: the line ends ~79.35; 79.6-81.25 is a sung tail; vocals out by 81.3; music decays 81.4-81.9 to near silence",
+  "final_hit": 81.946,
+  "final_hit_note": "all bands onset 81.946 after ~0.25 s of near-silence (kick 81.963 strength 1.02 = strongest); outro bed to 83.88, no later hit"
+ }
+}

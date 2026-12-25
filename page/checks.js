@@ -16,7 +16,6 @@ window.CHECK={
 "https://research.23ag.one/demo/ink-wash/": "blocked",
 "https://research.23ag.one/demo/ink-wash-moon.gif": "blocked",
 "https://github.com/capitan01R/ComfyUI-ZImageTurbo-FlowSampler": "unknown",
-"https://artokun.mintlify.app/blog/ltx-2.3-comfyui": "unknown",
 "https://www.patreon.com/posts/wan-2-2-on-any-4-136693139": "unknown",
 "https://www.blender.org/download/demo/asset-bundles/human-base-meshes/": "blocked",
 "https://opengameart.org/node/164964": "blocked",

@@ -1,0 +1,11 @@
+# Anima Turbo: Danbooru-style tags. Prefix: masterpiece, best quality, score_7, safe,
+masterpiece, best quality, score_7, safe, 1girl, solo, long black hair, blue eyes, white t-shirt, city street at night, neon signs, looking at viewer, upper body, detailed background, anime screencap
+masterpiece, best quality, score_7, safe, 1girl, solo, silver hair, red eyes, katana, snow, city, night, dynamic pose, detailed eyes, cinematic lighting
+masterpiece, best quality, score_7, safe, 1girl, solo, school uniform, rooftop, sunset, wind, long hair, looking away, scenery, anime screencap
+masterpiece, best quality, score_7, safe, 1girl, solo, yellow dress, flower field, meadow, sunlight, smile, wide shot, ghibli style
+masterpiece, best quality, score_7, safe, 1girl, solo, cyberpunk, short hair, silver hair, rain, neon lights, alley, mechanical arms, dark atmosphere
+masterpiece, best quality, score_7, safe, 1girl, solo, witch hat, magic, library, books, glowing, fantasy, detailed background
+masterpiece, best quality, score_7, safe, 1girl, solo, armor, sword, knight, ruins, fantasy, detailed costume, concept art
+masterpiece, best quality, score_7, safe, 1girl, solo, kimono, festival, night, lanterns, smile, looking at viewer, upper body
+masterpiece, best quality, score_7, safe, 1girl, solo, beach, summer, swimsuit, sunset, wind, full body, scenery
+masterpiece, best quality, score_7, safe, 1girl, solo, rain, train station, umbrella, melancholic, cinematic composition

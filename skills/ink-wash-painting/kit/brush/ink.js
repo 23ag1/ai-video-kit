@@ -12,6 +12,20 @@ export function noise(x, y = 0) {
   return (a + (b - a) * u) + ((c + (d - c) * u) - (a + (b - a) * u)) * v;
 }
 
+// 2D gradient (Perlin) noise in [0,1], contrast-matched to `noise`. Use it where a THRESHOLD is taken (dry hairs):
+// value noise is flat at every lattice line (smoothstep), so its threshold contours snap to the grid and a dry
+// streak's edge steps sideways at every cell — stairs along every wide stroke. Gradient noise has no such plateaus
+const fade5 = t => t * t * t * (t * (t * 6 - 15) + 10);
+export function gnoise(x, y = 0) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+  const g = (i, j, dx, dy) => { const a = cell(i, j) * 6.2832; return Math.cos(a) * dx + Math.sin(a) * dy; };
+  const u = fade5(xf), v = fade5(yf);
+  const n0 = g(xi, yi, xf, yf) + (g(xi + 1, yi, xf - 1, yf) - g(xi, yi, xf, yf)) * u;
+  const n1 = g(xi, yi + 1, xf, yf - 1) + (g(xi + 1, yi + 1, xf - 1, yf - 1) - g(xi, yi + 1, xf, yf - 1)) * u;
+  const n = .5 + (n0 + (n1 - n0) * v);                                   // std .22, P(>.8) .09: as `noise`
+  return n < 0 ? 0 : n > 1 ? 1 : n;
+}
+
 // Linear subdivision so strokes have enough vertices for smooth width modulation
 export function div(pts, reso) {
   const out = [];

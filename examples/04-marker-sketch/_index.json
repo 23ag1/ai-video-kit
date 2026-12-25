@@ -1,0 +1,16 @@
+[
+  {
+    "file": "examples/04-marker-sketch/marker-sketch-bag.jpg",
+    "project": "04-marker-sketch",
+    "what": "Рисунок «маркером»: сумка-термокороб с лямками, после обработки xerox.py",
+    "made_with": "Z-Image Turbo + LoRA Journal Sketching вес 0.9, триггер rfri10, промпт «rfri10, quick loose black ink line drawing of …, isolated on plain white paper, minimal lines, no shading, no color, monochrome»; затем xerox.py --thick 2 (чёрная «ксероксная» линия на прозрачном фоне, здесь положена на белый)",
+    "source": "~/Desktop/Проекты/art/lab/marker-sketch/03_processed/ms_journal_03_00001__t2.png (исходная генерация 02_gen/ms_journal_03_00001_.png)"
+  },
+  {
+    "file": "examples/04-marker-sketch/marker-sketch-glasses.jpg",
+    "project": "04-marker-sketch",
+    "what": "Рисунок «маркером»: солнцезащитные очки, после обработки xerox.py",
+    "made_with": "Z-Image Turbo + LoRA Journal Sketching вес 0.9, триггер rfri10, промпт «rfri10, quick loose black ink line drawing of …, isolated on plain white paper, minimal lines, no shading, no color, monochrome»; затем xerox.py --thick 2 (чёрная «ксероксная» линия на прозрачном фоне, здесь положена на белый)",
+    "source": "~/Desktop/Проекты/art/lab/marker-sketch/03_processed/ms_journal_04_00001__t2.png (исходная генерация 02_gen/ms_journal_04_00001_.png)"
+  }
+]

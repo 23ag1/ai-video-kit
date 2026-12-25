@@ -1,0 +1,148 @@
+{
+ "heads_in_heads": {
+  "realistic": {
+   "grandpa": 7.47,
+   "boy": 6.64,
+   "woman": 7.96,
+   "_height_m": {
+    "grandpa": 1.71,
+    "boy": 1.29,
+    "woman": 1.66
+   }
+  },
+  "storybook": {
+   "grandpa": 5.8,
+   "boy": 4.3,
+   "woman": 6.0,
+   "_height_m": {
+    "grandpa": 1.64,
+    "boy": 1.08,
+    "woman": 1.55
+   }
+  },
+  "chunky": {
+   "grandpa": 3.8,
+   "boy": 3.3,
+   "woman": 4.0,
+   "_height_m": {
+    "grandpa": 1.25,
+    "boy": 1.0,
+    "woman": 1.21
+   }
+  },
+  "graphic": {
+   "grandpa": 6.2,
+   "boy": 4.7,
+   "woman": 6.5,
+   "_height_m": {
+    "grandpa": 1.75,
+    "boy": 1.21,
+    "woman": 1.67
+   }
+  }
+ },
+ "iou": {
+  "realistic": {
+   "grandpa-boy": {
+    "raw": 0.456,
+    "norm": 0.791
+   },
+   "grandpa-woman": {
+    "raw": 0.779,
+    "norm": 0.818
+   },
+   "boy-woman": {
+    "raw": 0.544,
+    "norm": 0.848
+   }
+  },
+  "storybook": {
+   "grandpa-boy": {
+    "raw": 0.396,
+    "norm": 0.793
+   },
+   "grandpa-woman": {
+    "raw": 0.743,
+    "norm": 0.781
+   },
+   "boy-woman": {
+    "raw": 0.435,
+    "norm": 0.765
+   }
+  },
+  "chunky": {
+   "grandpa-boy": {
+    "raw": 0.563,
+    "norm": 0.746
+   },
+   "grandpa-woman": {
+    "raw": 0.77,
+    "norm": 0.813
+   },
+   "boy-woman": {
+    "raw": 0.593,
+    "norm": 0.726
+   }
+  },
+  "graphic": {
+   "grandpa-boy": {
+    "raw": 0.369,
+    "norm": 0.685
+   },
+   "grandpa-woman": {
+    "raw": 0.68,
+    "norm": 0.742
+   },
+   "boy-woman": {
+    "raw": 0.405,
+    "norm": 0.695
+   }
+  }
+ },
+ "eye_contrast": {
+  "graphic-flat": {
+   "realistic": {
+    "grandpa": 0.249,
+    "boy": 0.409,
+    "woman": 0.466
+   },
+   "storybook": {
+    "grandpa": 0.614,
+    "boy": 0.523,
+    "woman": 0.657
+   },
+   "chunky": {
+    "grandpa": 0.61,
+    "boy": 0.521,
+    "woman": 0.649
+   },
+   "graphic": {
+    "grandpa": 0.541,
+    "boy": 0.53,
+    "woman": 0.652
+   }
+  },
+  "warm-ink": {
+   "realistic": {
+    "grandpa": 0.315,
+    "boy": 0.553,
+    "woman": 0.563
+   },
+   "storybook": {
+    "grandpa": 0.804,
+    "boy": 0.648,
+    "woman": 0.807
+   },
+   "chunky": {
+    "grandpa": 0.78,
+    "boy": 0.658,
+    "woman": 0.813
+   },
+   "graphic": {
+    "grandpa": 0.656,
+    "boy": 0.642,
+    "woman": 0.814
+   }
+  }
+ }
+}

@@ -91,14 +91,11 @@
 |---|---|---|---|
 | unet | `z-image-turbo-Q8_0.gguf` | 7,2 ГБ | основная модель, фото и рисунок |
 | unet | `z-image-Q8_0.gguf` | не записан | Z-Image Base, медленная. В описи 26 ноя файл был (другой хеш, не дубль Turbo), в декабрьской описи его в папке нет |
-| unet | `ltxv-2b-0.9.8-distilled-q8_0.gguf` | 2,17 ГБ | LTX-Video, короткие клипы |
 | diffusion_models | `anima-turbo-v1.1` | 3,9 ГБ | аниме |
 | checkpoints | `novaAnimeXL_ilV190` | 6,9 ГБ | аниме на базе SDXL |
 | text_encoders | `Qwen3-4B-Q8_0.gguf` | не записан | текст для Z-Image |
-| text_encoders | `t5-v1_1-xxl-encoder-Q8_0.gguf` | 5,06 ГБ | текст для LTX-Video |
 | text_encoders | `qwen_3_06b_base` | не записан | текст для Anima (догадка) |
 | vae | `ae.safetensors` | не записан | для Z-Image |
-| vae | `ltxv_0.9.5_vae_fp16` | 2,49 ГБ | для LTX-Video |
 | vae | `qwen_image_vae` | не записан | для Anima (догадка) |
 | апскейл | `seedvr2_ema_3b-Q8_0.gguf` | не записан | SeedVR2, чистый апскейл |
 | апскейл | `4x_foolhardy_Remacri` | не записан | быстрый апскейл ×4 |
@@ -146,7 +143,6 @@
 | **Z-Image Base** | 24-30 | 3.5-4 | не записан | не записан | около 30 минут на кадр, для серий не годится |
 | **Anima Turbo** v1.1 | 8-12 | 1.0 | `er_sde` / `simple` | не записан | только аниме, реализм не умеет |
 | **Nova Anime XL** (SDXL) | 28 | 5 | `dpmpp_2m` / `karras` | 832×1216 | аниме |
-| LTX-Video 2B 0.9.8 distilled (Q8) | 8 | 1 | `euler` | 768×512, 97 кадров, 24 к/с | видео, 4 с за 60 с счёта; в монтаж идут 1-2 с |
 | Qwen-Image через mflux (план) | 30 | 4.0 | не записан | 1536×2048 | не запускалось, раздел 10 |
 
 **Detail Daemon** (усилитель мелких деталей): `detail_amount` не выше 0.3-0.5. Выше картинка начинает «шуметь» деталями (предел из инструкции автора; причина своими словами, догадка).
@@ -830,9 +826,8 @@ ffmpeg -framerate 15 -i full/f%04d.png -vf "split[a][b];[a]palettegen=stats_mode
 
 ### Второй клип (окт 2026)
 
-Синхрон по треку, кадры Z-Image Turbo, часть кадров оживляли LTX-Video 2B, апскейл Remacri ×4, движок на Canvas2D с функцией `render(t)`, Playwright снимает кадры в JPEG, ffmpeg собирает. 70 рендеров, 29 версий одного дропа.
+Синхрон по треку, кадры Z-Image Turbo, апскейл Remacri ×4, движок на Canvas2D с функцией `render(t)`, Playwright снимает кадры в JPEG, ffmpeg собирает. 70 рендеров, 29 версий одного дропа.
 
-- Клипы LTX короткие и с артефактами. Их прятали: подавали как пережатое чужое видео и держали 1-2 с.
 - Скрипты: `timeline.js`, `grade.js`, `leak.js`, `overlays.js`, `postfx.py`, `fullpipe.py`.
 
 ### Клип про старый интернет (окт 2026)
@@ -911,7 +906,7 @@ Remotion 4, pixi.js 8, pixi-filters, gl-transitions. Время слов сни�
 - Hunyuan3D на MLX: https://github.com/dgrauet/Hunyuan3D-2.1-mlx
 
 **Видео (для ComfyUI)**
-- https://huggingface.co/lightx2v/LightWan2.2-A14B , https://huggingface.co/lightx2v/Wan2.2-Lightning , https://huggingface.co/unsloth/LTX-2.3-GGUF , https://huggingface.co/Lightricks/LTX-2.3-nvfp4 , https://huggingface.co/realrebelai/LTX-2.5_GGUFs
+- https://huggingface.co/lightx2v/LightWan2.2-A14B , https://huggingface.co/lightx2v/Wan2.2-Lightning
 
 **Приёмы для облачных генераторов картинок (Телеграм-каналы, только смотрели)**
 - Nano Banana Pro: картинка в JSON-промпт с размерами и деталями, правка полей, повторная генерация. Так точно повторяют стиль: https://t.me/vibecoding_tg/2074

@@ -1,0 +1,209 @@
+{
+  "id": "ep07_kotelnaya_p2",
+  "title": "Котельная на Заречной — часть 2",
+  "seed": 3345,
+  "style_suffix": "shot on expired 35mm film with a direct on-camera flash at night, harsh light falloff into pure black, deep crushed shadows, sickly green and amber colour cast, heavy film grain, damp peeling late-soviet interior, chipped paint, cold humid air, police evidence photograph, unglamorous, deteriorated, nobody present, no people, no faces, no bodies",
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 2.6,
+      "type": "text",
+      "text": "Часть вторая.\n\nДокладная.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "cold office of a municipal heating depot, empty desk with a typewriter under a dust cover, filing cabinets with drawers ajar, green lamp unlit, nobody at the desk, deserted",
+      "vo": "Докладная лежала в архиве теплосети восемь лет."
+    },
+    {
+      "n": 3,
+      "dur": 2.8,
+      "type": "image",
+      "move": "left",
+      "prompt": "closed cardboard archive folder tied with string on a metal shelf, blank cover facing up, no writing visible, dust outline where another folder stood, dim light, nobody, no hands",
+      "vo": "В докладной оказалось три абзаца. || В первых двух — кладка, рубильник."
+    },
+    {
+      "n": 4,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "service tunnel wall with fresh brickwork, one brick removed leaving a black rectangular hole at eye level, mortar crumbs on the floor below, harsh flash, deserted, nobody",
+      "vo": "Третий абзац Гуртовой написал от руки. || Одну строку."
+    },
+    {
+      "n": 5,
+      "dur": 3.0,
+      "type": "text",
+      "text": "«Кладку\nвели изнутри.»",
+      "vo": ""
+    },
+    {
+      "n": 6,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 7,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "pile of used bricks and a bucket of dried mortar standing on the inner side of a bricked up passage, trowel left on top, dust undisturbed around them, harsh flash, deserted, nobody",
+      "vo": "Инструмент и раствор остались с той стороны стены."
+    },
+    {
+      "n": 8,
+      "dur": 2.8,
+      "type": "image",
+      "move": "right",
+      "prompt": "long service tunnel receding into blackness, insulated pipes overhead, water on the floor, a single work lamp lying switched off far along the passage, deserted, nobody",
+      "vo": "За кладкой оказался тупик длиной двенадцать метров."
+    },
+    {
+      "n": 9,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "concrete tunnel dead end with a folded blanket, an enamel bowl and a stub of candle on the floor, dry earth, harsh flash from close range, deserted, nobody",
+      "vo": "Там нашли одеяло, миску, огарок свечи."
+    },
+    {
+      "n": 10,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 11,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "gas meter dial photographed close in a dark boiler room, needle stopped, glass cracked across, thick dust, deep black around the bracket, nobody, no hands",
+      "vo": "Счётчик остановился в мае девяносто пятого, в ту же ночь."
+    },
+    {
+      "n": 12,
+      "dur": 2.8,
+      "type": "image",
+      "move": "left",
+      "prompt": "boiler house door standing open at dawn, chain cut and lying in the snow, wide dark opening beyond, fresh snow untouched outside the threshold, deserted, nobody",
+      "vo": "Дверь вскрыли утром. || Цепь перекусили снаружи."
+    },
+    {
+      "n": 13,
+      "dur": 3.2,
+      "type": "text",
+      "text": "В деле нет ответа\nна один вопрос.\n\nКто её запер\nизнутри.",
+      "vo": ""
+    }
+  ]
+}

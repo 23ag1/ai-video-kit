@@ -1,0 +1,14 @@
+CREDITS / LICENSES (character test, no generative models)
+
+1. MPFB 2 (MakeHuman Plugin For Blender), version 2.0.18, by Joel Palmius / MakeHuman Community
+   Source: Blender extension repo extensions.blender.org, id "mpfb" (https://github.com/makehumancommunity/mpfb2)
+   Add-on code licence per its blender_manifest.toml: license=["SPDX:GPL-3.0-or-later",]
+   Output (generated characters, base mesh, targets, rig data shipped inside the add-on): CC0 1.0, per MakeHuman community statement.
+   Installed: Blender --online-mode -c extension sync ; Blender --online-mode -c extension install --enable mpfb
+2. "MakeHuman system assets" asset pack (base proxies, eyes, hair short01-04 etc., clothes male_casualsuit03 / male_worksuit01 /
+   male_elegantsuit01, shoes01/02/04, skins, eyebrows): CC0 1.0, MakeHuman community
+   https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip (280 MB)
+   Pack page: http://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+   Extracted into MPFB user data: ~/Library/Application Support/Blender/5.2/extensions/.user/blender_org/mpfb/data
+   (zip kept in 05_source/mpfb_assets/dl/). Used from it: meshes, rig weights, eye iris texture only; skin/hair/cloth textures are replaced by code.
+3. Everything else (style.py, characters.py, render_chars.py, make_sheet.py): our own code. Stroke shapes (brows, moustaches, eyes, wrinkles) are built by code.

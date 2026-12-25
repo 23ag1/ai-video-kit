@@ -1,0 +1,4 @@
+[
+{"file": "examples/12-bereg-trailer/bereg-kadr-lavanda.jpg", "project": "12-bereg-trailer", "what": "Кадр трейлера игры «Берег»: лавандовое поле на закате, горы вдали", "made_with": "игровой движок Godot 4.8, съёмка планов камерой внутри игры, монтаж под трек", "source": "~/Movies/chillgame/Берег-трейлер-1080.mp4 (9 с)"},
+{"file": "examples/12-bereg-trailer/bereg-5s.mp4", "project": "12-bereg-trailer", "what": "Отрывок 5 с из начала трейлера «Берег»: машина едет по прибрежной дороге на закате", "made_with": "Godot 4.8, 1080p исходник (49 с, 17 планов), здесь 720 px, без звука", "source": "~/Movies/chillgame/Берег-трейлер-1080.mp4 (с 1,5 с)"}
+]

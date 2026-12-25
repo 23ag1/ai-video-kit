@@ -1,0 +1,13 @@
+# Z-Image realism prompts. Add 'head and shoulders'/'full body' to control framing.
+head and shoulders portrait of a young woman in a linen shirt on a sunlit city street, full head visible, looking at camera, natural skin texture, visible pores, slight smile, shallow depth of field, 50mm lens, soft afternoon light, realistic colors, photographic
+candid amateur photo of a young man in a grey hoodie sitting on concrete stairs, overcast daylight, slight slouch, natural skin, 35mm lens, realistic, unposed
+close-up beauty portrait of a woman with freckles, golden hour window light, detailed iris, individual lashes, skin pores, 85mm f1.8, editorial photography
+amateur flash photo at night, head and shoulders of a young woman in a black dress on a city street, full head visible, harsh direct flash, dark background with neon bokeh, candid party snapshot, realistic skin
+2000s point and shoot film photo, head and shoulders portrait of a young woman on a balcony, full head visible, overcast daylight, kodak gold colors, soft grain, slight halation, nostalgic amateur photography
+young woman in an oversized knit sweater standing in a kitchen, morning light through blinds, holding a mug, natural skin texture, documentary photography, 35mm
+street style photo of a young woman in a trench coat walking in the rain, umbrella, wet pavement reflections, candid, 50mm, cinematic color grading, realistic
+amateur mirror selfie in a small bedroom, phone flash, young woman in an oversized t-shirt, full head visible, messy hair, visible skin texture and minor imperfections, candid, slightly tilted composition, realistic smartphone photo
+full body photo of a young woman in summer clothes standing on a beach at sunset, wind in hair, natural pose, 35mm lens, film grain, realistic skin, golden light
+portrait of an elderly fisherman with a weathered face, deep wrinkles, stubble, harsh coastal light, documentary photography, 85mm, extreme detail
+young woman sitting in a cafe by the window, latte on the table, soft daylight, 50mm, shallow depth of field, candid, realistic skin texture, natural colors
+low light portrait of a woman lit by a single candle, warm falloff, visible skin texture, dark background, 50mm f1.4, cinematic

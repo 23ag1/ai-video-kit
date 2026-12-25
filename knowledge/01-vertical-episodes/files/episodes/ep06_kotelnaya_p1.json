@@ -1,0 +1,202 @@
+{
+  "id": "ep06_kotelnaya_p1",
+  "title": "Котельная на Заречной — часть 1",
+  "seed": 3344,
+  "style_suffix": "shot on expired 35mm film with a direct on-camera flash at night, harsh light falloff into pure black, deep crushed shadows, sickly green and amber colour cast, heavy film grain, damp peeling late-soviet interior, chipped paint, cold humid air, police evidence photograph, unglamorous, deteriorated, nobody present, no people, no faces, no bodies",
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 2.6,
+      "type": "text",
+      "text": "Котельную закрыли\nв девяносто четвёртом.\n\nСчётчик газа\nкрутился ещё год.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.4,
+      "type": "image",
+      "move": "in",
+      "prompt": "squat brick boiler house at dusk on the edge of a town, tall rusted chimney, steel door welded shut, snow drifted against the wall untouched, no tracks, deserted, nobody outside",
+      "vo": "Котельная на Заречной грела четыре дома."
+    },
+    {
+      "n": 3,
+      "dur": 2.6,
+      "type": "image",
+      "move": "left",
+      "prompt": "interior of a disused boiler house, two huge riveted boilers cold and rust streaked, pressure gauges at zero, thick pipes crossing overhead, puddles on concrete, deserted, nobody",
+      "vo": "В девяносто четвёртом её отключили от сети. || Котлы слили."
+    },
+    {
+      "n": 4,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "close view of a mechanical gas meter on a pipe in a dark boiler room, dial dusty, needle mid rotation, cobwebs across the bracket, harsh flash, nobody, no hands",
+      "vo": "А счётчик газа продолжал наматывать. || Понемногу, каждую ночь."
+    },
+    {
+      "n": 5,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 6,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "padlocked steel door of a boiler house seen close up, thick chain, rust bleeding down the paint, frost on the metal, deep snow at the threshold with no footprints, deserted, nobody",
+      "vo": "Замок был свой, заводской. || Следов у двери не было."
+    },
+    {
+      "n": 7,
+      "dur": 2.8,
+      "type": "image",
+      "move": "right",
+      "prompt": "basement passage under a boiler house, low ceiling, insulated pipes along the wall, standing water reflecting a caged bulb, torn lagging, deserted, nobody in the passage",
+      "vo": "Слесарь Гуртовой полез проверять подземный ход к домам."
+    },
+    {
+      "n": 8,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "dead end of a service tunnel bricked up with fresh mortar, a rectangular patch of new brickwork in an old wall, tools left on the floor, harsh flash, deserted, nobody",
+      "vo": "Ход упирался в свежую кладку. || Раствору было меньше года."
+    },
+    {
+      "n": 9,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 10,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "boiler house control panel with rows of toggle switches, one switch taped in the on position with dirty insulating tape, dust everywhere else, dim light, nobody, no hands",
+      "vo": "На щите нашли рубильник, замотанный изолентой. || В положении включено."
+    },
+    {
+      "n": 11,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "narrow ventilation shaft opening in a concrete wall at floor level, grille removed and leaning aside, dry dust disturbed in a wide path leading in, harsh flash, deserted, nobody",
+      "vo": "Пыль в вентиляции была разметена. || Изнутри наружу."
+    },
+    {
+      "n": 12,
+      "dur": 3.2,
+      "type": "text",
+      "text": "Гуртовой написал\nдокладную\nи уволился\nчерез три дня.\n\nЧасть вторая —\nчто он написал.",
+      "vo": ""
+    }
+  ]
+}

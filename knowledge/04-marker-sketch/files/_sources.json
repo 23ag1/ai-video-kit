@@ -1,0 +1,42 @@
+[
+ {
+  "file": "files/xerox.py",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/xerox.py",
+  "what": "рисунок -> чистая чёрная линия на прозрачном фоне с «ксероксным» краем (порог, зерно бумаги, утолщение, дрожание)"
+ },
+ {
+  "file": "files/run_test.sh",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_test.sh",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)"
+ },
+ {
+  "file": "files/run_dataset.sh",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_dataset.sh",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)"
+ },
+ {
+  "file": "files/run_rough.sh",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_rough.sh",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)"
+ },
+ {
+  "file": "files/run_soft.sh",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_soft.sh",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)"
+ },
+ {
+  "file": "files/run_sharpie.sh",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_sharpie.sh",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)"
+ },
+ {
+  "file": "files/run_unfin.sh",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_unfin.sh",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)"
+ },
+ {
+  "file": "files/memory-marker-sketch.md",
+  "source": "~/.claude/projects/-Users-a1/memory/marker-sketch.md",
+  "what": "заметка автора по проекту (выводы, лицензии, где остановились)"
+ }
+]

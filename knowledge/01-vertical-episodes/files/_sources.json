@@ -1,0 +1,197 @@
+[
+ {
+  "file": "files/CLAUDE.md",
+  "source": "~/Desktop/Проекты/tools/files/CLAUDE.md",
+  "what": "Правила проекта: формат, стек, артефакты озвучки, приёмка, грабли, формат манифеста"
+ },
+ {
+  "file": "files/README.md",
+  "source": "~/Desktop/Проекты/tools/files/README.md",
+  "what": "Документ для проектирования платформы: что работает, чего нет, цифры, железо"
+ },
+ {
+  "file": "files/build.py",
+  "source": "~/Desktop/Проекты/tools/files/build.py",
+  "what": "CLI и порядок стадий конвейера"
+ },
+ {
+  "file": "files/pipeline/manifest.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/manifest.py",
+  "what": "конвейер: manifest"
+ },
+ {
+  "file": "files/pipeline/images.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/images.py",
+  "what": "конвейер: images"
+ },
+ {
+  "file": "files/pipeline/backend_dtcli.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_dtcli.py",
+  "what": "конвейер: backend_dtcli"
+ },
+ {
+  "file": "files/pipeline/backend_dtscript.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_dtscript.py",
+  "what": "конвейер: backend_dtscript"
+ },
+ {
+  "file": "files/pipeline/backend_drawthings.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_drawthings.py",
+  "what": "конвейер: backend_drawthings"
+ },
+ {
+  "file": "files/pipeline/backend_mflux.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_mflux.py",
+  "what": "конвейер: backend_mflux"
+ },
+ {
+  "file": "files/pipeline/tts.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/tts.py",
+  "what": "конвейер: tts"
+ },
+ {
+  "file": "files/pipeline/tts_espeech.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/tts_espeech.py",
+  "what": "конвейер: tts_espeech"
+ },
+ {
+  "file": "files/pipeline/prosody.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/prosody.py",
+  "what": "конвейер: prosody"
+ },
+ {
+  "file": "files/pipeline/timeline.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/timeline.py",
+  "what": "конвейер: timeline"
+ },
+ {
+  "file": "files/pipeline/video.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/video.py",
+  "what": "конвейер: video"
+ },
+ {
+  "file": "files/pipeline/textcard.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/textcard.py",
+  "what": "конвейер: textcard"
+ },
+ {
+  "file": "files/pipeline/audio.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/audio.py",
+  "what": "конвейер: audio"
+ },
+ {
+  "file": "files/pipeline/ambience.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/ambience.py",
+  "what": "конвейер: ambience"
+ },
+ {
+  "file": "files/pipeline/shell.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/shell.py",
+  "what": "конвейер: shell"
+ },
+ {
+  "file": "files/pipeline/lint.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/lint.py",
+  "what": "конвейер: lint"
+ },
+ {
+  "file": "files/pipeline/qa.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/qa.py",
+  "what": "конвейер: qa"
+ },
+ {
+  "file": "files/pipeline/vision.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/vision.py",
+  "what": "конвейер: vision"
+ },
+ {
+  "file": "files/pipeline/catalog.py",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/catalog.py",
+  "what": "конвейер: catalog"
+ },
+ {
+  "file": "files/tools/f5_synth.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/f5_synth.py",
+  "what": "инструмент: f5_synth"
+ },
+ {
+  "file": "files/tools/f5_check.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/f5_check.py",
+  "what": "инструмент: f5_check"
+ },
+ {
+  "file": "files/tools/selftest.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/selftest.py",
+  "what": "инструмент: selftest"
+ },
+ {
+  "file": "files/tools/report.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/report.py",
+  "what": "инструмент: report"
+ },
+ {
+  "file": "files/tools/batch.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/batch.py",
+  "what": "инструмент: batch"
+ },
+ {
+  "file": "files/tools/ab_compare.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/ab_compare.py",
+  "what": "инструмент: ab_compare"
+ },
+ {
+  "file": "files/tools/qwen_synth.py",
+  "source": "~/Desktop/Проекты/tools/files/tools/qwen_synth.py",
+  "what": "инструмент: qwen_synth"
+ },
+ {
+  "file": "files/assets/stress.json",
+  "source": "~/Desktop/Проекты/tools/files/assets/stress.json",
+  "what": "общий словарь ударений сериала (ruaccent не знает имён)"
+ },
+ {
+  "file": "files/episodes/episode_01.json",
+  "source": "~/Desktop/Проекты/tools/files/episode_01.json",
+  "what": "первый (брошенный) эпизод, формат манифеста v0"
+ },
+ {
+  "file": "files/episodes/ep02_olhovaya_p1.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep02_olhovaya_p1.json",
+  "what": "манифест эпизода ep02_olhovaya_p1"
+ },
+ {
+  "file": "files/episodes/ep03_olhovaya_p2.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep03_olhovaya_p2.json",
+  "what": "манифест эпизода ep03_olhovaya_p2"
+ },
+ {
+  "file": "files/episodes/ep04_olhovaya_p3.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep04_olhovaya_p3.json",
+  "what": "манифест эпизода ep04_olhovaya_p3"
+ },
+ {
+  "file": "files/episodes/ep05_dispetcher.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep05_dispetcher.json",
+  "what": "манифест эпизода ep05_dispetcher"
+ },
+ {
+  "file": "files/episodes/ep06_kotelnaya_p1.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep06_kotelnaya_p1.json",
+  "what": "манифест эпизода ep06_kotelnaya_p1"
+ },
+ {
+  "file": "files/episodes/ep07_kotelnaya_p2.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep07_kotelnaya_p2.json",
+  "what": "манифест эпизода ep07_kotelnaya_p2"
+ },
+ {
+  "file": "files/episodes/ep08_chainik.json",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep08_chainik.json",
+  "what": "манифест эпизода ep08_chainik"
+ },
+ {
+  "file": "files/catalog_dump.md",
+  "source": "~/Desktop/Проекты/tools/files/catalog.db",
+  "what": "Выгрузка каталога SQLite текстом: эпизоды, статистика сборок (время по стадиям, перегенерации), завязки"
+ }
+]

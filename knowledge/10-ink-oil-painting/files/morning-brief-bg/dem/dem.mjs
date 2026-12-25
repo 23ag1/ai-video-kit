@@ -1,0 +1,11 @@
+import fs from 'fs'; import zlib from 'zlib';
+const T = process.argv[2], X0 = 2548, X1 = 2556, Y0 = 1551, Y1 = 1558, N = 256;
+export const w = (X1 - X0 + 1) * N, h = (Y1 - Y0 + 1) * N, dem = new Float32Array(w * h);
+export function png(file) { const b = fs.readFileSync(file); let p = 8, W, H, ct, id = []; while (p < b.length) { const l = b.readUInt32BE(p), t = b.toString('latin1', p + 4, p + 8), d = b.subarray(p + 8, p + 8 + l); if (t === 'IHDR') { W = d.readUInt32BE(0); H = d.readUInt32BE(4); ct = d[9]; } if (t === 'IDAT') id.push(d); p += l + 12; }
+  const c = ct === 6 ? 4 : 3, r = zlib.inflateSync(Buffer.concat(id)), o = Buffer.alloc(W * H * c), s = W * c;
+  for (let y = 0; y < H; y++) { const f = r[y * (s + 1)]; for (let x = 0; x < s; x++) { const v = r[y * (s + 1) + 1 + x], a = x >= c ? o[y * s + x - c] : 0, u = y ? o[(y - 1) * s + x] : 0, ul = x >= c && y ? o[(y - 1) * s + x - c] : 0; let q = 0; if (f === 1) q = a; else if (f === 2) q = u; else if (f === 3) q = (a + u) >> 1; else if (f === 4) { const P = a + u - ul, A = Math.abs(P - a), B = Math.abs(P - u), C = Math.abs(P - ul); q = A <= B && A <= C ? a : B <= C ? u : ul; } o[y * s + x] = v + q; } } return { W, H, c, o }; }
+for (let x = X0; x <= X1; x++) for (let y = Y0; y <= Y1; y++) { const { c, o } = png(`${T}/${x}_${y}.png`); for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const q = (j * N + i) * c; dem[((y - Y0) * N + j) * w + (x - X0) * N + i] = o[q] * 256 + o[q + 1] + o[q + 2] / 256 - 32768; } }
+const n = 2 ** 12;
+export const toPx = (lat, lon) => { const r = lat * Math.PI / 180; return [((lon + 180) / 360 * n - X0) * N, ((1 - Math.asinh(Math.tan(r)) / Math.PI) / 2 * n - Y0) * N]; };
+export const elev = (lat, lon) => { const [x, y] = toPx(lat, lon), i = Math.floor(x), j = Math.floor(y); if (i < 1 || j < 1 || i >= w - 3 || j >= h - 3) return 800; const f = x - i, g = y - j, q = j * w + i; const cr = (a, b, c, d, t) => b + .5 * t * (c - a + t * (2 * a - 5 * b + 4 * c - d + t * (3 * (b - c) + d - a))); const row = k => cr(dem[q + k * w - 1], dem[q + k * w], dem[q + k * w + 1], dem[q + k * w + 2], f); return cr(row(-1), row(0), row(1), row(2), g); };
+export const peak = (a, b, c, d) => { let m = 0, P; for (let la = a; la < b; la += .0003) for (let lo = c; lo < d; lo += .0003) { const e = elev(la, lo); if (e > m) { m = e; P = [la, lo]; } } return [m, ...P]; };

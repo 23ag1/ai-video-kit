@@ -1,0 +1,117 @@
+[
+ {
+  "file": "files/CLAUDE.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/CLAUDE.md",
+  "what": "журнал проекта, раунды r4–r7.3"
+ },
+ {
+  "file": "files/PANGRAM.md",
+  "source": "~/.claude/skills/cartoon-style/bench/PANGRAM.md",
+  "what": "сцена-панграмма «Булочки»"
+ },
+ {
+  "file": "files/v7-review-checklist.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/v7-review-checklist.md",
+  "what": "чек-лист ревью v7"
+ },
+ {
+  "file": "files/CREDITS-human-base-meshes.txt",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/assets/CREDITS.txt",
+  "what": "проверка лицензий CC0"
+ },
+ {
+  "file": "files/stroke-lab/stroke_field.py",
+  "source": "~/Desktop/Проекты/art/lab/stroke-lab/stroke_field.py",
+  "what": "штрих как поле расстояний"
+ },
+ {
+  "file": "files/stroke-lab/ink_paper.py",
+  "source": "~/Desktop/Проекты/art/lab/stroke-lab/ink_paper.py",
+  "what": "бумага и растекание туши"
+ },
+ {
+  "file": "files/blender-shorts/BRIEF.md",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/.planning/BRIEF.md",
+  "what": "ТЗ цикла «посмотри-назови-пойми»"
+ },
+ {
+  "file": "files/blender-shorts/STYLE.md",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/.planning/STYLE.md",
+  "what": "спека стиля Тёплая тушь"
+ },
+ {
+  "file": "files/blender-shorts/CREDITS.txt",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/05_source/CREDITS.txt",
+  "what": "лицензии MPFB и ассетов"
+ },
+ {
+  "file": "files/numbers/body_numbers_v7_3.json",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/cast_v7/body_numbers_v7_3.json",
+  "what": "замеры тел v7.3"
+ },
+ {
+  "file": "files/numbers/checks_genres_r2.json",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/styles/checks_genres_r2.json",
+  "what": "проверки жанров r2"
+ },
+ {
+  "file": "files/numbers/form_checks.json",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/form/checks.json",
+  "what": "проверки формы"
+ },
+ {
+  "file": "files/ai-research/A-pros.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/A-pros.md",
+  "what": "исследование A"
+ },
+ {
+  "file": "files/ai-research/B-models.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/B-models.md",
+  "what": "исследование B"
+ },
+ {
+  "file": "files/ai-research/C-character-craft.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/C-character-craft.md",
+  "what": "исследование C"
+ },
+ {
+  "file": "files/ai-research/D-adjacent.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/D-adjacent.md",
+  "what": "исследование D"
+ },
+ {
+  "file": "files/ai-research/E-cartoon-bases.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/E-cartoon-bases.md",
+  "what": "исследование E"
+ },
+ {
+  "file": "files/ai-research/F-cartoon-techniques.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/F-cartoon-techniques.md",
+  "what": "исследование F"
+ },
+ {
+  "file": "files/ai-research/G-head-construction.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/G-head-construction.md",
+  "what": "исследование G"
+ },
+ {
+  "file": "files/ai-research/H-stylized-bases.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/H-stylized-bases.md",
+  "what": "исследование H"
+ },
+ {
+  "file": "files/ai-research/I-model-sheet.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/I-model-sheet.md",
+  "what": "исследование I"
+ },
+ {
+  "file": "files/ai-research/J-feature-film-refs.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/J-feature-film-refs.md",
+  "what": "исследование J"
+ },
+ {
+  "file": "files/ai-research/00-synthesis.md",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/00-synthesis.md",
+  "what": "итог исследования"
+ }
+]

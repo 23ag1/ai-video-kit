@@ -1,0 +1,194 @@
+[
+ [
+  "A_text3d",
+  "text_a",
+  "Early-2000s 3D render of the word \"WEB 2.0\" in thick polished chrome letters with blue beveled edges and glossy reflections, floating on a pure black background, dramatic studio lighting, slightly tilted three-quarter view, 2003 CGI look, lo-fi",
+  1024,
+  576,
+  11
+ ],
+ [
+  "A_text3d",
+  "text_b",
+  "Early-2000s 3D render of the word \"WEB 2.0\" in thick polished chrome letters with blue beveled edges and glossy reflections, floating on a pure black background, dramatic studio lighting, extreme low angle looking up, strong perspective, 2003 CGI look, lo-fi",
+  1024,
+  576,
+  12
+ ],
+ [
+  "A_text3d",
+  "text_c",
+  "Early-2000s 3D render of the word \"WEB 2.0\" in thick polished chrome letters with blue beveled edges and glossy reflections, floating on a pure black background, dramatic studio lighting, viewed from the right side at a steep angle, deep perspective, letters receding, 2003 CGI look, lo-fi",
+  1024,
+  576,
+  13
+ ],
+ [
+  "A_text3d",
+  "text_d",
+  "Early-2000s 3D render of the word \"WEB 2.0\" in thick polished chrome letters with blue beveled edges and glossy reflections, floating on a pure black background, dramatic studio lighting, top-down tilted view with a shiny wet floor reflection under the letters, 2003 CGI look, lo-fi",
+  1024,
+  576,
+  14
+ ],
+ [
+  "A_globe",
+  "globe_a",
+  "Early-2000s 3D render of a glossy jigsaw-puzzle globe sphere assembled from interlocking plastic puzzle pieces, each piece printed with a random Cyrillic letter or a code glyph like { } < > / 0 1 Ж Я Ф Щ, pieces in glossy white, silver and pale blue, several pieces missing at the top of the sphere showing a dark hollow inside, glossy reflections, black background, front view, 2002 CGI, lo-fi",
+  896,
+  896,
+  21
+ ],
+ [
+  "A_globe",
+  "globe_b",
+  "Early-2000s 3D render of a glossy jigsaw-puzzle globe sphere assembled from interlocking plastic puzzle pieces, each piece printed with a random Cyrillic letter or a code glyph like { } < > / 0 1 Ж Я Ф Щ, pieces in glossy white, silver and pale blue, several pieces missing at the top of the sphere showing a dark hollow inside, glossy reflections, black background, slightly from above, a few loose puzzle pieces floating nearby, 2002 CGI, lo-fi",
+  896,
+  896,
+  22
+ ],
+ [
+  "A_globe",
+  "globe_c",
+  "Early-2000s 3D render of a glossy jigsaw-puzzle globe sphere assembled from interlocking plastic puzzle pieces, each piece printed with a random Cyrillic letter or a code glyph like { } < > / 0 1 Ж Я Ф Щ, pieces in glossy white, silver and pale blue, several pieces missing at the top of the sphere showing a dark hollow inside, glossy reflections, black background, three-quarter view, blue glow from inside the hole at the top, 2002 CGI, lo-fi",
+  896,
+  896,
+  23
+ ],
+ [
+  "A_orb",
+  "orb_a",
+  "Early-2000s Aqua-style glossy glass orb gel button, translucent glossy blue sphere with a bright white specular highlight on top and a soft reflection below, on a pure black background, Mac OS X Aqua web 2.0 look, 2003 CGI, centered",
+  768,
+  768,
+  31
+ ],
+ [
+  "A_orb",
+  "orb_b",
+  "Early-2000s Aqua-style glossy glass orb gel button, translucent glossy blue sphere with a bright white specular highlight on top and a soft reflection below, on a pure black background, Mac OS X Aqua web 2.0 look, 2003 CGI, rounded pill-shaped gel button in aqua blue",
+  768,
+  768,
+  32
+ ],
+ [
+  "A_orb",
+  "orb_c",
+  "Early-2000s Aqua-style glossy glass orb gel button, translucent glossy blue sphere with a bright white specular highlight on top and a soft reflection below, on a pure black background, Mac OS X Aqua web 2.0 look, 2003 CGI, glossy orange orb",
+  768,
+  768,
+  33
+ ],
+ [
+  "B_subway",
+  "subway_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Concrete subway exit stairs at night rising up to a dark street, wet steps, a green exit sign, empty, no people",
+  1024,
+  576,
+  41
+ ],
+ [
+  "B_hood",
+  "hood_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, A person seen from behind and slightly side, wearing a heavy dark oversized hoodie with the hood up, standing under a flickering fluorescent tube light in an empty concrete corridor, face completely hidden in deep shadow of the hood",
+  1024,
+  576,
+  42
+ ],
+ [
+  "B_police",
+  "police_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Blue and red police light blur reflecting on wet asphalt at night, out of focus, empty street, streaks of light, rain puddles, no people, no cars visible",
+  1024,
+  576,
+  43
+ ],
+ [
+  "B_pills",
+  "pills_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Macro close-up of loose white and colored pills scattered on a dark wooden desk, shallow depth of field, hard flash reflections",
+  1024,
+  576,
+  44
+ ],
+ [
+  "B_crt",
+  "crt_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, An old CRT monitor glowing blue-white in a dark messy bedroom at night, cables, cluttered desk, empty chair, no people",
+  1024,
+  576,
+  45
+ ],
+ [
+  "B_hands",
+  "hands_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Close-up of two hands with faint red scratch marks over a dirty computer keyboard, dark room, monitor glow, tense, no blood, no face",
+  1024,
+  576,
+  46
+ ],
+ [
+  "B_server",
+  "server_a",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, A server rack with bundles of cables and blinking green and red LEDs in darkness, narrow corridor, lit by a single flash, no people",
+  1024,
+  576,
+  47
+ ],
+ [
+  "B_subway",
+  "subway_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Concrete subway exit stairs at night rising up to a dark street, wet steps, a green exit sign, empty, no people",
+  1024,
+  576,
+  141
+ ],
+ [
+  "B_hood",
+  "hood_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, A person seen from behind and slightly side, wearing a heavy dark oversized hoodie with the hood up, standing under a flickering fluorescent tube light in an empty concrete corridor, face completely hidden in deep shadow of the hood",
+  1024,
+  576,
+  142
+ ],
+ [
+  "B_police",
+  "police_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Blue and red police light blur reflecting on wet asphalt at night, out of focus, empty street, streaks of light, rain puddles, no people, no cars visible",
+  1024,
+  576,
+  143
+ ],
+ [
+  "B_pills",
+  "pills_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Macro close-up of loose white and colored pills scattered on a dark wooden desk, shallow depth of field, hard flash reflections",
+  1024,
+  576,
+  144
+ ],
+ [
+  "B_crt",
+  "crt_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, An old CRT monitor glowing blue-white in a dark messy bedroom at night, cables, cluttered desk, empty chair, no people",
+  1024,
+  576,
+  145
+ ],
+ [
+  "B_hands",
+  "hands_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, Close-up of two hands with faint red scratch marks over a dirty computer keyboard, dark room, monitor glow, tense, no blood, no face",
+  1024,
+  576,
+  146
+ ],
+ [
+  "B_server",
+  "server_b",
+  "Found photograph taken at night with a harsh direct camera flash, cheap compact digital camera, heavy noise, grain, blown highlights, dark crushed shadows, slightly blurry, 2005 amateur snapshot, no people faces, A server rack with bundles of cables and blinking green and red LEDs in darkness, narrow corridor, lit by a single flash, no people",
+  1024,
+  576,
+  147
+ ]
+]

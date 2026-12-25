@@ -1,0 +1,280 @@
+## acanthus
+Model Information:
+* title:	3 Acanthus leaves
+* source:	https://sketchfab.com/3d-models/3-acanthus-leaves-4d8bcbb98ae848c2a4b0b36152cf9603
+* author:	petrucavcaliuc1 (https://sketchfab.com/petrucavcaliuc1)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## bee
+Model Information:
+* title:	CC0 オオマルハナバチ？ 🐝 Bumblebee, Bombus hypocrita
+* source:	https://sketchfab.com/3d-models/cc0-bumblebee-bombus-hypocrita-f9441ef9c2fe4157bca0d3aa331a8f79
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## butterfly
+Model Information:
+* title:	CC0 アゲハ 🦋 Swallowtail Butterfly, Papilio xuthus
+* source:	https://sketchfab.com/3d-models/cc0-swallowtail-butterfly-papilio-xuthus-4e7170d4d13d4eeebd53fadfcec1cee6
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## dog_lying
+Model Information:
+* title:	Dog Sculpture
+* source:	https://sketchfab.com/3d-models/dog-sculpture-f719dd65da1f4a1e937bd334ef2e040c
+* author:	Kahita (https://sketchfab.com/kahita)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## dog_roman
+Model Information:
+* title:	Roman Dog Statue
+* source:	https://sketchfab.com/3d-models/roman-dog-statue-bb91a82ac074432596eeeb5b3697f790
+* author:	artfletch (https://sketchfab.com/artfletch)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## dove_fly
+Model Information:
+* title:	Pombo Comum / Rock Dove
+* source:	https://sketchfab.com/3d-models/pombo-comum-rock-dove-ce371f5cfed844de816f178b0577a7f6
+* author:	Arribada Club (https://sketchfab.com/arribadaclub)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## dove_white
+Model Information:
+* title:	Голубь римский белый | Dove Roman white
+* source:	https://sketchfab.com/3d-models/dove-roman-white-cc36e7c5445a4270b301f7ef938e671a
+* author:	darwinmuseum.ru (https://sketchfab.com/darwinmuseum.ru)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## eagle_bronze
+Model Information:
+* title:	Bronze Eagle from Fort Greene Park
+* source:	https://sketchfab.com/3d-models/bronze-eagle-from-fort-greene-park-20d2c70c4e164c7596e9393139ad0b72
+* author:	alban (https://sketchfab.com/alban)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## eagle_jf
+Model Information:
+* title:	Eagle Sculpture
+* source:	https://sketchfab.com/3d-models/eagle-sculpture-811daf3a66fe4777a2d26b2fca951528
+* author:	jerryfisher (https://sketchfab.com/jerryfisher)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## eagle_spleen
+Model Information:
+* title:	eagle statue
+* source:	https://sketchfab.com/3d-models/eagle-statue-d0cd3e5015e54a8c87fe7953c73a16b4
+* author:	SPLEEN VISION (https://sketchfab.com/spleen.vision)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## eagle_vy
+Model Information:
+* title:	Eagle
+* source:	https://sketchfab.com/3d-models/eagle-10bee62c6ef14dd3a700eb4c8429f8ae
+* author:	vasyl.yarmola (https://sketchfab.com/vasyl.yarmola)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## heron
+Model Information:
+* title:	Grey Heron – Standing Rigged Bird
+* source:	https://sketchfab.com/3d-models/grey-heron-standing-rigged-bird-0b1f566f0caf4522ad3c87fa5bbb275e
+* author:	Pigcraft (https://sketchfab.com/s8819296)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## laurel_bay
+Model Information:
+* title:	Hanging branch of dried bay leaves for cooking
+* source:	https://sketchfab.com/3d-models/hanging-branch-of-dried-bay-leaves-for-cooking-85565caae81542c8a50a25f04131e567
+* author:	Tijerín Art Studio (https://sketchfab.com/tijerin_art)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## laurel_wreath
+Model Information:
+* title:	LAUREL WREATH
+* source:	https://sketchfab.com/3d-models/laurel-wreath-81bb2c0a61ee4a9c82ef5276b79cffd4
+* author:	hueminers (https://sketchfab.com/hueminers)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## lily
+Model Information:
+* title:	CC0 ヒガンバナ Red Spider Lily, Lycoris radiata
+* source:	https://sketchfab.com/3d-models/cc0-red-spider-lily-lycoris-radiata-3595e743a5b64d8699fac6dcf4af3f4f
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## lion_aspern
+Model Information:
+* title:	Löwe von Aspern
+* source:	https://sketchfab.com/3d-models/lowe-von-aspern-57a57a99ce1f4e45adee5ae37a91f51b
+* author:	noe-3d.at (https://sketchfab.com/www.noe-3d.at)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## lion_barye
+Model Information:
+* title:	Lion Crushing a Serpent
+* source:	https://sketchfab.com/3d-models/lion-crushing-a-serpent-d5e6b6a11da646f68a5fcba661dcae99
+* author:	Rigsters (https://sketchfab.com/rigsters)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## magnolia_denudata
+Model Information:
+* title:	CC0 ハクモクレン Lilytree, Magnolia denudata
+* source:	https://sketchfab.com/3d-models/cc0-lilytree-magnolia-denudata-608d5c19fc3742e4bb406f5ecf3a748c
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## magnolia_kobus
+Model Information:
+* title:	CC0 コブシ Kobushi, Magnolia kobus, Spring comes!
+* source:	https://sketchfab.com/3d-models/cc0-kobushi-magnolia-kobus-spring-comes-65e8fdb4c11c4a929535975d78dfb977
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## moth
+Model Information:
+* title:	CC0 カイコガ 🦋 Silk Moth, Bombyx mori
+* source:	https://sketchfab.com/3d-models/cc0-silk-moth-bombyx-mori-83b97ba2b2874f81874fbf15de1a96ba
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## moth_adult
+Model Information:
+* title:	CC0 カイコガ 🦋 ♂ Silk Moth, Bombyx mori
+* source:	https://sketchfab.com/3d-models/cc0-silk-moth-bombyx-mori-398a2e6804224c099db989f10f53bbe5
+* author:	ffish.asia / floraZia.com (https://sketchfab.com/ffishAsia-and-floraZia)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
+
+## oak_leaf
+Model Information:
+* title:	Oak Leaf Practice Sculpt
+* source:	https://sketchfab.com/3d-models/oak-leaf-practice-sculpt-4a4367dcd67140a59c7094444457e87e
+* author:	BrageU (https://sketchfab.com/besdue)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## owl_athena
+Model Information:
+* title:	Owl of Athena
+* source:	https://sketchfab.com/3d-models/owl-of-athena-f3aabd68e95b473d9375d830e6f04dce
+* author:	Danzer (https://sketchfab.com/Danzer)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## owl_direhawk
+Model Information:
+* title:	Owl Statue
+* source:	https://sketchfab.com/3d-models/owl-statue-a20b41b4e4ee4468a7c81925ae64cb11
+* author:	direhawk (https://sketchfab.com/direhawk)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## owl_sculpt
+Model Information:
+* title:	Owl Sculpt
+* source:	https://sketchfab.com/3d-models/owl-sculpt-e6824a889f6d4d50ba19bbc3fcd35f65
+* author:	Horizon (https://sketchfab.com/codlikehorizon)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## peony
+Model Information:
+* title:	Peony Flowers
+* source:	https://sketchfab.com/3d-models/peony-flowers-3e58bdf48a48496b95ac1bfbb0d86f14
+* author:	AaronABC (https://sketchfab.com/AaronABC)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## tree_driftwood
+Model Information:
+* title:	Driftwood tree 2 3d model free
+* source:	https://sketchfab.com/3d-models/driftwood-tree-2-3d-model-free-62139ef19e844c09936d02e6ff461c2f
+* author:	iGauravRajput (https://sketchfab.com/iGauravRajput)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+## tree_gnarled
+Model Information:
+* title:	The Ancient Gnarled Tree 3d model free
+* source:	https://sketchfab.com/3d-models/the-ancient-gnarled-tree-3d-model-free-c3513bb3daeb4ebfba8954367fb85a14
+* author:	iGauravRajput (https://sketchfab.com/iGauravRajput)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+

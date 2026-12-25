@@ -10,9 +10,9 @@ painter works: **study** real paintings and the real thing, **translate** the su
 and ink, **decide** the picture's dials (void, density, darkness, wetness) from its mood, **sketch** the
 composition in tone before any detail, **try out** each motif alone before multiplying it, and **criticise
 top-down** until a painter would not object. The material (paper, ink, water, brush) is rendered by principles
-in `references/materials.md` and `brush.md` and implemented as a kit of composable modules (`kit/`); three
-examples (`reference/`, `examples/rain-market`, `examples/minimal-bamboo`) are three different assemblies of it —
-read them for technique, never copy their scenes.
+in `references/materials.md` and `brush.md` and implemented as a kit of composable modules (`kit/`); the
+examples (`reference/`, `examples/rain-market`, `examples/minimal-bamboo`, `examples/tage`, `examples/songya`, `examples/hetang`) are
+different assemblies of it — read them for technique, never copy their scenes.
 
 ## Workflow (each step is a gate: don't go on while it fails)
 

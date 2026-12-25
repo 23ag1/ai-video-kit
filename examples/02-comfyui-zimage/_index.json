@@ -1,0 +1,23 @@
+[
+  {
+    "file": "examples/02-comfyui-zimage/zimage-do.jpg",
+    "project": "02-comfyui-zimage",
+    "what": "«До»: сид 101, базовый конвейер 1:1 как в исходном воркфлоу, финал ×4; на коже видны блёстки (артефакт жёсткого апскейла перед refine)",
+    "made_with": "Z-Image Turbo (GGUF) + LoRA Lenovo UltraReal вес 1.0, генерация 768×1024 → апскейл+refine (Remacri) → FaceDetailer → финал ×4 (4608×6144, ужато до 900×1200)",
+    "source": "~/Desktop/Проекты/art/lab/Z-Image/s101 v1 — как у автора (блёстки)/4 — финал 4608x6144.png"
+  },
+  {
+    "file": "examples/02-comfyui-zimage/zimage-posle.jpg",
+    "project": "02-comfyui-zimage",
+    "what": "«После»: тот же сид 101 и тот же образ, рецепт v6 из лаборатории — кожа чистая, без блёсток, зерно плёночное",
+    "made_with": "Z-Image Turbo + ClownsharK sampler res_2s + scheduler bong_tangent, 8 шагов, 1200×1600 → SeedVR2 ×1.5 (3B Q8 GGUF, ужато до 900×1200) → плёночное зерно; LoRA Lenovo UltraReal",
+    "source": "~/Desktop/Проекты/art/lab/Z-Image/★ ЛУЧШИЙ пайплайн s101/3 — финал с зерном 1800x2400.png"
+  },
+  {
+    "file": "examples/02-comfyui-zimage/zimage-lora-isometric.jpg",
+    "project": "02-comfyui-zimage",
+    "what": "Пример одной LoRA из банка: изометрическая «комната на острове» (пресет game_iso)",
+    "made_with": "Z-Image Turbo + LoRA redmond_isometric вес 0.85 (триггер ISOMETRIC / ISOMETRICREDM), 1024×1024, 8 шагов CFG 1.0, sampler res_multistep / scheduler simple",
+    "source": "~/comfyui/output/bank/game_iso_v1_00001_.png"
+  }
+]

@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmuration</title>
+<style>
+  @font-face { font-family: "JB"; src: url(fonts/JetBrainsMono-400.woff2) format("woff2"); }
+  @font-face { font-family: "TNR"; src: url(fonts/Times_New_Roman.ttf); }
+  @font-face { font-family: "TNR"; font-weight: 700; src: url(fonts/Times_New_Roman_Bold.ttf); }
+  html, body { margin: 0; background: #fff; }
+  body { display: grid; place-items: center; min-height: 100vh; }
+  canvas { display: block; width: 100vw; max-width: calc(100vh * 16 / 9); height: auto; aspect-ratio: 16 / 9; }
+  body.render canvas { width: 1920px; height: 1080px; max-width: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080" aria-label="Murmuration: a flock of ASCII birds gathers, lands as 23AG and leaves"></canvas>
+<script>
+'use strict';
+/*
+ * Murmuration — a 34-second film in the 23AG vocabulary.
+ * Every frame is a pure function of t: no simulation state, so any frame can be
+ * rendered on its own and the live preview equals the offline render.
+ *
+ *  0–3   one bird           (the homepage .sky bird: \·/ ~·~ -·- /·\)
+ *  3–9   the flock gathers
+ *  9–15  murmuration        (a folding sheet; edge-on folds read as dark waves)
+ * 15–20  landing            (each bird folds its wings and takes a cell of "23AG")
+ * 20–24  the watermark      (the homepage glint sweep, then a full flash)
+ * 24–29  takeoff            (left → right, like the homepage scramble)
+ * 29–34  the last bird lands as the dot in 23ag.one
+ */
+const W = 1920, H = 1080, FPS = 60, DUR = 34.5;
+const INK = [26, 26, 23];
+const F = 1400;                       // focal length, px
+const G = 175;                        // bird font px at z = 1
+const ZW = 10;                        // depth of the word plane
+const REEL = ['\\·/', '~·~', '-·-', '/·\\', '-·-', '~·~'];
+const CELL_GLYPHS = ['*', '+', '·', '✦', '⋆', '◦', '°', '∘', ':', '✳', '•', '×'];
+// the same set, weighted toward the glyphs that carry ink
+const WORD_GLYPHS = ['*', '*', '+', '+', '✦', '×', '×', '✳', '•', '•', '⋆', '◦', '∘', '·', '°', ':'];
+const SCRAMBLE = '#%&$@8X0KMW*+=/<>?:;~^';
+const MONO = '"JB", "DejaVu Sans Mono", monospace';
+
+const cv = document.getElementById('c');
+const ctx = cv.getContext('2d');
+const wordCv = document.createElement('canvas'); wordCv.width = W; wordCv.height = H;
+const wctx = wordCv.getContext('2d');
+const subCv = document.createElement('canvas'); subCv.width = W; subCv.height = H;
+const sctx = subCv.getContext('2d');
+
+// ---------- math ----------
+const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
+const mix = (a, b, k) => a + (b - a) * k;
+const smooth = (a, b, x) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+const easeOut3 = k => 1 - (1 - k) ** 3;
+const easeIn2 = k => k * k;
+const easeInOut3 = k => k < 0.5 ? 4 * k * k * k : 1 - (-2 * k + 2) ** 3 / 2;
+function hash(a, b) {
+  let h = Math.imul(a | 0, 374761393) ^ Math.imul(b | 0, 668265263);
+  h = Math.imul(h ^ (h >>> 13), 1274126177);
+  h ^= h >>> 16;
+  return (h >>> 0) / 4294967296;
+}
+function rng(seed) {                  // mulberry32
+  return function () {
+    seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+    let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+const R = rng(23);
+const gauss = () => { let s = 0; for (let i = 0; i < 4; i++) s += R(); return (s - 2) / 0.577; };
+
+function project(x, y, z) { return [W / 2 + F * x / z, H / 2 - F * y / z]; }
+function unproject(sx, sy, z) { return [(sx - W / 2) * z / F, -(sy - H / 2) * z / F]; }
+
+// ---------- glyph atlas (birds are drawn as images: one font, many sizes) ----------
+const ATLAS = {};
+const ABASE = 120;
+function bakeGlyph(s) {
+  const c = document.createElement('canvas');
+  const x = c.getContext('2d');
+  x.font = ABASE + 'px ' + MONO;
+  const w = Math.ceil(x.measureText(s).width) + 8;
+  c.width = w; c.height = Math.ceil(ABASE * 1.3);
+  x.font = ABASE + 'px ' + MONO;
+  x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.fillStyle = 'rgb(' + INK + ')';
+  x.fillText(s, w / 2, c.height / 2);
+  ATLAS[s] = c;
+}
+
+// ---------- the word "23AG" (the homepage watermark) ----------
+let cells = [], wordFont = '', wordY = 0, cellFontPx = 0, STEP = 12;
+function buildWord() {
+  const m = document.createElement('canvas'); m.width = W; m.height = H;
+  const x = m.getContext('2d');
+  let fs = 700;
+  x.font = '700 ' + fs + 'px TNR';
+  fs *= (W * 0.80) / x.measureText('23AG').width;
+  wordFont = '700 ' + fs.toFixed(1) + 'px TNR';
+  wordY = H * 0.5;
+  x.font = wordFont; x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.fillText('23AG', W / 2, wordY);
+  const d = x.getImageData(0, 0, W, H).data;
+  cellFontPx = Math.round(STEP * 1.25);
+  const cols = Math.ceil(W / STEP), rows = Math.ceil(H / STEP);
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    let cover = 0, n = 0;
+    for (let yy = 0; yy < STEP; yy += 3) for (let xx = 0; xx < STEP; xx += 3) {
+      const px = c * STEP + xx, py = r * STEP + yy;
+      if (px >= W || py >= H) continue;
+      n++; if (d[(py * W + px) * 4 + 3] > 40) cover++;
+    }
+    if (cover > 0) {
+      const sx = c * STEP + STEP / 2, sy = r * STEP + STEP / 2;
+      cells.push({ sx, sy, nx: sx / W, ny: sy / H, ph: R() * 6.283, hb: sx / W * 300 + sy / H * 120 });
+    }
+  }
+}
+
+// ---------- birds ----------
+let N = 0, HERO = 0;
+let U, V, Wt, JT, JD, EX, EY, EZ, ARC, FL, FS, CELL, LS, LD, TS, TD, STRAY, JIT;
+const STREAMS = [   // entry point (world, beyond the frame), start, spread in time, flight time, bend
+  { x: -9.5, y: 2.6, z: 9,  t0: 2.4, len: 3.2, dur: 3.0, arc: 1.2 },
+  { x: 11,   y: -1.5, z: 11, t0: 3.6, len: 3.4, dur: 3.2, arc: -1.4 },
+  { x: -6,   y: -5.5, z: 10, t0: 4.6, len: 3.0, dur: 3.0, arc: 1.6 },
+  { x: 8,    y: 5.5, z: 13, t0: 5.4, len: 2.8, dur: 3.1, arc: -1.0 },
+  { x: -12,  y: 0.2, z: 14, t0: 6.0, len: 2.6, dur: 3.3, arc: 0.8 },
+];
+function joinFrac(t) { return smooth(2.6, 9.8, t); }
+
+function flock(i, t, out) {
+  // a sheet of birds that bends, breathes and turns; its edge-on folds are the dark waves
+  const s = 0.42 + 0.58 * smooth(0, 1, joinFrac(t) * 1.15);
+  const u0 = U[i], v0 = V[i];
+  const uw = u0 + 0.16 * Math.sin(4.2 * u0 - 2.6 * t + 0.8 * v0);          // travelling density pulse
+  const u = uw * 4.3 * s * (1 + 0.22 * Math.sin(0.47 * t + 0.3));
+  const v = v0 * 2.4 * s * (1 + 0.20 * Math.sin(0.61 * t + 1.1));
+  const b = (0.95 * Math.sin(1.9 * u0 + 0.85 * t + 0.7 * v0)
+           + 0.50 * Math.sin(2.6 * v0 - 0.65 * t + 1.3)
+           + 0.28 * Math.sin(3.7 * (u0 - v0) + 1.25 * t)) * 1.15 * s + Wt[i];
+  const yaw = 0.40 * t + 0.85 * Math.sin(0.23 * t), pitch = 1.05 * Math.sin(0.31 * t + 0.4) + 0.35,
+        roll = 0.45 * Math.sin(0.27 * t + 2.0);
+  // roll (z), then pitch (x), then yaw (y)
+  let x = u, y = b, z = v;
+  let cr = Math.cos(roll), sr = Math.sin(roll);
+  [x, y] = [x * cr - y * sr, x * sr + y * cr];
+  let cp = Math.cos(pitch), sp = Math.sin(pitch);
+  [y, z] = [y * cp - z * sp, y * sp + z * cp];
+  let cy = Math.cos(yaw), sy = Math.sin(yaw);
+  [x, z] = [x * cy + z * sy, -x * sy + z * cy];
+  const j = JIT[i];
+  out[0] = x + 1.5 * Math.sin(0.29 * t - 1.2) + 0.07 * Math.sin(j * 3.1 + 2.3 * t);
+  out[1] = y + 0.45 + 0.55 * Math.sin(0.37 * t + 1.0) + 0.07 * Math.sin(j * 5.7 + 1.9 * t);
+  out[2] = z + 11.2 + 1.4 * Math.sin(0.21 * t) + 0.07 * Math.sin(j * 2.3 + 2.1 * t);
+  return out;
+}
+function exitFlock(i, t, t0, out) {
+  // the same sheet, accelerating away up and to the right
+  flock(i, t, out);
+  const e = Math.max(0, t - t0);
+  out[0] += 1.1 * e * e; out[1] += 0.35 * e * e; out[2] += 0.9 * e;
+  return out;
+}
+
+function buildBirds() {
+  const nStray = Math.round(cells.length * 0.42);
+  N = cells.length + nStray + 1;
+  U = new Float32Array(N); V = new Float32Array(N); Wt = new Float32Array(N);
+  JT = new Float32Array(N); JD = new Float32Array(N); EX = new Float32Array(N); EY = new Float32Array(N); EZ = new Float32Array(N);
+  ARC = new Float32Array(N); FL = new Float32Array(N); FS = new Float32Array(N); JIT = new Float32Array(N);
+  CELL = new Int32Array(N).fill(-1); LS = new Float32Array(N); LD = new Float32Array(N);
+  TS = new Float32Array(N); TD = new Float32Array(N); STRAY = new Uint8Array(N);
+  for (let i = 0; i < N; i++) {
+    const r = Math.pow(R(), 0.62), a = R() * 6.2832;
+    U[i] = r * Math.cos(a); V[i] = r * Math.sin(a) * (0.75 + 0.25 * Math.cos(a * 2));
+    Wt[i] = gauss() * 0.10 * (1 - 0.6 * r);
+    FL[i] = R() * 6; FS[i] = 7 + R() * 5; JIT[i] = R() * 100;
+    // they arrive in ribbons, the way flocks come in to a roost: five streams, one after another
+    const st = STREAMS[Math.min(STREAMS.length - 1, Math.floor(Math.pow(R(), 0.8) * STREAMS.length))];
+    const q = R();
+    JT[i] = st.t0 + st.len * q;
+    JD[i] = st.dur * (0.92 + 0.16 * R());
+    EX[i] = st.x + gauss() * 0.35; EY[i] = st.y + gauss() * 0.25; EZ[i] = st.z + gauss() * 0.4;
+    ARC[i] = st.arc + gauss() * 0.15;
+  }
+  HERO = 0;
+  JT[HERO] = 0; JD[HERO] = 1;
+  // landing: match birds and cells by screen x at the moment the descent starts
+  const tl = 15.2, p = [0, 0, 0];
+  const idx = [];
+  for (let i = 1; i < N; i++) { flock(i, tl, p); const s = project(p[0], p[1], p[2]); idx.push([i, s[0] + (R() - 0.5) * 140]); }
+  idx.sort((a, b) => a[1] - b[1]);
+  const order = cells.map((c, k) => [k, c.sx + (R() - 0.5) * 60]).sort((a, b) => a[1] - b[1]);
+  // strays: every m-th bird in screen order keeps flying and leaves
+  let ci = 0;
+  const m = Math.max(2, Math.round(idx.length / nStray));
+  for (let k = 0; k < idx.length; k++) {
+    const i = idx[k][0];
+    if (k % m === m - 1 && (idx.length - k) > (order.length - ci)) { STRAY[i] = 1; continue; }
+    if (ci >= order.length) { STRAY[i] = 1; continue; }
+    const c = order[ci++][0];
+    CELL[i] = c;
+    const cell = cells[c];
+    LS[i] = 15.0 + 2.7 * cell.nx + 0.7 * R();
+    LD[i] = 1.5 + 0.7 * R();
+    TS[i] = 24.3 + 2.5 * cell.nx + 0.35 * R() + 0.15 * cell.ny;
+    TD[i] = 2.6 + 0.6 * R();
+  }
+  for (let i = 1; i < N; i++) if (STRAY[i]) { LS[i] = 15.6 + 2.2 * R(); LD[i] = 0; }
+}
+
+// ---------- end card ----------
+const END_TEXT = '23ag.one';
+const END_DOT = 4;
+let endFont = '', endX0 = 0, endY = 0, endAdv = [], dotScreen = [0, 0], dotLow = 0;
+const END_FS = 120;
+function buildEnd() {
+  ctx.font = END_FS + 'px TNR';
+  const w = ctx.measureText(END_TEXT).width;
+  endFont = ctx.font;
+  endX0 = W / 2 - w / 2;
+  endY = H / 2 + END_FS * 0.32;               // baseline
+  let x = endX0;
+  for (const ch of END_TEXT) { const a = ctx.measureText(ch).width; endAdv.push([x, a]); x += a; }
+  const [dx, da] = endAdv[END_DOT];
+  dotScreen = [dx + da / 2, endY - END_FS * 0.27];          // the bird lands at mid-height…
+  dotLow = endY - END_FS * 0.047;                             // …and its body drops onto the baseline
+}
+// the hero's path: alone across the paper, into the flock, out with it, and back to the dot
+const HERO_Z_DOT = 2.25;
+function heroPos(t, out) {
+  if (t < 6.5) {
+    // 0–6.5: alone, left to right, a slow climb, then it merges into its slot in the flock
+    const k = t / 6.5;
+    const ax = -3.1 + 4.6 * (1 - Math.pow(1 - clamp(t / 6.0), 1.6)), ay = 0.22 * Math.sin(t * 1.3) + mix(-0.05, 0.35, k), az = mix(3.6, 6.0, smooth(0, 1, k));
+    const f = flock(HERO, t, [0, 0, 0]);
+    const m = smooth(3.4, 6.5, t);
+    out[0] = mix(ax, f[0], m); out[1] = mix(ay, f[1], m); out[2] = mix(az, f[2], m);
+    return out;
+  }
+  if (t < 28.6) return exitFlock(HERO, t, 15.6, out);
+  // back from the upper right, close to the camera, braking onto the dot
+  const k = clamp((t - 28.6) / 2.9);
+  const e = easeOut3(k);
+  const [dx, dy] = unproject(dotScreen[0], dotScreen[1], HERO_Z_DOT);
+  const sx = 5.4, sy = 2.6, sz = 5.5;
+  const bx = mix(sx, dx, e), by = mix(sy, dy, e) + 0.55 * Math.sin(Math.PI * e) * (1 - e) , bz = mix(sz, HERO_Z_DOT, easeOut3(clamp(k * 1.15)));
+  out[0] = bx; out[1] = by; out[2] = bz;
+  return out;
+}
+
+// ---------- per-frame state of one bird ----------
+// returns [screenX, screenY, fontPx, alpha, glyph] or null
+const P = [0, 0, 0], Q = [0, 0, 0];
+function reel(i, t, rate) { return REEL[Math.floor(FL[i] + t * rate) % REEL.length]; }
+function inkAlpha(z) { return clamp(1.22 - (z - 6) / 15, 0.16, 1) * 0.94; }
+
+const offscreen = (sx, sy) => sx < -120 || sx > W + 120 || sy < -120 || sy > H + 120;
+function birdState(i, t) {
+  const s = birdState0(i, t);
+  if (s && s !== 'landed' && offscreen(s[0], s[1])) return null;
+  return s;
+}
+function birdState0(i, t) {
+  if (i === HERO) {
+    heroPos(t, P);
+    const s = project(P[0], P[1], P[2]);
+    let glyph, rate = 9;
+    if (t > 28.6) {
+      const k = clamp((t - 28.6) / 2.9);
+      if (k > 0.97) glyph = '·';
+      else if (k > 0.90) glyph = '-·-';
+      else { rate = k > 0.7 ? 15 : 7; glyph = reel(i, t, rate); }   // flaps hard to brake
+    } else glyph = reel(i, t, rate);
+    const px = G / P[2];
+    return [s[0], s[1], px, Math.max(inkAlpha(P[2]), 0.85), glyph];
+  }
+  // joining
+  const k = (t - JT[i]) / JD[i];
+  if (k <= 0) return null;
+  flock(i, t, P);
+  if (k < 1) {
+    const e = easeInOut3(k);
+    P[0] = mix(EX[i], P[0], e) + ARC[i] * Math.sin(Math.PI * e) * 0.8;
+    P[1] = mix(EY[i], P[1], e) + Math.abs(ARC[i]) * Math.sin(Math.PI * e) * 0.3;
+    P[2] = mix(EZ[i], P[2], e);
+  }
+  const rate = FS[i] * (0.8 + 0.4 * Math.sin(t * 0.7 + JIT[i]));
+  if (STRAY[i]) {
+    if (t > LS[i]) { exitFlock(i, t, LS[i], Q); const e = smooth(LS[i], LS[i] + 1.2, t); P[0] = mix(P[0], Q[0], e); P[1] = mix(P[1], Q[1], e); P[2] = mix(P[2], Q[2], e); }
+    if (P[2] < 1) return null;
+    const s = project(P[0], P[1], P[2]);
+    return [s[0], s[1], G / P[2], inkAlpha(P[2]), reel(i, t, rate)];
+  }
+  const c = cells[CELL[i]];
+  const tgt = unproject(c.sx, c.sy, ZW);
+  const lk = clamp((t - LS[i]) / LD[i]);
+  if (t < TS[i]) {
+    if (lk >= 1) return 'landed';
+    const e = easeOut3(lk);
+    const x = mix(P[0], tgt[0], e), y = mix(P[1], tgt[1], e), z = mix(P[2], ZW, e);
+    const s = project(x, y, z);
+    const px = G / z * mix(1, cellFontPx * ZW / G, smooth(0.55, 1, lk));
+    const a = mix(inkAlpha(z), 0.92, e);
+    let glyph;
+    if (lk > 0.93) glyph = cellGlyph(i, t) || '·';
+    else if (lk > 0.84) glyph = '·';
+    else if (lk > 0.70) glyph = '-·-';
+    else glyph = reel(i, t, rate * (1 + lk));
+    return [s[0], s[1], px, a, glyph];
+  }
+  // takeoff
+  const tk = clamp((t - TS[i]) / TD[i]);
+  exitFlock(i, t, TS[i] + 0.4, Q);
+  const e = easeIn2(tk);
+  const x = mix(tgt[0], Q[0], e), y = mix(tgt[1], Q[1], e), z = mix(ZW, Q[2], e);
+  if (z < 1) return null;
+  const s = project(x, y, z);
+  if (s[0] > W + 80 || s[1] < -80) return null;
+  const px = G / z * mix(cellFontPx * ZW / G, 1, smooth(0, 0.35, tk));
+  let glyph;
+  if (tk < 0.04) glyph = SCRAMBLE[Math.floor(hash(i, Math.floor(t * 30)) * SCRAMBLE.length)];
+  else if (tk < 0.08) glyph = '·';
+  else if (tk < 0.13) glyph = '-·-';
+  else glyph = reel(i, t, rate * 1.3);
+  return [s[0], s[1], px, mix(0.92, inkAlpha(z), e), glyph];
+}
+
+// ---------- fly-bys: a few birds pass right by the camera, for depth ----------
+const FLYBYS = [
+  { t0: 9.4,  t1: 10.5, a: [-2.6, 0.9, 2.6],  b: [3.4, 0.3, 3.4],  ph: 0.0 },
+  { t0: 9.55, t1: 10.7, a: [-2.9, 0.5, 3.1],  b: [3.6, 0.0, 3.9],  ph: 2.0 },
+  { t0: 12.2, t1: 13.0, a: [3.2, -0.4, 2.2],  b: [-2.8, 0.8, 2.0], ph: 1.0 },
+  { t0: 13.9, t1: 15.1, a: [-3.6, 1.4, 4.5],  b: [4.4, 1.9, 5.5],  ph: 3.0 },
+];
+let SKIP_FLY = false;
+// fly-bys move ~40 px per frame, so they get their own dense shutter instead of the scene's 3 samples
+function drawFlybys(c, t, K, span) {
+  const zoom = 1 + 0.045 * smooth(14, 34, t);
+  c.save();
+  c.setTransform(zoom, 0, 0, zoom, W / 2 * (1 - zoom), H / 2 * (1 - zoom));
+  for (let k = 0; k < FLYBYS.length; k++) for (let j = 0; j < K; j++) {
+    const tj = K > 1 ? t + (j - (K - 1) / 2) * span / (K - 1) : t;
+    const s = flybyState(k, tj, t); if (s) drawGlyph(s[4], s[0], s[1], s[2], s[3] * (K > 1 ? 1.9 / K : 1), c);
+  }
+  c.restore();
+}
+function flybyState(k, t, tg = t) {
+  const f = FLYBYS[k];
+  const u = (t - f.t0) / (f.t1 - f.t0);
+  if (u <= 0 || u >= 1) return null;
+  const x = mix(f.a[0], f.b[0], u), y = mix(f.a[1], f.b[1], u) + 0.12 * Math.sin(u * 9 + f.ph), z = mix(f.a[2], f.b[2], u);
+  const sp = project(x, y, z);
+  return [sp[0], sp[1], G / z, 1, REEL[Math.floor(f.ph + tg * 11) % REEL.length]];
+}
+
+// ---------- drawing ----------
+function drawGlyph(g, sx, sy, px, a, c) {
+  const im = ATLAS[g]; if (!im) return;
+  const sc = px / ABASE;
+  const w = im.width * sc, h = im.height * sc;
+  if (sx < -w || sx > W + w || sy < -h || sy > H + h) return;
+  c.globalAlpha = a;
+  c.drawImage(im, sx - w / 2, sy - h / 2, w, h);
+}
+
+function cellGlyph(i, t) {
+  const alive = hash(i, Math.floor(t * 0.55 + hash(i, 3) * 9)) < 0.93;
+  if (!alive) return null;
+  return WORD_GLYPHS[Math.floor(hash(i, Math.floor(t * 0.32 + hash(i, 5) * 9) + 11) * WORD_GLYPHS.length)];
+}
+
+// glint: the homepage sweep. A band passes once, then the whole word flashes and cools to ink.
+function glintAt(c, t) {
+  const ang = 0.42, ca = Math.cos(ang), sa = Math.sin(ang), bw = 0.17;
+  const head = mix(-0.3, 1.45, clamp((t - 20.0) / 2.3));
+  const d = Math.abs(c.nx * ca + c.ny * sa - head);
+  let band = d < bw ? 1 - d / bw : 0; band = band * band * (3 - 2 * band);
+  if (t < 20.0 || t > 22.4) band = 0;
+  const fl = t > 22.75 ? clamp(1 - (t - 22.75) * 1.25) : 0;
+  return [band, fl];
+}
+
+function renderScene(c, t) {
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  c.globalAlpha = 1;
+  c.fillStyle = '#fff';
+  c.fillRect(0, 0, W, H);
+  const zoom = 1 + 0.045 * smooth(14, 34, t);
+  c.setTransform(zoom, 0, 0, zoom, W / 2 * (1 - zoom), H / 2 * (1 - zoom));
+
+  // 1. the landed word: grid glyphs, clipped by the Times outline (exactly like #bigwm)
+  if (t > 15 && t < 27.5) {
+    wctx.setTransform(1, 0, 0, 1, 0, 0);
+    wctx.clearRect(0, 0, W, H);
+    wctx.font = cellFontPx + 'px ' + MONO;
+    wctx.textAlign = 'center'; wctx.textBaseline = 'middle';
+    const thue = (t - 20) * 120;
+    let any = false;
+    for (let i = 1; i < N; i++) {
+      if (CELL[i] < 0) continue;
+      if (t < LS[i] + LD[i] || t >= TS[i]) continue;
+      const cell = cells[CELL[i]];
+      const g = cellGlyph(i, t); if (!g) continue;
+      const [band, fl] = glintAt(cell, t);
+      const gI = Math.max(band, fl);
+      const tw = 0.5 + 0.5 * Math.sin(t * 2.6 + cell.ph);
+      wctx.globalAlpha = Math.min(1, 0.86 + gI * 0.14 + tw * 0.04);
+      if (band > 0.2 || fl > 0.3) {
+        let hue = (cell.hb + thue) % 360; if (hue < 0) hue += 360;
+        wctx.fillStyle = 'hsl(' + (hue | 0) + ' 88% 55%)';
+      } else wctx.fillStyle = 'rgb(26,26,23)';
+      wctx.fillText(g, cell.sx, cell.sy);
+      any = true;
+    }
+    if (any) {
+      wctx.globalAlpha = 1;
+      wctx.globalCompositeOperation = 'destination-in';
+      wctx.font = wordFont; wctx.fillStyle = '#000';
+      wctx.fillText('23AG', W / 2, wordY);
+      wctx.globalCompositeOperation = 'source-over';
+      c.globalAlpha = 1;
+      c.drawImage(wordCv, 0, 0);
+    }
+  }
+
+  // 2. birds in the air
+  for (let i = 1; i < N; i++) {
+    const s = birdState(i, t);
+    if (!s || s === 'landed') continue;
+    drawGlyph(s[4], s[0], s[1], s[2], s[3], c);
+  }
+
+  if (!SKIP_FLY) drawFlybys(c, t, 1, 0);
+
+  // 3. end card: the text resolves outward from the dot
+  if (t > 31.2) {
+    c.font = endFont; c.textBaseline = 'alphabetic'; c.textAlign = 'left';
+    c.fillStyle = 'rgb(26,26,23)';
+    const fade = 1 - smooth(33.7, 34.4, t);
+    for (let k = 0; k < END_TEXT.length; k++) {
+      const [x, a] = endAdv[k];
+      if (k === END_DOT) {
+        const dk = clamp((t - 31.86) / 0.04);
+        if (dk <= 0) continue;
+        c.globalAlpha = dk * fade;
+        c.fillText('.', x, endY);
+        continue;
+      }
+      const d = Math.abs(k - END_DOT);
+      const tr = 31.98 + 0.07 * d, ta = tr - 0.3;
+      if (t < ta) continue;
+      c.globalAlpha = fade;
+      if (t < tr) {
+        // the homepage scramble: random glyphs in the element's own face until the letter resolves
+        const g = SCRAMBLE[Math.floor(hash(k, Math.floor(t * 24)) * SCRAMBLE.length)];
+        const gw = c.measureText(g).width, sc = Math.min(1, a / gw);   // fixed slots: squeeze wide glyphs
+        c.save(); c.translate(x + a / 2, endY); c.scale(sc, 1);
+        c.textAlign = 'center'; c.fillText(g, 0, 0);
+        c.restore();
+      } else c.fillText(END_TEXT[k], x, endY);
+    }
+  }
+
+  // 4. the hero, always on top
+  const h = birdState(HERO, t);
+  if (h) {
+    let [sx, sy, px, a, g] = h;
+    if (t > 31.62) {
+      // the body drops onto the baseline and becomes the period
+      const k = clamp((t - 31.62) / 0.28);
+      const drop = dotLow - dotScreen[1];
+      const e = k < 0.75 ? easeIn2(k / 0.75) : 1 - 0.06 * Math.sin(Math.PI * (k - 0.75) / 0.25);
+      sy = dotScreen[1] + drop * e;
+      a = 1 - smooth(0.86, 0.98, k);
+    }
+    if (a > 0) drawGlyph(g, sx, sy, px, a, c);
+  }
+  c.globalAlpha = 1;
+}
+
+// motion blur: average K sub-frames across a 180° shutter
+function renderFrame(t, K) {
+  if (!K || K < 2) { SKIP_FLY = true; renderScene(ctx, t); SKIP_FLY = false; drawFlybys(ctx, t, 16, 0.5 / FPS); return; }
+  const dt = 0.5 / FPS / K;
+  SKIP_FLY = true;
+  for (let j = 0; j < K; j++) {
+    renderScene(sctx, t + (j - (K - 1) / 2) * dt);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalAlpha = 1 / (j + 1);
+    ctx.drawImage(subCv, 0, 0);
+  }
+  SKIP_FLY = false;
+  ctx.globalAlpha = 1;
+  drawFlybys(ctx, t, 16, 0.5 / FPS);
+}
+
+// ---------- sound cues (read by sound.py) ----------
+function cues() {
+  const frames = Math.round(DUR * FPS);
+  const energy = [], pan = [], count = [];
+  const flaps = [], lands = [], lifts = [];
+  const last = new Int8Array(N).fill(-1), fbLast = new Int8Array(FLYBYS.length).fill(-1);
+  for (let f = 0; f < frames; f++) {
+    const t = f / FPS;
+    let e = 0, px = 0, n = 0, nf = 0;
+    for (let i = 0; i < N; i++) {
+      const s = birdState(i, t);
+      if (!s || s === 'landed') continue;
+      n++;
+      const near = s[2] / 15;            // bigger on screen = nearer
+      e += near; px += near * (s[0] / W - 0.5);
+      const gi = REEL.indexOf(s[4]);
+      // a downstroke ("/·\") of a near bird is an audible flap
+      if (gi === 3 && last[i] !== 3 && ((s[2] > 30 && nf++ < 4) || i === HERO)) flaps.push([+t.toFixed(4), +(s[0] / W - 0.5).toFixed(3), +Math.min(1, s[2] / 60).toFixed(3)]);
+      last[i] = gi;
+    }
+    for (let k = 0; k < FLYBYS.length; k++) {
+      const s = flybyState(k, t); if (!s) continue;
+      const gi = REEL.indexOf(s[4]);
+      if (gi === 3 && fbLast[k] !== 3) flaps.push([+t.toFixed(4), +(s[0] / W - 0.5).toFixed(3), 1]);
+      fbLast[k] = gi; e += s[2] / 15; px += s[2] / 15 * (s[0] / W - 0.5);
+    }
+    energy.push(+e.toFixed(2)); pan.push(+(e ? px / e : 0).toFixed(3)); count.push(n);
+  }
+  for (let i = 1; i < N; i++) if (CELL[i] >= 0) {
+    const c = cells[CELL[i]];
+    lands.push([+(LS[i] + LD[i]).toFixed(4), +(c.nx - 0.5).toFixed(3)]);
+    lifts.push([+TS[i].toFixed(4), +(c.nx - 0.5).toFixed(3)]);
+  }
+  return { fps: FPS, dur: DUR, energy, pan, count, flaps, lands, lifts, dotDrop: 31.55, glint: 20.0, flash: 22.75 };
+}
+
+// ---------- boot ----------
+async function boot() {
+  await document.fonts.load('400 40px JB');
+  await document.fonts.load('700 40px TNR');
+  await document.fonts.load('400 40px TNR');
+  for (const g of new Set([...REEL, '·', '-·-'])) bakeGlyph(g);
+  for (const g of CELL_GLYPHS) bakeGlyph(g);
+  buildWord();
+  buildBirds();
+  buildEnd();
+  window.FILM = { W, H, FPS, DUR, N, cells: cells.length, renderFrame, cues };
+  const q = new URLSearchParams(location.search);
+  if (q.has('render')) { document.body.classList.add('render'); window.READY = true; return; }
+  if (q.has('t')) { renderFrame(+q.get('t'), 1); window.READY = true; return; }
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { renderFrame(21.0, 1); window.READY = true; return; }   // the word, still
+  let t0 = performance.now();
+  (function loop(now) {
+    const t = ((now - t0) / 1000) % DUR;
+    renderFrame(t, 1);
+    requestAnimationFrame(loop);
+  })(t0);
+  window.READY = true;
+}
+boot();
+</script>
+</body>
+</html>

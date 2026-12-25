@@ -1,0 +1,44 @@
+[
+ [
+  "img",
+  "intro2026",
+  "K08_table_top_L",
+  "top-down flash photo of a messy table: two phones with cracked screens, crumpled cash out of focus, silver rings, neon green and orange disposable vapes, ashtray, shot on a cheap point-and-shoot camera with harsh on-camera flash at night, amateur party snapshot, unbranded, no logos, no text, everyone clearly adult",
+  768,
+  1344,
+  1108,
+  {
+   "lora": 0.65,
+   "sampler": "res_multistep",
+   "scheduler": "simple"
+  }
+ ],
+ [
+  "img",
+  "intro2026",
+  "K09_boots_floor_L",
+  "black leather platform boots and split-toe boots on a sticky club floor covered in confetti and cups, flash from above, shot on a cheap point-and-shoot camera with harsh on-camera flash at night, amateur party snapshot, unbranded, no logos, no text, everyone clearly adult",
+  768,
+  1344,
+  1109,
+  {
+   "lora": 0.65,
+   "sampler": "res_multistep",
+   "scheduler": "simple"
+  }
+ ],
+ [
+  "img",
+  "intro2026",
+  "K18_leather_detail_L",
+  "close detail of distressed black leather jacket with raw edges, silver cross pendant and safety pins, flash, black background, shot on a cheap point-and-shoot camera with harsh on-camera flash at night, amateur party snapshot, unbranded, no logos, no text, everyone clearly adult",
+  768,
+  1344,
+  1118,
+  {
+   "lora": 0.65,
+   "sampler": "res_multistep",
+   "scheduler": "simple"
+  }
+ ]
+]

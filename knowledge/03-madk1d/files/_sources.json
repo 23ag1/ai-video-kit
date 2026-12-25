@@ -1,0 +1,272 @@
+[
+ {
+  "file": "files/CLAUDE.md",
+  "source": "~/films/madk1d/CLAUDE.md",
+  "what": "Рабочие заметки по проекту: стек, синхронизация с битом, решения автора, отклонённые версии (имена реальных людей заменены)"
+ },
+ {
+  "file": "files/MOTION_BRIEF.md",
+  "source": "~/films/madk1d/MOTION_BRIEF.md",
+  "what": "Бриф для моушен-агента: мир, смесь, жёсткие правила (каждое = отказ автора), инструменты, палитра «несовершенств»"
+ },
+ {
+  "file": "files/planning/scenario.md",
+  "source": "~/films/madk1d/.planning/scenario.md",
+  "what": "Сценарий v1: визуальная система, сквозной образ «лишний человек», хронометраж куплета/припева"
+ },
+ {
+  "file": "files/planning/hook-handoff-2026-10-27.md",
+  "source": "~/films/madk1d/.planning/hook-handoff-2026-10-27.md",
+  "what": "Передача: вердикты автора по версиям припева и процесс исправления «халтуры»"
+ },
+ {
+  "file": "files/finish.sh",
+  "source": "~/films/madk1d/finish.sh",
+  "what": "рендер диапазона кадров + кодирование + доставка"
+ },
+ {
+  "file": "files/tools/gen.py",
+  "source": "~/films/madk1d/assets/gen/gen.py",
+  "what": "последовательный раннер Z-Image (GGUF Q8, LoRA) через ComfyUI API"
+ },
+ {
+  "file": "files/tools/fullpipe.py",
+  "source": "~/films/madk1d/tools/fullpipe.py",
+  "what": "полный конвейер на одном кадре: база -> hires -> SeedVR2/Remacri -> postfx -> LUT -> 2.5D параллакс"
+ },
+ {
+  "file": "files/tools/postfx.py",
+  "source": "~/films/madk1d/tools/postfx.py",
+  "what": "проход «несовершенств» после генерации (вспышка, трейлы, баланс белого, фокус, CA, jpeg, наклон)"
+ },
+ {
+  "file": "files/tools/postfx_batch.py",
+  "source": "~/films/madk1d/tools/postfx_batch.py",
+  "what": "пакетный прогон postfx"
+ },
+ {
+  "file": "files/tools/depth.py",
+  "source": "~/films/madk1d/tools/depth.py",
+  "what": "карта глубины (Depth Anything V2) для 2.5D параллакса и рельефа"
+ },
+ {
+  "file": "files/tools/manifest.py",
+  "source": "~/films/madk1d/tools/manifest.py",
+  "what": "манифест выбранных/отклонённых кадров"
+ },
+ {
+  "file": "files/src/main.js",
+  "source": "~/films/madk1d/src/main.js",
+  "what": "движок Canvas2D: main"
+ },
+ {
+  "file": "files/src/timeline.js",
+  "source": "~/films/madk1d/src/timeline.js",
+  "what": "движок Canvas2D: timeline"
+ },
+ {
+  "file": "files/src/grade.js",
+  "source": "~/films/madk1d/src/grade.js",
+  "what": "движок Canvas2D: grade"
+ },
+ {
+  "file": "files/src/leak.js",
+  "source": "~/films/madk1d/src/leak.js",
+  "what": "движок Canvas2D: leak"
+ },
+ {
+  "file": "files/src/logs.js",
+  "source": "~/films/madk1d/src/logs.js",
+  "what": "движок Canvas2D: logs"
+ },
+ {
+  "file": "files/src/overlays.js",
+  "source": "~/films/madk1d/src/overlays.js",
+  "what": "движок Canvas2D: overlays"
+ },
+ {
+  "file": "files/src/util.js",
+  "source": "~/films/madk1d/src/util.js",
+  "what": "движок Canvas2D: util"
+ },
+ {
+  "file": "files/src/modules/typo.js",
+  "source": "~/films/madk1d/typo.js",
+  "what": "модуль сцены: typo"
+ },
+ {
+  "file": "files/src/modules/popfx.js",
+  "source": "~/films/madk1d/popfx.js",
+  "what": "модуль сцены: popfx"
+ },
+ {
+  "file": "files/src/modules/night.js",
+  "source": "~/films/madk1d/night.js",
+  "what": "модуль сцены: night"
+ },
+ {
+  "file": "files/src/modules/night_cut.js",
+  "source": "~/films/madk1d/night_cut.js",
+  "what": "модуль сцены: night_cut"
+ },
+ {
+  "file": "files/src/modules/paper.js",
+  "source": "~/films/madk1d/paper.js",
+  "what": "модуль сцены: paper"
+ },
+ {
+  "file": "files/src/modules/paper_cut.js",
+  "source": "~/films/madk1d/paper_cut.js",
+  "what": "модуль сцены: paper_cut"
+ },
+ {
+  "file": "files/jobs/jobs1.json",
+  "source": "~/films/madk1d/assets/gen/jobs1.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_J06_2mp.json",
+  "source": "~/films/madk1d/assets/gen/jobs_J06_2mp.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_artifact.json",
+  "source": "~/films/madk1d/assets/gen/jobs_artifact.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_chorus1.json",
+  "source": "~/films/madk1d/assets/gen/jobs_chorus1.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_chorus1_l2.json",
+  "source": "~/films/madk1d/assets/gen/jobs_chorus1_l2.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_chorus1_vid.json",
+  "source": "~/films/madk1d/assets/gen/jobs_chorus1_vid.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_creature.json",
+  "source": "~/films/madk1d/assets/gen/jobs_creature.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_creepy.json",
+  "source": "~/films/madk1d/assets/gen/jobs_creepy.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_game.json",
+  "source": "~/films/madk1d/assets/gen/jobs_game.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_gunfront.json",
+  "source": "~/films/madk1d/assets/gen/jobs_gunfront.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_hero_hires.json",
+  "source": "~/films/madk1d/assets/gen/jobs_hero_hires.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_intro2026.json",
+  "source": "~/films/madk1d/assets/gen/jobs_intro2026.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_intro2026b.json",
+  "source": "~/films/madk1d/assets/gen/jobs_intro2026b.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_intro2026c.json",
+  "source": "~/films/madk1d/assets/gen/jobs_intro2026c.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_lora_stack.json",
+  "source": "~/films/madk1d/assets/gen/jobs_lora_stack.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_night.json",
+  "source": "~/films/madk1d/assets/gen/jobs_night.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_night2.json",
+  "source": "~/films/madk1d/assets/gen/jobs_night2.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_night3.json",
+  "source": "~/films/madk1d/assets/gen/jobs_night3.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_room.json",
+  "source": "~/films/madk1d/assets/gen/jobs_room.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_silver.json",
+  "source": "~/films/madk1d/assets/gen/jobs_silver.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_lp.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_lp2.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp2.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_lp3.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp3.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_lp4.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp4.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_vid.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_vid4.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid4.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_vid5.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid5.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_webcam_vid6.json",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid6.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/jobs_zit_test.json",
+  "source": "~/films/madk1d/assets/gen/jobs_zit_test.json",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]"
+ },
+ {
+  "file": "files/jobs/_generation_options_used.txt",
+  "source": "~/films/madk1d/assets/gen/jobs*.json",
+  "what": "Сводка настроек генерации (LoRA/веса/сэмплер/hires) по всем задачам проекта, с частотой"
+ }
+]

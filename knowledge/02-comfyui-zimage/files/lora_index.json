@@ -1,0 +1,861 @@
+{
+ "redmond_anime": {
+  "category": "anime",
+  "path": "anime/redmond_anime.safetensors",
+  "repo": "artificialguybr/ANIME-REDMOND-ZIMAGE",
+  "file": "[ZImage.Turbo]Anime_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/ANIME-REDMOND-ZIMAGE",
+  "triggers": [
+   "Anime, AnimedREDAF"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Anime Style images. It generates high-quality anime style content with excellent consistency."
+ },
+ "redmond_3d_render": {
+  "category": "cartoon",
+  "path": "cartoon/redmond_3d_render.safetensors",
+  "repo": "artificialguybr/3DRenderStyle-REDMOND-ZIMAGE",
+  "file": "[ZImage.Turbo]3DRenderStyle_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/3DRenderStyle-REDMOND-ZIMAGE",
+  "triggers": [
+   "3D Render Style, 3DRenderAF"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on 3D Render Style style images. It generates high-quality 3d render style content with excellent consistency."
+ },
+ "redmond_clay_animation": {
+  "category": "cartoon",
+  "path": "cartoon/redmond_clay_animation.safetensors",
+  "repo": "artificialguybr/ClayAnimation-Redmond-ZIMAGE",
+  "file": "[ZImage.Turbo]ClayAnimation_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/ClayAnimation-Redmond-ZIMAGE",
+  "triggers": [
+   "Clay animation, Clay."
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Clay Animation Style style images. It generates high-quality clay animation style content with excellent consistency."
+ },
+ "redmond_cute_cartoon": {
+  "category": "cartoon",
+  "path": "cartoon/redmond_cute_cartoon.safetensors",
+  "repo": "artificialguybr/CuteCartoon-Redmond-ZIMAGE",
+  "file": "[ZImage.Turbo]CuteCartoon_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/CuteCartoon-Redmond-ZIMAGE",
+  "triggers": [
+   "CuteCartoonAF, Cute Cartoon."
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Cute Cartoon Style style images. It generates high-quality cute cartoon style content with excellent consistency."
+ },
+ "redmond_isometric": {
+  "category": "game",
+  "path": "game/redmond_isometric.safetensors",
+  "repo": "artificialguybr/ISOMETRIC-REDMOND-ZIMAGE",
+  "file": "[ZImage.Turbo]Isometric_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/ISOMETRIC-REDMOND-ZIMAGE",
+  "triggers": [
+   "ISOMETRIC, ISOMETRICREDM"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Isometric Illustration style images. It generates high-quality isometric illustration content with excellent consistency."
+ },
+ "redmond_pixelart": {
+  "category": "game",
+  "path": "game/redmond_pixelart.safetensors",
+  "repo": "artificialguybr/PIXELART-REDMOND-ZIMAGETURBO",
+  "file": "[ZImage.Turbo]PixelArt_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/PIXELART-REDMOND-ZIMAGETURBO",
+  "triggers": [
+   "Pixel Art, PixArFK"
+  ],
+  "weight": null,
+  "notes": "This LoRA specializes in generating authentic pixel art style images with a nostalgic retro gaming aesthetic. Perfect for creating 8-bit and 16-bit inspired artwork, game assets, and vintage-style illustrations."
+ },
+ "redmond_filmstill": {
+  "category": "illustration",
+  "path": "illustration/redmond_filmstill.safetensors",
+  "repo": "artificialguybr/CINEMATIC-FILMSTILL-REDMOND-ZIMAGE",
+  "file": "[ZImage.Turbo]FilmStill_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/CINEMATIC-FILMSTILL-REDMOND-ZIMAGE",
+  "triggers": [
+   "CINEMATIC, FILM STILL"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Film Still Cinematic style images. It generates high-quality film still content with excellent consistency."
+ },
+ "redmond_analog": {
+  "category": "illustration",
+  "path": "illustration/redmond_analog.safetensors",
+  "repo": "artificialguybr/ANALOG-REDMOND-ZIMAGETURBO",
+  "file": "[ZImage.Turbo]Analog_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/ANALOG-REDMOND-ZIMAGETURBO",
+  "triggers": [
+   "AnalogRedmAF, ANALOG"
+  ],
+  "weight": null,
+  "notes": "This LoRA specializes in generating authentic analog photography with that classic film look. Perfect for creating vintage-style portraits, nostalgic street photography, warm film aesthetics, and timeless photographic impressions."
+ },
+ "redmond_poster": {
+  "category": "illustration",
+  "path": "illustration/redmond_poster.safetensors",
+  "repo": "artificialguybr/POSTER-REDMOND-ZIMAGE",
+  "file": "[ZImage.Turbo]Poster_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/POSTER-REDMOND-ZIMAGE",
+  "triggers": [
+   "Poster"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Poster style images. It generates high-quality poster content with excellent consistency."
+ },
+ "redmond_logo": {
+  "category": "illustration",
+  "path": "illustration/redmond_logo.safetensors",
+  "repo": "artificialguybr/LOGO-REDMOND-ZIMAGETURBO",
+  "file": "[ZImage.Turbo]Logo_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/LOGO-REDMOND-ZIMAGETURBO",
+  "triggers": [
+   "Logo, logoredmaf"
+  ],
+  "weight": null,
+  "notes": "This LoRA adapter has been trained specifically for generating logo style artwork. It provides clean, professional logo designs with excellent quality and consistent style."
+ },
+ "redmond_doodle": {
+  "category": "illustration",
+  "path": "illustration/redmond_doodle.safetensors",
+  "repo": "artificialguybr/Doodle-Redmond-ZIMAGE",
+  "file": "[ZImage.Turbo]Doodle_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/Doodle-Redmond-ZIMAGE",
+  "triggers": [
+   "Doodle, DoodleRedm"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on Doodle Style images. It generates high-quality doodle style content with excellent consistency."
+ },
+ "redmond_stickers": {
+  "category": "illustration",
+  "path": "illustration/redmond_stickers.safetensors",
+  "repo": "artificialguybr/STICKERS-REDMOND-ZIMAGETURBO",
+  "file": "[ZImage.Turbo]Stickers_Redmond.safetensors",
+  "url": "https://huggingface.co/artificialguybr/STICKERS-REDMOND-ZIMAGETURBO",
+  "triggers": [
+   "Stickers, Sticker"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "dejpeg_lite": {
+  "category": "realism",
+  "path": "realism/dejpeg_lite.safetensors",
+  "repo": "wcde/Z-Image-Turbo-DeJPEG-Lora",
+  "file": "dejpeg_lite.safetensors",
+  "url": "https://huggingface.co/wcde/Z-Image-Turbo-DeJPEG-Lora",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "dejpeg_detailed": {
+  "category": "realism",
+  "path": "realism/dejpeg_detailed.safetensors",
+  "repo": "wcde/Z-Image-Turbo-DeJPEG-Lora",
+  "file": "dejpeg_detailed.safetensors",
+  "url": "https://huggingface.co/wcde/Z-Image-Turbo-DeJPEG-Lora",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "dejpeg_strong": {
+  "category": "realism",
+  "path": "realism/dejpeg_strong.safetensors",
+  "repo": "wcde/Z-Image-Turbo-DeJPEG-Lora",
+  "file": "dejpeg_strong.safetensors",
+  "url": "https://huggingface.co/wcde/Z-Image-Turbo-DeJPEG-Lora",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "suayptalha_realism": {
+  "category": "realism",
+  "path": "realism/suayptalha_realism.safetensors",
+  "repo": "suayptalha/Z-Image-Turbo-Realism-LoRA",
+  "file": "pytorch_lora_weights.safetensors",
+  "url": "https://huggingface.co/suayptalha/Z-Image-Turbo-Realism-LoRA",
+  "triggers": [
+   "Realism"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "aesthetic_amateur_photo": {
+  "category": "realism",
+  "path": "realism/aesthetic_amateur_photo.safetensors",
+  "repo": "thutes-gbr25/aesthetic_amateur_photo",
+  "file": "aesthetic_exp1.safetensors",
+  "url": "https://huggingface.co/thutes-gbr25/aesthetic_amateur_photo",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "sunbleached_photograph": {
+  "category": "realism",
+  "path": "realism/sunbleached_photograph.safetensors",
+  "repo": "Quorlen/z_image_turbo_Sunbleached_Protograph_Style_Lora",
+  "file": "zimageturbo_Sunbleach_Photograph_Style_Lora_TAV2_000002500_(recommended).safetensors",
+  "url": "https://huggingface.co/Quorlen/z_image_turbo_Sunbleached_Protograph_Style_Lora",
+  "triggers": [
+   "Act1vate!"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "grainscape_ultrareal": {
+  "category": "realism",
+  "path": "realism/grainscape_ultrareal.safetensors",
+  "repo": "Danrisi/GrainScape_UltraReal_ZImage",
+  "file": "grainscape_zimage.safetensors",
+  "url": "https://huggingface.co/Danrisi/GrainScape_UltraReal_ZImage",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "reversal_film_gravure_v2": {
+  "category": "realism",
+  "path": "realism/reversal_film_gravure_v2.safetensors",
+  "repo": "AIImageStudio/ReversalFilmGravure_z_Image_turbo_v2.0",
+  "file": "z_image_turbo_ReversalFilmGravure_v2.0.safetensors",
+  "url": "https://huggingface.co/AIImageStudio/ReversalFilmGravure_z_Image_turbo_v2.0",
+  "triggers": [
+   "Reversal Film Gravure, analog film photography",
+   "Reversal Film Gravure, analog film photography,"
+  ],
+  "weight": 0.5,
+  "notes": "This LoRA is designed to generate portraits in the style of reversal film gravure &#x2F; slide film photography. Compared to the base model, it features increased overall contrast, more refined image quality, reduced noise and film grain, and smoother skin."
+ },
+ "historic_color": {
+  "category": "realism",
+  "path": "realism/historic_color.safetensors",
+  "repo": "AlekseyCalvin/HistoricColor_Z-image-Turbo-LoRA",
+  "file": "ZImage1HST_000003500.safetensors",
+  "url": "https://huggingface.co/AlekseyCalvin/HistoricColor_Z-image-Turbo-LoRA",
+  "triggers": [
+   "HST photo"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "pnte_negative_lora": {
+  "category": "utility",
+  "path": "utility/pnte_negative_lora.safetensors",
+  "repo": "DoctorDiffusion/Z-Image-Turbo-PNTE-Negative-LoRA",
+  "file": "PNTE_neg_ZiT_A_v1.safetensors",
+  "url": "https://huggingface.co/DoctorDiffusion/Z-Image-Turbo-PNTE-Negative-LoRA",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": "This LoRA is designed to be applied at **negative strength values** with diffusion models. When used correctly, it increases perceived detail density and overall image quality."
+ },
+ "anime_z_strangerzone": {
+  "category": "anime",
+  "path": "anime/anime_z_strangerzone.safetensors",
+  "repo": "strangerzonehf/Anime-Z",
+  "file": "Anime-Z.safetensors",
+  "url": "https://huggingface.co/strangerzonehf/Anime-Z",
+  "triggers": [
+   "Anime-Z"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "ghibli_style": {
+  "category": "anime",
+  "path": "anime/ghibli_style.safetensors",
+  "repo": "Ttio2/Z-Image-Turbo-Ghibli-Style",
+  "file": "ghibli_zimage_finetune.safetensors",
+  "url": "https://huggingface.co/Ttio2/Z-Image-Turbo-Ghibli-Style",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "anime_style04_runninghub": {
+  "category": "anime",
+  "path": "anime/anime_style04_runninghub.safetensors",
+  "repo": "RunningHubAI/rh-pipi-z-image-anime-style01-lora",
+  "file": "Z-Anime04.safetensors",
+  "url": "https://huggingface.co/RunningHubAI/rh-pipi-z-image-anime-style01-lora",
+  "triggers": [
+   "Anime style"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "sk_anime_style": {
+  "category": "anime",
+  "path": "anime/sk_anime_style.safetensors",
+  "repo": "Haruka041/z-image-anime-lora",
+  "file": "sk_anime_style_v1.0.safetensors",
+  "url": "https://huggingface.co/Haruka041/z-image-anime-lora",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "saturday_morning": {
+  "category": "cartoon",
+  "path": "cartoon/saturday_morning.safetensors",
+  "repo": "renderartist/Saturday-Morning-Z-Image-Turbo",
+  "file": "Saturday_Morning_Z_Image_Turbo_v1_renderartist_1500.safetensors",
+  "url": "https://huggingface.co/renderartist/Saturday-Morning-Z-Image-Turbo",
+  "triggers": [
+   "saturd4ym0rning"
+  ],
+  "weight": null,
+  "notes": "This LoRA is perfect for creating dynamic, expressive characters with a polished, modern feel. It&#39;s an ideal tool for generating characters that fit into a variety of projects, from personal illustrations to concept art. Whether you need a hero or a sidekick, this LoRA produces characters that a"
+ },
+ "technically_color": {
+  "category": "cartoon",
+  "path": "cartoon/technically_color.safetensors",
+  "repo": "renderartist/Technically-Color-Z-Image-Turbo",
+  "file": "Technically_Color_Z_Image_Turbo_v1_renderartist_2000.safetensors",
+  "url": "https://huggingface.co/renderartist/Technically-Color-Z-Image-Turbo",
+  "triggers": [
+   "t3chnic4lly"
+  ],
+  "weight": null,
+  "notes": "This LoRA was trained on approximately 100+ stills to excel at generating images imbued with the signature vibrant palettes, rich saturation, and dramatic lighting that defined an era of legendary classic film. This LoRA greatly enhances the depth and brilliance of hues, creating more realistic yet "
+ },
+ "coloring_book": {
+  "category": "cartoon",
+  "path": "cartoon/coloring_book.safetensors",
+  "repo": "renderartist/Coloring-Book-Z-Image-Turbo-LoRA",
+  "file": "Coloring_Book_Z_Image_Turbo_v1_renderartist_2000.safetensors",
+  "url": "https://huggingface.co/renderartist/Coloring-Book-Z-Image-Turbo-LoRA",
+  "triggers": [
+   "c0l0ringb00k"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "vintage_comic": {
+  "category": "cartoon",
+  "path": "cartoon/vintage_comic.safetensors",
+  "repo": "lovis93/vintage-comic-style-zimage-lora",
+  "file": "vintage_comic_style_lora.safetensors",
+  "url": "https://huggingface.co/lovis93/vintage-comic-style-zimage-lora",
+  "triggers": [],
+  "weight": null,
+  "notes": "This LoRA captures the essence of vintage comic book and screen print illustration with:"
+ },
+ "arcane_style": {
+  "category": "game",
+  "path": "game/arcane_style.safetensors",
+  "repo": "DeverStyle/Z-Image-loras",
+  "file": "z_image_arcane_v1.safetensors",
+  "url": "https://huggingface.co/DeverStyle/Z-Image-loras",
+  "triggers": [],
+  "weight": null,
+  "notes": "The LoRAs in this repository are created for research purposes only and are not intended for commercial use. They are based on TV series which are protected by copyright. Users utilize these models at their own risk. Users are obligated to comply with copyright laws and applicable regulations. The m"
+ },
+ "archer_style": {
+  "category": "game",
+  "path": "game/archer_style.safetensors",
+  "repo": "DeverStyle/Z-Image-loras",
+  "file": "z_image_archer_style.safetensors",
+  "url": "https://huggingface.co/DeverStyle/Z-Image-loras",
+  "triggers": [],
+  "weight": null,
+  "notes": "The LoRAs in this repository are created for research purposes only and are not intended for commercial use. They are based on TV series which are protected by copyright. Users utilize these models at their own risk. Users are obligated to comply with copyright laws and applicable regulations. The m"
+ },
+ "blue_eye_samurai": {
+  "category": "game",
+  "path": "game/blue_eye_samurai.safetensors",
+  "repo": "DeverStyle/Z-Image-loras",
+  "file": "z_image_blue_eye_samurai.safetensors",
+  "url": "https://huggingface.co/DeverStyle/Z-Image-loras",
+  "triggers": [],
+  "weight": null,
+  "notes": "The LoRAs in this repository are created for research purposes only and are not intended for commercial use. They are based on TV series which are protected by copyright. Users utilize these models at their own risk. Users are obligated to comply with copyright laws and applicable regulations. The m"
+ },
+ "dan_mumford_style": {
+  "category": "game",
+  "path": "game/dan_mumford_style.safetensors",
+  "repo": "DeverStyle/Z-Image-loras",
+  "file": "z_image_dan-mumford_style.safetensors",
+  "url": "https://huggingface.co/DeverStyle/Z-Image-loras",
+  "triggers": [],
+  "weight": null,
+  "notes": "The LoRAs in this repository are created for research purposes only and are not intended for commercial use. They are based on TV series which are protected by copyright. Users utilize these models at their own risk. Users are obligated to comply with copyright laws and applicable regulations. The m"
+ },
+ "devil_may_cry": {
+  "category": "game",
+  "path": "game/devil_may_cry.safetensors",
+  "repo": "DeverStyle/Z-Image-loras",
+  "file": "z_image_devil_may_cry.safetensors",
+  "url": "https://huggingface.co/DeverStyle/Z-Image-loras",
+  "triggers": [],
+  "weight": null,
+  "notes": "The LoRAs in this repository are created for research purposes only and are not intended for commercial use. They are based on TV series which are protected by copyright. Users utilize these models at their own risk. Users are obligated to comply with copyright laws and applicable regulations. The m"
+ },
+ "inside_job": {
+  "category": "game",
+  "path": "game/inside_job.safetensors",
+  "repo": "DeverStyle/Z-Image-loras",
+  "file": "z_image_inside_job.safetensors",
+  "url": "https://huggingface.co/DeverStyle/Z-Image-loras",
+  "triggers": [],
+  "weight": null,
+  "notes": "The LoRAs in this repository are created for research purposes only and are not intended for commercial use. They are based on TV series which are protected by copyright. Users utilize these models at their own risk. Users are obligated to comply with copyright laws and applicable regulations. The m"
+ },
+ "lostark_mmorpg": {
+  "category": "game",
+  "path": "game/lostark_mmorpg.safetensors",
+  "repo": "DK9/3D_MMORPG_style_z-image-turbo_lora",
+  "file": "lostark_v1.safetensors",
+  "url": "https://huggingface.co/DK9/3D_MMORPG_style_z-image-turbo_lora",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "pixel_art_tarn59": {
+  "category": "game",
+  "path": "game/pixel_art_tarn59.safetensors",
+  "repo": "tarn59/pixel_art_style_lora_z_image_turbo",
+  "file": "pixel_art_style_z_image_turbo.safetensors",
+  "url": "https://huggingface.co/tarn59/pixel_art_style_lora_z_image_turbo",
+  "triggers": [
+   "Pixel art style."
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "classic_painting": {
+  "category": "illustration",
+  "path": "illustration/classic_painting.safetensors",
+  "repo": "renderartist/Classic-Painting-Z-Image-Turbo-LoRA",
+  "file": "Classic_Painting_Z_Image_Turbo_v1_renderartist_1750.safetensors",
+  "url": "https://huggingface.co/renderartist/Classic-Painting-Z-Image-Turbo-LoRA",
+  "triggers": [
+   "null"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "tarot": {
+  "category": "illustration",
+  "path": "illustration/tarot.safetensors",
+  "repo": "multimodalart/tarot-z-image-lora",
+  "file": "tarot-z-image.safetensors",
+  "url": "https://huggingface.co/multimodalart/tarot-z-image-lora",
+  "triggers": [
+   "trtcrd"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "yarn_art": {
+  "category": "illustration",
+  "path": "illustration/yarn_art.safetensors",
+  "repo": "linoyts/yarn-art-style",
+  "file": "yarn-art-style.safetensors",
+  "url": "https://huggingface.co/linoyts/yarn-art-style",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "skin_texture_zturbo_v4.5": {
+  "category": "realism",
+  "path": "realism/skin_texture_zturbo_v4.5.safetensors",
+  "repo": "AhmedSalah777/ultrasonic-v8-checkpoints",
+  "file": "loras/skin/Rea",
+  "url": "https://huggingface.co/AhmedSalah777/ultrasonic-v8-checkpoints",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "hands_zit_v2.1": {
+  "category": "realism",
+  "path": "realism/hands_zit_v2.1.safetensors",
+  "repo": "danielfoca89/Maya_Rossi",
+  "file": "loras/Hands_ZIT_v2_1.safetenso",
+  "url": "https://huggingface.co/danielfoca89/Maya_Rossi",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "detailed_perfection_zit_v1.1": {
+  "category": "realism",
+  "path": "realism/detailed_perfection_zit_v1.1.safetensors",
+  "repo": "samiyoya/loras",
+  "file": "Zimage-Hands-Feet-skin-v1.1.safetensors",
+  "url": "https://huggingface.co/samiyoya/loras",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "realistic_snapshot_zit_v5": {
+  "category": "realism",
+  "path": "realism/realistic_snapshot_zit_v5.safetensors",
+  "repo": "Sentinel7/z-image",
+  "file": "2268008/2617751/RealisticSnapshot-Zi",
+  "url": "https://huggingface.co/Sentinel7/z-image",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "amateur_photography_zit_v1": {
+  "category": "realism",
+  "path": "realism/amateur_photography_zit_v1.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/66/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "professional_photographer_zit_v1": {
+  "category": "realism",
+  "path": "realism/professional_photographer_zit_v1.safetensors",
+  "repo": "GerritLand/Jason_K",
+  "file": "Z-Image-Professional_Photographer_3",
+  "url": "https://huggingface.co/GerritLand/Jason_K",
+  "triggers": [
+   "Jason_K"
+  ],
+  "weight": null,
+  "notes": "Trained on Replicate using:"
+ },
+ "35mm_photo_zit_v0.2": {
+  "category": "realism",
+  "path": "realism/35mm_photo_zit_v0.2.safetensors",
+  "repo": "matedivya/ponylora-dec17",
+  "file": "67_Z-TURBO_Photography_35mmPh",
+  "url": "https://huggingface.co/matedivya/ponylora-dec17",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "aesthetic_quality_zit_v3.2": {
+  "category": "utility",
+  "path": "utility/aesthetic_quality_zit_v3.2.safetensors",
+  "repo": "Maykail/zoenyx",
+  "file": "other/zimage_masterpieces_v3.2.safetens",
+  "url": "https://huggingface.co/Maykail/zoenyx",
+  "triggers": [
+   "zoenyx"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "zimage_25d_anime_01": {
+  "category": "anime",
+  "path": "anime/zimage_25d_anime_01.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread",
+  "file": "Z-Image_2_5D_Anime_01/ZI",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "anime_style_dream_v2.52": {
+  "category": "anime",
+  "path": "anime/anime_style_dream_v2.52.safetensors",
+  "repo": "Rob1221rib/ImageZ",
+  "file": "hinanime_v2.52-dream.safetensors",
+  "url": "https://huggingface.co/Rob1221rib/ImageZ",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "illustria_anime_01": {
+  "category": "anime",
+  "path": "anime/illustria_anime_01.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread",
+  "file": "Z-Image_Illustria_Anime_",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "neurocore_shadow_circuit_zit": {
+  "category": "anime",
+  "path": "anime/neurocore_shadow_circuit_zit.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread",
+  "file": "Neurocore_Anime_Shadow_C",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "retro_scifi_90s_anime": {
+  "category": "anime",
+  "path": "anime/retro_scifi_90s_anime.safetensors",
+  "repo": "matedivya/ponylora-dec17",
+  "file": "16_retro_scifi-90s_anime_styl",
+  "url": "https://huggingface.co/matedivya/ponylora-dec17",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "dark_katana_anime": {
+  "category": "anime",
+  "path": "anime/dark_katana_anime.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/65/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "velvet_detailed_anime": {
+  "category": "anime",
+  "path": "anime/velvet_detailed_anime.safetensors",
+  "repo": "torestinbar/z-image-turbo",
+  "file": "loras/ZiTD3tailed4nime.safet",
+  "url": "https://huggingface.co/torestinbar/z-image-turbo",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "velvet_anime_lines": {
+  "category": "anime",
+  "path": "anime/velvet_anime_lines.safetensors",
+  "repo": "torestinbar/z-image-turbo",
+  "file": "loras/ZiTAn1meL1nes.safetens",
+  "url": "https://huggingface.co/torestinbar/z-image-turbo",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "disney_studios_zit": {
+  "category": "cartoon",
+  "path": "cartoon/disney_studios_zit.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread3",
+  "file": "Definitive_Disney_Studi",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread3",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "flat_color_zit_v2.1": {
+  "category": "cartoon",
+  "path": "cartoon/flat_color_zit_v2.1.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/80/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "comic_book_opus_v": {
+  "category": "cartoon",
+  "path": "cartoon/comic_book_opus_v.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/69/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "pixar_3d_cinematic_zit_v2.1": {
+  "category": "cartoon",
+  "path": "cartoon/pixar_3d_cinematic_zit_v2.1.safetensors",
+  "repo": "wrongxtarget/loraZIT",
+  "file": "Pixar3Dcinematic.safetensors",
+  "url": "https://huggingface.co/wrongxtarget/loraZIT",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "animation_shot_zit_v1": {
+  "category": "cartoon",
+  "path": "cartoon/animation_shot_zit_v1.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread2",
+  "file": "Animation_Shot/ZImageTu",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread2",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "toonz_zit": {
+  "category": "cartoon",
+  "path": "cartoon/toonz_zit.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/126/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "lucasarts_90s_adventure": {
+  "category": "cartoon",
+  "path": "cartoon/lucasarts_90s_adventure.safetensors",
+  "repo": "alexrzem/zit-loras",
+  "file": "turbo/Retro_&_Pop_-_LucasArts_Adven",
+  "url": "https://huggingface.co/alexrzem/zit-loras",
+  "triggers": [
+   "nbcstyle,`, `claymation,`, `horror,`, `puppet,`, `monster,",
+   "Handpainted Miniature",
+   "WackadoodleDaal",
+   "bold vector art`, `with punchy, heavy, angular lineart"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "mobile_kid_game": {
+  "category": "cartoon",
+  "path": "cartoon/mobile_kid_game.safetensors",
+  "repo": "matedivya/ponylora-dec18",
+  "file": "213_carrtoon_dec18.safetensor",
+  "url": "https://huggingface.co/matedivya/ponylora-dec18",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "stylized_3d_zit_v1": {
+  "category": "cartoon",
+  "path": "cartoon/stylized_3d_zit_v1.safetensors",
+  "repo": "wrongxtarget/loraZIT",
+  "file": "3dc4r1c4tur3.safetensors",
+  "url": "https://huggingface.co/wrongxtarget/loraZIT",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "3d_game_cg_zit": {
+  "category": "game",
+  "path": "game/3d_game_cg_zit.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread2",
+  "file": "3D_Game_CG/ZImageTurbo/",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread2",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "character_design_sheet_zit": {
+  "category": "game",
+  "path": "game/character_design_sheet_zit.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread3",
+  "file": "Character_Design_Sheet_",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread3",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "raz_dark_fantasy_zit": {
+  "category": "game",
+  "path": "game/raz_dark_fantasy_zit.safetensors",
+  "repo": "alexrzem/zit-loras",
+  "file": "turbo/Art_Style_-_Dark_Fantasy_Armo",
+  "url": "https://huggingface.co/alexrzem/zit-loras",
+  "triggers": [
+   "nbcstyle,`, `claymation,`, `horror,`, `puppet,`, `monster,",
+   "Handpainted Miniature",
+   "WackadoodleDaal",
+   "bold vector art`, `with punchy, heavy, angular lineart"
+  ],
+  "weight": null,
+  "notes": ""
+ },
+ "low_poly_n64_zelda": {
+  "category": "game",
+  "path": "game/low_poly_n64_zelda.safetensors",
+  "repo": "matedivya/ponylora-dec17",
+  "file": "40_OOT64_dec17.safetensors",
+  "url": "https://huggingface.co/matedivya/ponylora-dec17",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "velvet_realistic_fantasy_zit": {
+  "category": "game",
+  "path": "game/velvet_realistic_fantasy_zit.safetensors",
+  "repo": "torestinbar/z-image-turbo",
+  "file": "loras/ZiTMythR3alisticF.safe",
+  "url": "https://huggingface.co/torestinbar/z-image-turbo",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "diorama_zit": {
+  "category": "game",
+  "path": "game/diorama_zit.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/96/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "gemfx_ultra_realist_cgi_v2": {
+  "category": "game",
+  "path": "game/gemfx_ultra_realist_cgi_v2.safetensors",
+  "repo": "UnifiedHorusRA/Theslicedbread5",
+  "file": "Ultra-Realist_Style_Dig",
+  "url": "https://huggingface.co/UnifiedHorusRA/Theslicedbread5",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "illustration_opus_x": {
+  "category": "illustration",
+  "path": "illustration/illustration_opus_x.safetensors",
+  "repo": "ThirdTimesTheCiarc/stylish",
+  "file": "858800/2793131/Mike_Koubou_",
+  "url": "https://huggingface.co/ThirdTimesTheCiarc/stylish",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "watercolor_opus_vii": {
+  "category": "illustration",
+  "path": "illustration/watercolor_opus_vii.safetensors",
+  "repo": "ThirdTimesTheCiarc/stylish",
+  "file": "749060/2796296/Watercolor_V",
+  "url": "https://huggingface.co/ThirdTimesTheCiarc/stylish",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "impressionism": {
+  "category": "illustration",
+  "path": "illustration/impressionism.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/110/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "art_nouveau": {
+  "category": "illustration",
+  "path": "illustration/art_nouveau.safetensors",
+  "repo": "RyanNiu/zit-loras-R",
+  "file": "loras/106/model.safetensors",
+  "url": "https://huggingface.co/RyanNiu/zit-loras-R",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ },
+ "industrial_blueprint_sheet": {
+  "category": "illustration",
+  "path": "illustration/industrial_blueprint_sheet.safetensors",
+  "repo": "matedivya/ponylora-dec17",
+  "file": "35_Industrial_Design_dec17.sa",
+  "url": "https://huggingface.co/matedivya/ponylora-dec17",
+  "triggers": [],
+  "weight": null,
+  "notes": ""
+ }
+}

@@ -15,21 +15,32 @@ export function recordInkTimes(g, width, height, { seed, dur }) {
   const cv = document.createElement('canvas');
   cv.width = width; cv.height = height;
   const tg = cv.getContext('2d');
-  const r = rng(seed), fill = g.fill.bind(g);
+  const r = rng(seed);
+  // field strokes (kit/brush/field.js) composite with drawImage, which this wrapper cannot see: they ask for a start
+  // and write their own times (entry → exit along the stroke) into the map
+  g.__inkTime = { g: tg, dur, next: () => r() * (1 - dur) };
+  timeFills(g, g.__inkTime);
+  return cv;
+}
+
+// wrap a context's fill so every Path2D fill also writes its time into the map `it` (from recordInkTimes). Used on
+// the ink context itself, and on side canvases that are composited into it later (kit/brush/feather.js)
+export function timeFills(g, it) {
+  const fill = g.fill.bind(g);
   let lastSeg = null, t0 = 0;
   g.fill = (...args) => {
     fill(...args);
     if (!(args[0] instanceof Path2D) || g.globalCompositeOperation !== 'source-over') return;
-    if (!g.__seg || g.__seg !== lastSeg) { lastSeg = g.__seg; t0 = r() * (1 - dur); }
+    if (!g.__seg || g.__seg !== lastSeg) { lastSeg = g.__seg; t0 = it.next(); }
+    const tg = it.g;
     tg.save();
     tg.setTransform(g.getTransform());
     if (g.__seg) {
       const gr = tg.createLinearGradient(...g.__seg);
-      gr.addColorStop(0, grey(t0)); gr.addColorStop(1, grey(t0 + dur));
+      gr.addColorStop(0, grey(t0)); gr.addColorStop(1, grey(t0 + it.dur));
       tg.fillStyle = gr;
-    } else tg.fillStyle = grey(t0 + dur * .5);
+    } else tg.fillStyle = grey(t0 + it.dur * .5);
     tg.fill(args[0]);
     tg.restore();
   };
-  return cv;
 }

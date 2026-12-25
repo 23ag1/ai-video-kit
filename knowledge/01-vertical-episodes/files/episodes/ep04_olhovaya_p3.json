@@ -1,0 +1,210 @@
+{
+  "id": "ep04_olhovaya_p3",
+  "title": "Дом на Ольховой, 6 — часть 3",
+  "style_suffix": "shot on expired 35mm film with a direct on-camera flash at night, harsh light falloff into pure black, deep crushed shadows, sickly green and amber colour cast, heavy film grain, damp peeling late-soviet interior, chipped paint, cold humid air, police evidence photograph, unglamorous, deteriorated, nobody present, no people, no faces, no bodies",
+  "seed": 9161,
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 2.6,
+      "type": "text",
+      "text": "Часть третья.\n\nАдрес.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "narrow country road at dusk in late winter, ruts frozen into grey mud, telegraph poles leaning at odd angles, bare wet birches on both sides, no cars, no tracks, deserted, nobody",
+      "vo": "Адрес вёл в деревню Сухая Речка. || Восемьдесят километров от города."
+    },
+    {
+      "n": 3,
+      "dur": 2.6,
+      "type": "image",
+      "move": "left",
+      "prompt": "abandoned village street at dusk, five wooden houses with boarded windows, collapsed fences, deep untouched snow across the road, one crooked lamp post unlit, deserted, nobody outside",
+      "vo": "К девяносто седьмому там оставалось четыре жилых дома."
+    },
+    {
+      "n": 4,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "dark two storey wooden house with boarded windows seen from the gate at night, snow up to the sills, porch steps rotted through, no tracks in the snow, deserted, nobody",
+      "vo": "Тот, что назвал голос, стоял пустым с восемьдесят девятого."
+    },
+    {
+      "n": 5,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 6,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "interior of an abandoned village house, floorboards torn up in the middle of the room, damp wallpaper peeling in sheets, a cold iron stove with its door open, harsh flash, empty, nobody",
+      "vo": "Пол в средней комнате был вскрыт. || Кем и когда, никто не помнил."
+    },
+    {
+      "n": 7,
+      "dur": 2.8,
+      "type": "image",
+      "move": "right",
+      "prompt": "close view of a dug pit under torn floorboards in an abandoned house, dry earth, a folded piece of tarpaulin at the bottom, harsh flash from above, nothing else in the pit, nobody",
+      "vo": "Под досками нашли яму. || В яме брезент и больше ничего."
+    },
+    {
+      "n": 8,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "child sized rubber boot lying alone on dry earth in a shallow pit, cracked with age, harsh flash, deep black around it, nobody, deserted",
+      "vo": "И один резиновый сапог. || Детский, тридцать второй размер."
+    },
+    {
+      "n": 9,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 10,
+      "dur": 2.6,
+      "type": "image",
+      "move": "out",
+      "prompt": "cold storage room shelf with tied cardboard boxes, one box open and empty, wax seal broken, bare concrete wall, dim light, nobody present, deserted",
+      "vo": "Плёнку затребовали на экспертизу в двухтысячном."
+    },
+    {
+      "n": 11,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "empty metal shelf in a cold storage room, a rectangular clean patch in the dust where a box stood, torn string on the floor, harsh flash, nobody, deserted",
+      "vo": "Плёнки в хранилище не было. || Расписок на выдачу тоже."
+    },
+    {
+      "n": 12,
+      "dur": 2.8,
+      "type": "image",
+      "move": "left",
+      "prompt": "abandoned village house at first light seen across a snowfield, boarded windows, single line of fresh footprints leading to the porch and none coming back, bare trees, nobody in frame, deserted",
+      "vo": "Дело закрыли через год. || Ни Валю, ни Митю не нашли."
+    },
+    {
+      "n": 13,
+      "dur": 3.2,
+      "type": "text",
+      "text": "Шульгина\nтоже.\n\nЕго и не искали:\nв деле он\nне значится.",
+      "vo": ""
+    }
+  ]
+}

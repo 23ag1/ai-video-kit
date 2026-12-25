@@ -45,6 +45,8 @@ python3 kit/serve.py 8770          # from the repo root
 # → http://localhost:8770/examples/rain-market/index.html     雨市, a market street in rain (vertical scroll)
 # → http://localhost:8770/examples/minimal-bamboo/index.html  清风, the smallest complete build (album leaf)
 # → http://localhost:8770/examples/tage/index.html           踏歌, after Ma Yuan's Singing and Dancing (silk, axe-cut peaks)
+# → http://localhost:8770/examples/songya/index.html         松崖观月, an original one-corner scroll: cliff, old pine, scholar, moon
+# → http://localhost:8770/examples/hetang/index.html         荷塘, an original xieyi scroll on raw paper: lotus leaf, bud, a Bada bird
 ```
 
 ## The kit — modules, not a pipeline
@@ -72,6 +74,9 @@ reference/               月满中秋 — landscape build (mountains read back f
 examples/rain-market/    雨市 — vertical scroll with a depth layer, rain and steam
 examples/minimal-bamboo/ 清风 — smallest build
 examples/tage/           踏歌 — after Ma Yuan on aged silk: axe-cut peaks, a willow grown as one tree, the reveal
+examples/songya/         松崖观月 — original: a block-built axe-cut cliff, an old pine, figures, a small moon, a cloud sea
+examples/hetang/         荷塘 — original xieyi on raw xuan: a leaf in pale/dark passes, a rouge bud, a rolled leaf, a Bada bird
+examples/wandu/          晚渡 — a many-motif river scene: hills, pagoda, village, bridge, boats, figures, willow, geese
 scripts/new-painting.sh  scaffold a new painting with the kit
 evals/evals.json         test prompts: a pagoda, a canal city in mist, a cat in the rain
 ```
@@ -85,6 +90,41 @@ figures) are still weaker than the composition.
 - Faces, hands and anatomy are weak.
 - New subjects start without motif code; the examples show technique, not reusable scenes.
 - Needs WebGL2 with `EXT_color_buffer_float`.
+
+## Dev Notes
+
+- **晚渡 (`examples/wandu`)** — no external deps. Built on hetang's raw-paper pipeline (main.js, shaders) with new
+  motifs in `scene/land.js` (hills, banks, stones, sedge, roots, posts, ripples), `scene/village.js` (cottages, bridge,
+  far trees, smoke, pagoda, walker) and `scene/boats.js` (ferry, skiff, poler, seated, porter); reuses `tage`'s
+  willow and bare trees by import. Mist bands live in `shaders/common.glsl`. `?mode=notan`, `?still`, `?s=3`, `?t=`.
+  The ferry and the willow are moved onto the simulated sheet by `scene/sheet.js` (`captureInk` → `inkEvent`, front
+  stones cut out with `occluder`); `?layers` paints everything layered for comparison.
+
+- **Brushed inscriptions** (`kit/brush/text.js`: `loadStrokes`, `drawInscription`; used by `examples/hetang/main.js`).
+  - External data: [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) stroke outlines + medians (Arphic Public
+    License; traditional forms from AR PL UKai), served by the `hanzi-writer-data@2.0` npm package from
+    `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0/<char>.json`, fetched at run time; no auth, nothing stored.
+  - Flow: `await loadStrokes(text)` before painting → validated JSON cached per character → each stroke drawn as a
+    brush body along its median, clipped to its grown outline → the ink load runs down the column → wet halo, ink
+    layer, near depth. Missing data or no network → the web font (`LXGW WenKai TC` / `Ma Shan Zheng`) as before.
+  - Web fonts come from Google Fonts at run time as well (see each example's `index.html`).
+
+- **Simulated paper + hair brush** (`kit/inkpaper.js`, `kit/passes/inkpaper-*.frag`, `kit/glsl/inkpaper.glsl`,
+  `kit/brush/bristle.js` — `bristleStroke` along a path, `bristleSweep` heel/tip pivot swing; lab:
+  `examples/inklab/`, side by side: `examples/inklab/compare.html` (`?study=leaf2` passes on to the lab), physics
+  alone: `examples/inklab/index.html?study=drop`, pivot-swing leaf: `?study=leaf2` from
+  `examples/hetang/scene/inkleaf.js`; the kept-inside-the-rim fan leaf: `?study=leaf3`, `&plan=across|swing`).
+  荷塘's great leaf and its three stems are painted on the sheet (`examples/hetang/main.js` `paintSheet`,
+  `shaders/simink.frag`, `scene/inkleaf.js`, `scene/inkstem.js`; an occluder mask in `scene/painting.js` keeps the
+  stems' brush off the bird and the leaf); `?old` = all layered, `?farsim` = the far leaf on the sheet too;
+  before/after: `examples/hetang/compare.html`.
+  - External deps: none at run time. The model follows the published description of MoXi (Chu & Tai, SIGGRAPH
+    2005: lattice-Boltzmann water, pinning, blocking) — reimplemented, no code taken.
+  - Flow: the brush writes water + carbon + dryness per hair into a float deposit → `inject` adds it to the state →
+    each step: pinning pass (kappa) → D2Q9 stream with partial bounce-back, carbon carried across links, soak into
+    fibres, lift, evaporation, binding → the final pass maps carbon to tone over the paper.
+  - Cost: rgba32f state (4 MRT + kappa + deposit + paper ≈ 11 textures of W×H); only active rects are stepped;
+    the lab (1660 steps, s=2) runs in a few seconds on an M-series GPU.
 
 ## Prior work
 

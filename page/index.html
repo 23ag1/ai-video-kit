@@ -1,9 +1,10 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
 <title>ИИ-ролики и картинки</title>
-<meta name="claude:search" content="Справочник по роликам и картинкам через ИИ: 15 рецептов по шагам, 453 ошибки, репозитории, модели и настройки Z-Image, Qwen, LTX, LoRA, промпты, монтаж и звук, скиллы, разборы каналов, посты из Telegram, правила YouTube и Instagram, что бросили и почему, все ссылки.">
+<meta name="claude:search" content="Справочник по роликам и картинкам через ИИ: 14 рецептов по шагам, к каждому скиллы, код архивом и картинки; 449 ошибок, репозитории, модели и настройки Z-Image, Qwen, LoRA, промпты, монтаж и звук, скиллы, разборы каналов, посты из Telegram, правила YouTube и Instagram, что бросили и почему, все ссылки.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Golos+Text:wght@400;600&display=swap">
 <style>
@@ -25,7 +26,7 @@ button{cursor:pointer}
 .top h1{font-size:clamp(52px,15vw,132px);line-height:.86;letter-spacing:-.01em}
 .top .say{font-size:19px;line-height:1.4;max-width:34em;margin:18px 0 26px}
 .top h2{font-size:28px;margin-bottom:12px}
-.pick{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .pick button{min-height:48px;padding:8px 12px;text-align:left;line-height:1.2;background:none;border:2px solid #0c0b09;border-radius:3px;font-weight:600;font-size:16px;color:#0c0b09}
 .pick button[aria-pressed=true]{background:#0c0b09;color:var(--sun)}
 .pick button:focus-visible{outline-color:#1b4bd8}
@@ -46,6 +47,16 @@ button{cursor:pointer}
 .under h3{font-size:24px;margin-bottom:8px;color:var(--sun)}
 .under .code pre{background:#1f1e1b}
 .film .src{color:#b9b4a6}
+.film .warn{margin-bottom:22px}
+.kitline{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 20px}
+.kitline a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:1px solid #6b675d;border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;line-height:1.25}
+.kit{list-style:none;margin:0;padding:0}
+.kit li{border-top:1px solid #35332e;padding:10px 0 4px}
+.kit b{display:block;font-weight:600}
+.kit span{display:block;color:#b9b4a6;font-size:16px;line-height:1.4}
+.film .note{color:#b9b4a6;font-size:16px;margin-bottom:8px}
+.kit+.note{margin-top:10px}
+#kit-skills,#kit-code{scroll-margin-top:16px}
 @media(min-width:760px){
  .strip{padding:26px 0;grid-template-columns:repeat(4,1fr)}
  .strip::before,.strip::after{left:0;right:0;width:auto;height:12px;bottom:auto;background:repeating-linear-gradient(90deg,#f1eee6 0 14px,transparent 14px 28px)}
@@ -67,7 +78,7 @@ nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-
 nav a i{font-style:normal;font-weight:400;color:var(--dim);font-size:15px}
 nav a[aria-current=true]{background:var(--sun);color:#0c0b09;padding:0 8px;margin:0 -8px}
 nav a[aria-current=true] i{color:#0c0b09}
-@media(min-width:760px){.pick{grid-template-columns:repeat(5,1fr)}.pics:not(.one){grid-template-columns:repeat(3,1fr)}nav{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:760px){.pics:not(.one){grid-template-columns:repeat(3,1fr)}nav{grid-template-columns:repeat(4,1fr)}}
 section{padding:40px 0 0;scroll-margin-top:0}
 section>h2{font-size:clamp(40px,9vw,68px)}
 section>.lead{margin:12px 0 22px;max-width:40em;font-size:18px}
@@ -99,6 +110,7 @@ section>.lead{margin:12px 0 22px;max-width:40em;font-size:18px}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px;align-items:start}
 .pics.one{grid-template-columns:1fr;max-width:760px}
 .pics figure{margin:0}
+@media(max-width:759px){.pics figure.tall{grid-row:span 2}}
 .pics img,.pics video{display:block;width:100%;height:auto;border-radius:3px;background:var(--code)}
 .pics figcaption{font-size:14px;line-height:1.35;margin-top:6px;color:var(--dim)}
 .film .pics figcaption{color:#b9b4a6}
@@ -131,30 +143,42 @@ footer{padding:44px 0 60px;color:var(--dim);font-size:15px}
 <script src="repos.js"></script>
 <script src="oshibki.js"></script>
 <script src="checks.js"></script>
+<script src="examples.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const ST={u:'Использовали',m:'Готово, не запускали',w:'Только смотрели',d:'Бросили',g:'Примечание'};
-const R=window.RECIPES,S=window.SECTIONS,L=window.LINKS.map(g=>({...g,l:g.l.filter(l=>!/github\.com\/[^/]+\/[^/]+$/.test(l[1]))})).filter(g=>g.l.length),C=window.CHECK,G=window.REPOS,E=window.ERRS;
+const nf=n=>n+(n%10===1&&n%100!==11?' файл':n%10>1&&n%10<5&&(n%100<10||n%100>19)?' файла':' файлов');
+const EX=(window.EXAMPLES||[]).length?[{id:'primery',name:'Примеры',lead:'Готовые кадры, рисунки и пятисекундные отрывки из проектов. У каждого проекта написано, чем это сделано.',items:window.EXAMPLES.map(x=>{
+  const how=[...new Set(x.items.map(i=>i[2]))],one=how.length===1;
+  return{st:'g',t:x.name,d:'',src:nf(x.items.length),l:[],cap:x.items.map(i=>i[1]).join(' '),
+    img:x.items.map((i,n)=>[i[0],(one?'':(n+1)+'. ')+i[1]]),
+    rows:one?[['Чем сделано',how[0]]]:how.map(m=>[x.items.flatMap((i,n)=>i[2]===m?[n+1]:[]).join(', '),m])}})}]:[];
+const R=window.RECIPES,S=[...window.SECTIONS,...EX],L=window.LINKS.map(g=>({...g,l:g.l.filter(l=>!/github\.com\/[^/]+\/[^/]+$/.test(l[1]))})).filter(g=>g.l.length),C=window.CHECK,G=window.REPOS,E=window.ERRS;
 const TAGS=['фото','видео','монтаж','звук','3D','вкус','работа с агентом','публикация'];let tag='фото';
-const pics=a=>a?`<div class="pics${a.length===1?' one':''}">${a.map(p=>`<figure>${/mp4$/.test(p[0])?`<video src="${esc(p[0])}" muted loop playsinline controls preload="metadata"></video>`:`<img src="${esc(p[0])}" alt="${esc(p[1])}" loading="lazy">`}<figcaption>${esc(p[1])}</figcaption></figure>`).join('')}</div>`:'';
+const pics=a=>a?`<div class="pics${a.length===1?' one':''}">${a.map(p=>`<figure${/-vert\./.test(p[0])?' class="tall"':''}>${/mp4$/.test(p[0])?`<video src="${esc(p[0])}" muted loop playsinline controls preload="metadata"></video>`:`<img src="${esc(p[0])}" alt="${esc(p[1])}" loading="lazy">`}<figcaption>${esc(p[1])}</figcaption></figure>`).join('')}</div>`:'';
 const mark=u=>C[u]?`<small>&nbsp;${C[u]==='dead'?'не работает':'не проверил'}</small>`:'';
 const code=t=>`<div class="code"><pre${t.length>420?' class="long"':''}>${esc(t)}</pre><button type="button" data-copy>Копировать</button>${t.length>420?'<button type="button" data-more>Показать целиком</button>':''}</div>`;
 const link=l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener"${C[l[1]]==='dead'?' class="gone"':''}>${esc(l[0])}${mark(l[1])}</a>`;
+const kit=a=>a.length?`<ul class="kit">${a.map(k=>`<li><b>${esc(k[0])}</b><span>${esc(k[1])}</span><div class="ls">${k[2].map(link).join('')}</div></li>`).join('')}</ul>`:'';
 const addr=h=>{try{history.replaceState(null,'','#'+h)}catch{}};
 let sec='sdelali',filter='',cur='klip';
 
 function recipe(id){
   cur=id;const r=R.find(x=>x.id===id);
   for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.id===id);
-  $('recipe').innerHTML=`<h2>${esc(r.name)}</h2><p class="res">${esc(r.res)}</p>${pics(r.img)}
+  const sk=(r.skills||[]).map(s=>s[0]),fl=(r.files||[]).length;
+  $('recipe').innerHTML=`<h2>${esc(r.name)}</h2><p class="res">${esc(r.res)}</p>
+  <p class="kitline"><a href="#kit-skills" data-jump>${sk.length?'Скиллы: '+esc(sk.join(', ')):'Своего скилла нет'}</a><a href="#kit-code" data-jump>${fl?'Код: '+fl+' '+(fl===1?'архив':'архива'):'Кода нет'}</a></p>${pics(r.img)}
   <ol class="strip">${r.steps.map(s=>`<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join('')}</ol>
   <div class="under">
   <div><h3>Настройки</h3><dl>${r.set.map(s=>`<div><dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd></div>`).join('')}</dl></div>
-  <div>${r.warn?`<h3>Сейчас не работает</h3><p style="margin-bottom:22px">${esc(r.warn)}</p>`:''}<h3>Чему научились</h3><p>${esc(r.lesson)}</p>
+  <div>${r.warn?`<h3>Сейчас не работает</h3><p class="warn">${esc(r.warn)}</p>`:''}<h3>Чему научились</h3><p>${esc(r.lesson)}</p>
   <p class="meta src">${esc(ST[r.st])}. Источник: ${esc(r.src)}</p></div>
   ${r.code?`<div class="wide"><h3>Готовый текст</h3>${code(r.code)}</div>`:''}
+  <div id="kit-skills"><h3>Скиллы</h3>${r.noskill?`<p class="note">${esc(r.noskill)}</p>`:''}${kit((r.skills||[]).map(s=>[s[0],s[1],s[2]]))}</div>
+  <div id="kit-code"><h3>Код</h3>${r.files?kit(r.files.map(f=>[f[0],f[2],[['Открыть, '+f[3],f[1]]]]))+'<p class="note">Каждый конвейер и скилл лежит одним текстовым файлом. Открой его, сохрани и распакуй командой из первых строк или отдай Claude со словами «распакуй по маркерам». Внутри только свой код и описания. Модели, окружения и чужие библиотеки ставятся отдельно, порядок в README или CLAUDE.md.</p>':''}${r.nocode?`<p class="note">${esc(r.nocode)}</p>`:''}</div>
   </div>`;
 }
 const entry=i=>`<article class="e"><h3>${esc(i.t)}</h3><p class="t">${esc(i.d)}</p>${pics(i.img)}
@@ -171,18 +195,18 @@ const words=()=>norm($('q').value).split(/\s+/).filter(Boolean);
 const hit=(t,w)=>{const n=norm(t);return w.every(x=>n.includes(x))};
 function draw(){
   const w=words(),all=w.length>0;
-  const ok=i=>(!filter||i.st===filter)&&(!all||hit([i.t,i.d,i.src,i.code||'',(i.rows||[]).flat().join(' '),i.l.flat().join(' ')].join(' '),w));
+  const ok=i=>(!filter||i.st===filter)&&(!all||hit([i.t,i.d,i.src,i.code||'',i.cap||'',(i.rows||[]).flat().join(' '),i.l.flat().join(' ')].join(' '),w));
   const groups=()=>filter?[]:L.map(g=>({...g,l:g.l.filter(l=>!all||hit(l.join(' ')+' '+g.name,w))})).filter(g=>g.l.length);
   const errs=()=>filter?[]:E.filter(x=>!all||hit(x.join(' '),w));
   const repos=()=>G.map(g=>({...g,l:g.l.filter(l=>(!filter||l[2]===filter)&&(!all||hit(l.join(' ')+' '+g.name,w)))})).filter(g=>g.l.length);
   const sum=g=>g.reduce((x,y)=>x+y.l.length,0);
   for(const a of $('nav').children){
-    const id=a.dataset.id,n=id==='ssylki'?sum(groups()):id==='repo'?sum(repos()):id==='oshibki'?errs().length:S.find(s=>s.id===id).items.filter(ok).length;
+    const id=a.dataset.id,n=id==='ssylki'?sum(groups()):id==='repo'?sum(repos()):id==='oshibki'?errs().length:id==='primery'?S.find(s=>s.id===id).items.filter(ok).reduce((a,i)=>a+i.img.length,0):S.find(s=>s.id===id).items.filter(ok).length;
     a.querySelector('i').textContent=n;a.setAttribute('aria-current',!all&&id===sec);
   }
   for(const b of $('chips').children)b.setAttribute('aria-pressed',b.dataset.f===filter);
   let h='';
-  const rs=all?R.filter(x=>(!filter||x.st===filter)&&hit(JSON.stringify([x.name,x.res,x.steps,x.set,x.code||'',x.lesson]),w)):[];
+  const rs=all?R.filter(x=>(!filter||x.st===filter)&&hit(JSON.stringify([x.name,x.res,x.steps,x.set,x.code||'',x.lesson,x.skills||[],x.files||[]]),w)):[];
   if(rs.length)h+=`<section><h2>Рецепты</h2><div class="found">${rs.map(x=>`<button type="button" data-r="${x.id}">${esc(x.name)}</button>`).join('')}</div></section>`;
   if(all||sec==='oshibki'){const x=errs();if(x.length||!all)h+=`<section id="s-oshibki"><h2>Ошибки</h2>${all?'':`<p class="lead">На чём уже споткнулись мы и авторы роликов, и чем это лечится.</p><div class="chips" id="tags">${TAGS.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===tag}">${t} ${E.filter(y=>y[2]===t).length}</button>`).join('')}</div>`}${(all?x:x.filter(y=>y[2]===tag)).map(err).join('')||'<p class="none">У ошибок нет такого фильтра. Нажми «Всё».</p>'}</section>`;}
   if(all||sec==='repo'){const g=repos();if(g.length||!all)h+=`<section id="s-repo"><h2>Репозитории</h2>${all?'':'<p class="lead">Всё, что ставили или разбирали, в одном месте. Чужой код перед запуском прочитай.</p>'}${g.map(repo).join('')||'<p class="none">С таким фильтром здесь пусто. Нажми «Всё».</p>'}</section>`;}
@@ -195,6 +219,7 @@ $('pick').innerHTML=R.map(r=>`<button type="button" data-id="${r.id}">${esc(r.na
 $('chips').innerHTML=[['','Всё'],['u','Использовали'],['m','Не запускали'],['w','Смотрели'],['d','Бросили']].map(f=>`<button type="button" data-f="${f[0]}">${f[1]}</button>`).join('');
 $('nav').innerHTML=S.map(s=>[s.id,s.name]).flatMap((s,i)=>i?[s]:[s,['oshibki','Ошибки'],['repo','Репозитории']]).concat([['ssylki','Ссылки']]).map(s=>`<a href="#${s[0]}" data-id="${s[0]}">${esc(s[1])}<i></i></a>`).join('');
 $('pick').onclick=e=>{const b=e.target.closest('button');if(b)open(b.dataset.id)};
+$('recipe').onclick=e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 const open=id=>{recipe(id);addr('r-'+id);$('film').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 $('out').onclick=e=>{const b=e.target.closest('[data-r]');if(b)return open(b.dataset.r);const t=e.target.closest('[data-t]');if(t){tag=t.dataset.t;draw()}};
 $('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;draw()};
@@ -218,3 +243,5 @@ recipe(R.some(r=>'r-'+r.id===h)?h.slice(2):cur);draw();
 </script>
 </body>
 </html>
+
+</body></html>

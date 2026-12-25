@@ -1,0 +1,5 @@
+[
+{"file": "examples/14-ornament/ornament-promo-kadr-zoloto.jpg", "project": "14-ornament", "what": "Кадр промо-ролика Ornament: фото машины превращено в золотой рельеф", "made_with": "эффект инструмента Ornament (фото в линии и рельеф), кадры Playwright, сборка ffmpeg; фото с Pexels", "source": "~/Desktop/Медиа/Видео/ornament-motion-v7.mp4 (19 с)"},
+{"file": "examples/14-ornament/ornament-promo-5s.mp4", "project": "14-ornament", "what": "Отрывок 5 с из промо «One image. Ways to see it.»: переход из чёрно-белой гравюры в красную версию и титр WAYS", "made_with": "финал v7, рендер кадрами (Playwright, ffmpeg), 60 fps исходник, здесь 30 fps, 720 px, без звука", "source": "~/Desktop/Медиа/Видео/ornament-motion-v7.mp4 (с 9,5 с)"},
+{"file": "examples/14-ornament/ornament-3d-zoloto-relief.jpg", "project": "14-ornament", "what": "Результат Ornament 3D: линии картинки превращены в золотой объёмный рельеф, вырезан только 3D-объект", "made_with": "страница Ornament 3D, свой рендерер на WebGL2 (gl.js, без three.js); вырезка из кадра промо без интерфейса", "source": "~/Desktop/Медиа/Видео/ornament-motion-v7.mp4 (27 с)"}
+]

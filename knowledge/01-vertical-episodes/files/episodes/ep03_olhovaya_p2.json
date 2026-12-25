@@ -1,0 +1,241 @@
+{
+  "id": "ep03_olhovaya_p2",
+  "title": "Дом на Ольховой, 6 — часть 2",
+  "style_suffix": "shot on expired 35mm film with a direct on-camera flash at night, harsh light falloff into pure black, deep crushed shadows, sickly green and amber colour cast, heavy film grain, damp peeling late-soviet interior, chipped paint, cold humid air, police evidence photograph, unglamorous, deteriorated, nobody present, no people, no faces, no bodies",
+  "seed": 8823,
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 2.6,
+      "type": "text",
+      "text": "Часть вторая.\n\nЧетвёртая кружка.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.4,
+      "type": "image",
+      "move": "in",
+      "prompt": "empty interrogation room at night, bare metal table bolted to the floor, two chairs, a caged lamp on the wall, green oil paint half way up, nobody present, no people, deserted",
+      "vo": "Костю задержали в Череповце. || Он молчал восемь часов."
+    },
+    {
+      "n": 3,
+      "dur": 2.4,
+      "type": "image",
+      "move": "left",
+      "prompt": "long empty corridor of a police station at night, worn linoleum, numbered doors all closed, one bulb out, cold light, deserted, nobody in frame",
+      "vo": "Потом сказал одну фразу. || И больше не сказал _ничего_."
+    },
+    {
+      "n": 4,
+      "dur": 3.0,
+      "type": "text",
+      "text": "«Их было\nчетверо.»",
+      "vo": ""
+    },
+    {
+      "n": 5,
+      "dur": 2.6,
+      "type": "image",
+      "move": "out",
+      "prompt": "close overhead view of four chipped enamel mugs standing together on an oilcloth kitchen table, cold tea with a dull film, one mug slightly apart from the other three, empty room, nobody present",
+      "vo": "В квартире жили трое. || Кружек на столе было _четыре_."
+    },
+    {
+      "n": 6,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 7,
+      "dur": 2.4,
+      "type": "image",
+      "move": "in",
+      "prompt": "prison checkpoint gate at dawn, concrete wall with barbed wire, closed steel gate, watchtower silhouette against grey sky, frozen mud, deserted, nobody outside",
+      "vo": "Следствие подняло дело Костиного срока."
+    },
+    {
+      "n": 8,
+      "dur": 2.6,
+      "type": "image",
+      "move": "right",
+      "prompt": "row of iron bunk beds in a cold barrack, grey blankets tucked tight, one bunk stripped bare to the springs, dim light from a high window, nobody in the room, deserted",
+      "vo": "Он сидел не один. || Сокамерника звали Шульгин."
+    },
+    {
+      "n": 9,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "cardboard folder tied with rough string lying on a scratched metal desk under a bare lamp, corners softened by damp, a cold glass of tea beside it, nobody at the desk, no hands",
+      "vo": "Шульгин освободился на месяц раньше. || Адрес указал чужой."
+    },
+    {
+      "n": 10,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "stairwell landing seen from above at night, a grey coat hanging alone on a wall hook beside a door left ajar, worn tile floor, harsh flash, nobody there, deserted",
+      "vo": "Соседи вспомнили: к Косте ходил высокий гость в сером."
+    },
+    {
+      "n": 11,
+      "dur": 2.4,
+      "type": "image",
+      "move": "down",
+      "prompt": "old reel to reel tape recorder on a wooden floor, indicator lamp glowing dull orange, both reels still, fabric cable stretched to a socket, dust around it, empty room, nobody",
+      "vo": "На плёнке сорок одна минута обычного вечера."
+    },
+    {
+      "n": 12,
+      "dur": 2.4,
+      "type": "image",
+      "move": "in",
+      "prompt": "extreme macro of magnetic tape wound to its end on a scratched aluminium spool, loose brown tail hanging free, dust on the surface, hard flash reflection, black beyond, no hands",
+      "vo": "Сорок вторая записана двенадцатого марта."
+    },
+    {
+      "n": 13,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "cold storage room with metal shelves of tied cardboard boxes receding into darkness, wax seals, bare concrete, breath cold air, nobody present, deserted",
+      "vo": "К тому дню магнитофон трое суток лежал в хранилище."
+    },
+    {
+      "n": 14,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 15,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "small desktop speaker with a torn fabric grille standing on a table, single cable running off frame, dust in the raking light, deep black around it, nobody, deserted room",
+      "vo": "На сорок второй минуте тот же голос называет адрес."
+    },
+    {
+      "n": 16,
+      "dur": 2.8,
+      "type": "image",
+      "move": "left",
+      "prompt": "dark two storey wooden house at the edge of a village at night, snow to the windowsills, no tracks in the snow, every window black, bare trees, deserted, nobody outside",
+      "vo": "Адрес, по которому Шульгин не жил _никогда_."
+    },
+    {
+      "n": 17,
+      "dur": 3.0,
+      "type": "text",
+      "text": "Дело № 4417\nзакрыто в 2001.\n\nЧасть третья —\nадрес.",
+      "vo": ""
+    }
+  ]
+}

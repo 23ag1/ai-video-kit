@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>linocut</title>
+<style>html,body{margin:0;padding:0;background:#222}canvas{display:block;position:absolute;left:0;top:0;width:1200px;height:1500px}</style></head>
+<body><canvas id="c" width="1200" height="1500"></canvas>
+<script>
+(function(){
+"use strict";
+const W=1200,H=1500,T0=performance.now();
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const PERM=new Uint8Array(512),GR=new Float32Array(512),GRY=new Float32Array(512);
+(function(){const r=mulberry32(4242),p=new Uint8Array(256);for(let i=0;i<256;i++)p[i]=i;for(let i=255;i>0;i--){const j=(r()*(i+1))|0,t=p[i];p[i]=p[j];p[j]=t;}for(let i=0;i<512;i++){PERM[i]=p[i&255];const a=(p[i&255]/256)*6.2831853;GR[i]=Math.cos(a);GRY[i]=Math.sin(a);}})();
+function noise(x,y){const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,X=xi&255,Y=yi&255;
+const aa=PERM[PERM[X]+Y],ab=PERM[PERM[X]+Y+1],ba=PERM[PERM[X+1]+Y],bb=PERM[PERM[X+1]+Y+1];
+const u=xf*xf*xf*(xf*(xf*6-15)+10),v=yf*yf*yf*(yf*(yf*6-15)+10);
+const n00=GR[aa]*xf+GRY[aa]*yf,n10=GR[ba]*(xf-1)+GRY[ba]*yf,n01=GR[ab]*xf+GRY[ab]*(yf-1),n11=GR[bb]*(xf-1)+GRY[bb]*(yf-1);
+const a=n00+u*(n10-n00),b=n01+u*(n11-n01);return a+v*(b-a);}
+function fbm(x,y,o){let s=0,a=1,f=1,t=0;for(let i=0;i<o;i++){s+=a*noise(x*f,y*f);t+=a;a*=0.5;f*=2.03;}return 0.5+0.75*(s/t);}
+const sq=x=>x*x,cl=(x,a,b)=>x<a?a:x>b?b:x,mix=(a,b,t)=>a+(b-a)*t;
+const sm=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t);};
+function hash(k){const s=Math.sin(k*12.9898+78.233)*43758.5453;return s-Math.floor(s);}
+// V-gouge line coverage: white amount of the line with index floor(phi)
+function gouge(phi,f,tp,aa,jag){const u=phi-Math.floor(phi)-0.5,half=0.5*f*tp*1.12+jag;if(half<1.25*aa)return 0;const t=(half-Math.abs(u))/aa;return t<=0?0:t>=1?1:t;}
+
+/* ---------- geometry ---------- */
+const MOON={x:520,y:470,r:112},LAN={x:985,y:516};
+const CP=[[480,1500],[560,1290],[640,1160],[720,1050],[800,968],[890,915],[1000,900],[1130,884],[1200,880]];
+const cliffTop=new Float32Array(W).fill(99999);
+for(let x=480;x<W;x++){let i=1;while(i<CP.length-1&&x>CP[i][0])i++;const a=CP[i-1],b=CP[i],t=(x-a[0])/(b[0]-a[0]);cliffTop[x]=a[1]+(b[1]-a[1])*t+14*noise(x*0.02,3.3)+5*noise(x*0.07,1.7);}
+const XCL=new Float32Array(H).fill(9999);
+for(let y=860;y<H;y++){for(let x=480;x<W;x++){if(cliffTop[x]<=y){XCL[y]=x;break;}}}
+function HZ(x){return 985+5*noise(x*0.01,2);}
+function blockD(x,y){
+const xl=64+10*noise(y*0.006,1.3)+4*noise(y*0.03,5.1)+2*noise(y*0.15,2.2),xr=1136+10*noise(y*0.006,7.3)+4*noise(y*0.03,3.1)+2*noise(y*0.15,8.2);
+const yt=64+10*noise(x*0.006,11.3)+4*noise(x*0.03,13.1)+2*noise(x*0.15,4.2),yb=1436+10*noise(x*0.006,17.3)+4*noise(x*0.03,19.1)+2*noise(x*0.15,6.2);
+const k=0.07;return -Math.log(Math.exp(-k*(x-xl))+Math.exp(-k*(xr-x))+Math.exp(-k*(y-yt))+Math.exp(-k*(yb-y)))/k;}
+
+/* ---------- sky ---------- */
+function moonW(x,y,th){const d2=Math.hypot(x-(MOON.x-30),y-(MOON.y-34));let b=cl((d2-88)/58,0,1);b=Math.pow(b,0.9);
+const mare=sm(0.62,0.68,fbm(x*0.028+8,y*0.028,3))*0.5;if(mare>b)b=mare;
+const phi=d2/8+0.6*noise(x*0.02,y*0.02),k=Math.floor(phi),tp=sm(-0.2,0.4,noise(Math.cos(th)*2+k*9.1,Math.sin(th)*2+k*4.3));
+return 1-gouge(phi,b*1.3,tp,0.09,0.02);}
+function skyW(x,y){
+const dx=(x-MOON.x)*0.82,dy=y-MOON.y,dm=Math.sqrt(dx*dx+dy*dy),th=Math.atan2(dy,dx),dmo=Math.hypot(x-MOON.x,y-MOON.y);
+if(dmo<MOON.r)return moonW(x,y,th);
+// black ring around the moon
+const rg=Math.abs(dmo-(MOON.r+11));if(rg<5.5){const tr=sm(-0.45,0.15,noise(th*3.2+7.7,1.9));if(rg<5.5*tr+0.4)return 0;}
+const ox=x-MOON.x,oy=y-MOON.y,rr=Math.hypot(ox,oy),sw=1.1*Math.exp(-sq(rr/560)),cs=Math.cos(sw),sn=Math.sin(sw);
+const wx=MOON.x+ox*cs-oy*sn,wy=MOON.y+ox*sn+oy*cs,cb=fbm(wx*0.0030+4.2,wy*0.0075+1.1,4),band=sm(0.49,0.56,cb);
+let halo=1-(dm-MOON.r)/430;halo=halo<0?0:halo>1?1:halo;halo=Math.pow(halo,1.3);
+const tow=Math.exp(-sq(Math.hypot((x-985)*0.9,(y-640)*0.75)/240))*0.6;
+let f=cl(0.10+0.95*halo+tow,0,1)*(1-0.88*band)+0.04;
+const pitch=13,phi=(dm+26*noise(x*0.0045,y*0.0045)+9*noise(x*0.013+3,y*0.013))/pitch,k=Math.floor(phi);
+const q=dm/160,tp=sm(-0.1,0.4,noise(Math.cos(th)*q+k*13.7,Math.sin(th)*q+k*5.9)),lt=0.8+0.4*hash(k);
+let w=gouge(phi,f*lt,tp,0.75/pitch,0.035*noise(x*0.3,y*0.3));
+// carved outline of cloud banks
+const e=(cb-0.525)/0.0075,ol=Math.exp(-e*e),tpo=sm(-0.1,0.32,noise(x*0.011+3,y*0.011+8));if(ol>0.45&&tpo>0){const v=sm(0.45,0.8,ol)*tpo;if(v>w)w=v;}
+// light rays from the lantern
+const rx=x-LAN.x,ry=y-LAN.y,rl=Math.hypot(rx,ry);
+if(rl<340&&rl>28){const pr=0.17,qa=Math.atan2(ry,rx)/pr,kk=Math.floor(qa),u=Math.abs(qa-kk-0.5)*pr*rl,hw=(2.8*(1-rl/340)+0.3)*(0.5+hash(kk));if(hash(kk+3)<0.78&&u<hw){const v=cl((hw-u)/0.8,0,1);if(v>w)w=v;}}
+return w;}
+
+/* ---------- sea ---------- */
+function seaW(x,y,hz){
+const dd0=y-hz,wave=(6+0.035*dd0)*Math.sin(x*0.011+5*noise(x*0.003,y*0.01))+11*noise(x*0.004+9,y*0.011),dd=Math.max(dd0+wave,0.5);
+const k0=0.03,p0=7,phi=Math.log(1+k0*dd/p0)/k0,pitch=p0+k0*dd;
+let f=0.34+0.42*Math.exp(-dd0/110);const swl=fbm(x*0.0032+20,dd*0.012,3);f*=0.45+1.15*swl;
+const mc=Math.exp(-sq((x-MOON.x)/(54+0.17*dd0)))*(1-sm(260,560,dd0));f+=0.8*mc*(0.9+0.8*noise(x*0.012,dd*0.2));
+f*=1-0.5*sm(120,480,dd0);f=cl(f,0,1.05);
+const k=Math.floor(phi),tp=sm(-0.15,0.35,noise(x*0.0075+k*17.3,k*3.71)),lt=0.8+0.4*hash(k);
+let w=gouge(phi,f*lt,tp,0.75/pitch,0.03*noise(x*0.3,y*0.3));
+if(dd0<5){const t=sm(-0.4,0.1,noise(x*0.012,4.4));if(dd0>0.5&&dd0<2+3.5*t)w=1;}
+// whitecaps
+const fo2=fbm(x*0.0055+40,dd*0.04,3);if(dd0>60){const cp=sm(0.63,0.68,fo2);if(cp>w&&noise(x*0.2+3,y*0.2)<0.42)w=cp;}
+// foam against the rocks
+const dh=XCL[y|0]-x,bigd=Math.hypot((x-300)*0.75,(y-1340)*1.2);if(dh<340||bigd<430){const fo=fbm(x*0.022+7,y*0.03,3)+0.16*noise(x*0.11,y*0.11),thr=0.43+Math.min(Math.max(dh,0)/380,bigd/400);let fw=sm(thr-0.02,thr+0.03,fo);
+if(fw>0.5&&noise(x*0.21+5,y*0.21)>0.45)fw=0;if(fw>w)w=fw;}
+return w;}
+
+/* ---------- cliff ---------- */
+const ANG=[0.35,1.0,1.9,-0.55,2.6];
+function cliffW(x,y,ct){const dep=y-ct,fa=Math.floor(fbm(x*0.0055+3,y*0.0055,3)*5.2),ang=ANG[((fa%5)+5)%5],ca=Math.cos(ang),sa=Math.sin(ang),pitch=dep>220?14:10;
+const phi=(x*ca+y*sa)/pitch+0.5*noise(x*0.02,y*0.02);let f=0.17+0.85*Math.exp(-dep/115);f*=0.55+0.9*fbm(x*0.012+14,y*0.012,3);
+const k=Math.floor(phi),tp=sm(-0.1,0.4,noise((-x*sa+y*ca)*0.009+k*11.3,k*2.9));
+let w=gouge(phi,cl(f,0,1)*(0.8+0.4*hash(k)),tp,0.75/pitch,0.03*noise(x*0.3,y*0.3));
+// spray rising up the rocks
+const dhs=x-XCL[y|0];if(dhs<70){const fo=fbm(x*0.03+7,y*0.04,3)+0.16*noise(x*0.11,y*0.11),thr=0.47+Math.max(dhs,0)/110+0.0;let fw=sm(thr-0.02,thr+0.03,fo);if(fw>0.5&&noise(x*0.21+5,y*0.21)>0.45)fw=0;if(fw>w)w=fw;}
+return w;}
+
+/* ---------- lighthouse ---------- */
+function towerW(x,y){const cx=985;
+if(y>=545&&y<=906){const half=33+20*(y-545)/361,u=(x-cx)/half;if(Math.abs(u)<=1){const phi=x/7.5,k=Math.floor(phi),f=0.85*sm(0.35,-1.0,u),tp=sm(-0.2,0.35,noise(y*0.012+k*7.7,k*2.1));let w=gouge(phi,f,tp,0.1,0.02);
+ const bands=[610,700,790,870];for(let i=0;i<4;i++){if(Math.abs(y-bands[i]-3*noise(x*0.05,bands[i]))<2.4)w=1;}
+ const wys=[650,745,835];for(let i=0;i<3;i++){if(Math.abs(x-(cx+4))<5&&Math.abs(y-wys[i])<13)w=1;}
+ return w;}}
+if(y>=534&&y<545&&Math.abs(x-cx)<70)return(y<541&&((Math.floor((x-cx+72)/7)&1)===0))?1:0;
+if(y>=488&&y<534&&Math.abs(x-cx)<25){const bar=Math.abs(x-cx)<2.8||Math.abs(Math.abs(x-cx)-16)<2.4||y<494||y>526;return bar?0:1;}
+if(y>=446&&y<488){const half=32*(y-446)/42+1;if(Math.abs(x-cx)<half)return 0;}
+if(Math.hypot(x-cx,y-438)<7)return 0;
+if(x>=1030&&x<=1114&&y>=860&&y<=906){return(Math.abs(x-1064)<7&&Math.abs(y-880)<8)?1:0;}
+if(y>=832&&y<860){const half=48*(y-832)/28;if(Math.abs(x-1072)<half)return 0;}
+return -1;}
+
+/* ---------- carve everything ---------- */
+const Wm=new Float32Array(W*H),BM=new Float32Array(W*H);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x,dB=blockD(x,y);
+ if(dB<-1){const cr=dB>-16?noise(x*0.13+5,y*0.13+2)+0.45*noise(x*0.011,y*0.011):-1;if(cr>0.6){Wm[i]=0;BM[i]=1;}else{Wm[i]=1;BM[i]=0;}continue;}
+ BM[i]=sm(-1,1,dB);let w;
+ if(dB<19)w=0;
+ else if(dB<24.5){const tk=sm(-0.4,0.1,noise(x*0.012+y*0.007,4.1));w=((dB-19)<5.5*tk)?1:0;}
+ else{
+  const tw=towerW(x,y);
+  if(tw>=0)w=tw;
+  else if(x>=480&&y>cliffTop[x])w=cliffW(x,y,cliffTop[x]);
+  else{const hz=HZ(x);w=(y>hz)?seaW(x,y,hz):skyW(x,y);}
+ }
+ Wm[i]=cl((w-0.5)*2.4+0.5,0,1);}
+console.log('carve',(performance.now()-T0)|0);
+
+/* ---------- printing ---------- */
+function boxBlur(src,w,h,r){const tmp=new Float32Array(src.length),dst=new Float32Array(src.length),n=2*r+1;
+for(let y=0;y<h;y++){let s=0;for(let k=-r;k<=r;k++)s+=src[y*w+cl(k,0,w-1)];for(let x=0;x<w;x++){tmp[y*w+x]=s/n;s+=src[y*w+cl(x+r+1,0,w-1)]-src[y*w+cl(x-r,0,w-1)];}}
+for(let x=0;x<w;x++){let s=0;for(let k=-r;k<=r;k++)s+=tmp[cl(k,0,h-1)*w+x];for(let y=0;y<h;y++){dst[y*w+x]=s/n;s+=tmp[cl(y+r+1,0,h-1)*w+x]-tmp[cl(y-r,0,h-1)*w+x];}}return dst;}
+const cov=new Float32Array(W*H);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x;
+ let ink=(1-Wm[i])*BM[i];
+ const mot=fbm(x*0.004+30,y*0.004,3),streak=noise(x*0.0015,y*0.05+7);
+ let dens=0.975+0.22*(mot-0.5)+0.05*streak;
+ const spk=noise(x*0.62,y*0.62)+0.35*noise(x*0.021,y*0.021),pin=sm(0.47,0.55,spk);
+ const pin2=sm(0.52,0.58,noise(x*1.25+50,y*1.25)+0.3*noise(x*0.03,y*0.03));
+ const grain=noise(x*0.9+9,y*0.9)*0.5+noise(x*0.31,y*0.31)*0.5;
+ dens-=0.16*sm(0.25,0.6,grain);
+ // stray ink on the white (chatter marks left on the block)
+ const ch=sm(0.50,0.57,noise(x*0.34+11,y*0.34)+0.55*noise(x*0.02+2,y*0.02))*Wm[i]*BM[i]*0.9;
+ ink=ink*(1-0.88*Math.max(pin,pin2*0.8))+ch*0.85;
+ cov[i]=cl(ink*cl(dens,0.55,1),0,1);}
+const hs=boxBlur(boxBlur(cov,W,H,1),W,H,2),hb=boxBlur(BM,W,H,3);
+const img=new ImageData(W,H),px=img.data;
+let Lx=-0.6,Ly=-0.6,Lz=0.53;{const l=Math.hypot(Lx,Ly,Lz);Lx/=l;Ly/=l;Lz/=l;}
+for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){const i=y*W+x,k=i*4;
+ const h0=0.55*hs[i]+0.45*hb[i];
+ const gx=((0.55*hs[i+1]+0.45*hb[i+1])-(0.55*hs[i-1]+0.45*hb[i-1]))*1.15,gy=((0.55*hs[i+W]+0.45*hb[i+W])-(0.55*hs[i-W]+0.45*hb[i-W]))*1.15;
+ const inv=1/Math.sqrt(gx*gx+gy*gy+1),nl=(gx*Lx+gy*Ly+Lz)*inv;let sh=1+0.9*(nl-Lz);sh=cl(sh,0.88,1.1);
+ // paper
+ const pf=1+0.03*noise(x*0.8,y*0.8)+0.028*(fbm(x*0.01,y*0.01,3)-0.5)+0.018*noise(x*0.06,y*0.011+3);
+ let pr=240*pf,pg=233*pf,pb=217*pf;
+ const c=cov[i];
+ // ink: slightly blue-black, lighter where thin
+ const ir=21+30*(1-c)*0,ig=19,ib=26;
+ let r=mix(pr,ir,c),g=mix(pg,ig,c),b=mix(pb,ib,c);
+ // faint sheen where ink is heavy and smooth
+ const sheen=c*0.03*(noise(x*0.004,y*0.004)+0.5);r+=sheen*255*0.4;g+=sheen*255*0.4;b+=sheen*255*0.45;
+ r*=sh;g*=sh;b*=sh;
+ px[k]=cl(r,0,255);px[k+1]=cl(g,0,255);px[k+2]=cl(b,0,255);px[k+3]=255;}
+document.getElementById('c').getContext('2d').putImageData(img,0,0);
+console.log('done',(performance.now()-T0)|0);
+})();
+</script></body></html>

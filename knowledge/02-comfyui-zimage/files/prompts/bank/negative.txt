@@ -1,0 +1,4 @@
+# Z-Image Turbo ignores negative prompts (CFG 1). Kept for FaceDetailer and other models.
+ZIT/face detailer: low quality, blurry, jpeg artifacts, deformed, extra fingers, bad anatomy, watermark, text
+Anima: worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration
+SDXL/Nova: worst quality, low quality, bad anatomy, bad hands, extra fingers, missing fingers, blurry, jpeg artifacts, watermark, signature, text

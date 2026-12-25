@@ -1,0 +1,46 @@
+{
+  "url": "https://igloo.inc",
+  "data": {
+    "fontSize": {},
+    "lineHeight": {},
+    "letterSpacing": {},
+    "fontFamily": {},
+    "fontWeight": {},
+    "spacing": {},
+    "radius": {},
+    "shadow": {},
+    "transition": {
+      "0s": 2
+    },
+    "easing": {
+      "ease": 2
+    },
+    "colorText": {},
+    "colorBg": {},
+    "animation": {}
+  },
+  "canvases": [],
+  "textNodes": 1,
+  "sections": [
+    900
+  ],
+  "container": [
+    1440
+  ],
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 900,
+  "fontsLoaded": [
+    "IBMPlexMono-Medium 400",
+    "IBMPlexMono-Regular 400"
+  ],
+  "weights": {
+    "js": 420,
+    "css": 0,
+    "image": 0,
+    "font": 0,
+    "total": 16740
+  }
+}

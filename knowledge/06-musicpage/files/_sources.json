@@ -1,0 +1,252 @@
+[
+ {
+  "file": "files/musicpage-CLAUDE.md",
+  "source": "~/films/musicpage/CLAUDE.md",
+  "what": "Главный документ проекта: стек, запуск, Dev Notes, brat, align"
+ },
+ {
+  "file": "files/planning/plan.md",
+  "source": "~/films/musicpage/.planning/plan.md",
+  "what": "План"
+ },
+ {
+  "file": "files/planning/resources.md",
+  "source": "~/films/musicpage/.planning/resources.md",
+  "what": "Подборка готовых ресурсов и лицензий"
+ },
+ {
+  "file": "files/importers/README.md",
+  "source": "~/films/musicpage/importers/README.md",
+  "what": "Как переводить чужие эффекты (LUT, gl-transitions, ISF, Lottie, AE/Premiere/Resolve/CapCut)"
+ },
+ {
+  "file": "files/importers/import_effect.mjs",
+  "source": "~/films/musicpage/importers/import_effect.mjs",
+  "what": "Точка входа импорта эффекта"
+ },
+ {
+  "file": "files/importers/index.js",
+  "source": "~/films/musicpage/importers/index.js",
+  "what": "Реестр импортёров"
+ },
+ {
+  "file": "files/importers/isf.js",
+  "source": "~/films/musicpage/importers/isf.js",
+  "what": "ISF/ShaderToy -> шейдер"
+ },
+ {
+  "file": "files/importers/lut.js",
+  "source": "~/films/musicpage/importers/lut.js",
+  "what": ".cube LUT"
+ },
+ {
+  "file": "files/importers/gltrans.js",
+  "source": "~/films/musicpage/importers/gltrans.js",
+  "what": "gl-transitions"
+ },
+ {
+  "file": "files/importers/glutil.js",
+  "source": "~/films/musicpage/importers/glutil.js",
+  "what": "GL-утилиты"
+ },
+ {
+  "file": "files/importers/lottie.js",
+  "source": "~/films/musicpage/importers/lottie.js",
+  "what": "Lottie"
+ },
+ {
+  "file": "files/importers/remotion.js",
+  "source": "~/films/musicpage/importers/remotion.js",
+  "what": "Мост в Remotion"
+ },
+ {
+  "file": "files/importers/ae_inspect.py",
+  "source": "~/films/musicpage/importers/ae_inspect.py",
+  "what": "Инспектор After Effects .ffx"
+ },
+ {
+  "file": "files/importers/ae_riff.py",
+  "source": "~/films/musicpage/importers/ae_riff.py",
+  "what": "RIFF-разбор .ffx"
+ },
+ {
+  "file": "files/importers/ae_map.json",
+  "source": "~/films/musicpage/importers/ae_map.json",
+  "what": "Карта эффектов AE -> наши"
+ },
+ {
+  "file": "files/importers/capcut_inspect.py",
+  "source": "~/films/musicpage/importers/capcut_inspect.py",
+  "what": "Инспектор CapCut drafts"
+ },
+ {
+  "file": "files/importers/ppro_inspect.py",
+  "source": "~/films/musicpage/importers/ppro_inspect.py",
+  "what": "Инспектор Premiere .prfpset"
+ },
+ {
+  "file": "files/importers/resolve_inspect.py",
+  "source": "~/films/musicpage/importers/resolve_inspect.py",
+  "what": "Инспектор Resolve .drfx"
+ },
+ {
+  "file": "files/importers/mapping.py",
+  "source": "~/films/musicpage/importers/mapping.py",
+  "what": "Сопоставление параметров"
+ },
+ {
+  "file": "files/importers/library.json",
+  "source": "~/films/musicpage/importers/library.json",
+  "what": "Библиотека импортированных эффектов"
+ },
+ {
+  "file": "files/engine/director.mjs",
+  "source": "~/films/musicpage/engine/director.mjs",
+  "what": "Режиссёр: биты/энергия + слова -> рецепт"
+ },
+ {
+  "file": "files/engine/registry.js",
+  "source": "~/films/musicpage/engine/registry.js",
+  "what": "Метаданные техник"
+ },
+ {
+  "file": "files/tech/pass.js",
+  "source": "~/films/musicpage/tech/pass.js",
+  "what": "Техники: проходы"
+ },
+ {
+  "file": "files/tech/shot.js",
+  "source": "~/films/musicpage/tech/shot.js",
+  "what": "Техники: движение кадра"
+ },
+ {
+  "file": "files/tech/text.js",
+  "source": "~/films/musicpage/tech/text.js",
+  "what": "Техники: текст"
+ },
+ {
+  "file": "files/tech/transition.js",
+  "source": "~/films/musicpage/tech/transition.js",
+  "what": "Техники: переходы"
+ },
+ {
+  "file": "files/tools/align.py",
+  "source": "~/films/musicpage/tools/align.py",
+  "what": "Тайминги слов: demucs + stable-ts forced alignment"
+ },
+ {
+  "file": "files/tools/gallery_recipe.mjs",
+  "source": "~/films/musicpage/tools/gallery_recipe.mjs",
+  "what": "Галерея одного приёма"
+ },
+ {
+  "file": "files/tools/make_recipe.mjs",
+  "source": "~/films/musicpage/tools/make_recipe.mjs",
+  "what": "Сборка рецепта"
+ },
+ {
+  "file": "files/recipes/gallery_shot_parallax.json",
+  "source": "~/films/musicpage/recipes/gallery_shot_parallax.json",
+  "what": "Рецепт-галерея: параллакс"
+ },
+ {
+  "file": "files/recipes/gallery_text_punch.json",
+  "source": "~/films/musicpage/recipes/gallery_text_punch.json",
+  "what": "Рецепт-галерея: ударный текст"
+ },
+ {
+  "file": "files/recipes/gallery_transition_whipPan.json",
+  "source": "~/films/musicpage/recipes/gallery_transition_whipPan.json",
+  "what": "Рецепт-галерея: whip pan"
+ },
+ {
+  "file": "files/remotion/src/BratLyrics.tsx",
+  "source": "~/films/musicpage/remotion/src/BratLyrics.tsx",
+  "what": "Brat-композиция (аналог bratify)"
+ },
+ {
+  "file": "files/remotion/src/Demo.tsx",
+  "source": "~/films/musicpage/remotion/src/Demo.tsx",
+  "what": "Демо-композиция"
+ },
+ {
+  "file": "files/remotion/src/HandV2.tsx",
+  "source": "~/films/musicpage/remotion/src/HandV2.tsx",
+  "what": "Ручной монтаж hand_v2"
+ },
+ {
+  "file": "files/remotion/src/Root.tsx",
+  "source": "~/films/musicpage/remotion/src/Root.tsx",
+  "what": "Регистрация композиций"
+ },
+ {
+  "file": "files/remotion/src/scene/Scene.tsx",
+  "source": "~/films/musicpage/remotion/src/scene/Scene.tsx",
+  "what": "Сцена"
+ },
+ {
+  "file": "files/remotion/src/scene/gfx.ts",
+  "source": "~/films/musicpage/remotion/src/scene/gfx.ts",
+  "what": "pixi-обработки"
+ },
+ {
+  "file": "files/remotion/src/scene/motion.ts",
+  "source": "~/films/musicpage/remotion/src/scene/motion.ts",
+  "what": "Движение"
+ },
+ {
+  "file": "files/remotion/src/text/Text.tsx",
+  "source": "~/films/musicpage/remotion/src/text/Text.tsx",
+  "what": "Текстовые приёмы"
+ },
+ {
+  "file": "files/remotion/src/types.ts",
+  "source": "~/films/musicpage/remotion/src/types.ts",
+  "what": "Типы рецепта"
+ },
+ {
+  "file": "files/remotion/package.json",
+  "source": "~/films/musicpage/remotion/package.json",
+  "what": "Зависимости (версии)"
+ },
+ {
+  "file": "files/remotion/remotion.config.ts",
+  "source": "~/films/musicpage/remotion/remotion.config.ts",
+  "what": "Конфиг рендера"
+ },
+ {
+  "file": "files/remotion/sub.mjs",
+  "source": "~/films/musicpage/remotion/sub.mjs",
+  "what": "Субтитры/распознавание (из шаблона)"
+ },
+ {
+  "file": "files/remotion/whisper-config.mjs",
+  "source": "~/films/musicpage/remotion/whisper-config.mjs",
+  "what": "Конфиг whisper.cpp"
+ },
+ {
+  "file": "files/fx/fx.js",
+  "source": "~/films/musicpage/fx/fx.js",
+  "what": "Набор FX madk1d (engrave/riso/xerox)"
+ },
+ {
+  "file": "files/fx/shaders.glsl.js",
+  "source": "~/films/musicpage/fx/shaders.glsl.js",
+  "what": "Шейдеры FX"
+ },
+ {
+  "file": "files/fx/presets.glsl.js",
+  "source": "~/films/musicpage/fx/presets.glsl.js",
+  "what": "Пресеты FX"
+ },
+ {
+  "file": "files/fx/common.glsl.js",
+  "source": "~/films/musicpage/fx/common.glsl.js",
+  "what": "Общие функции"
+ },
+ {
+  "file": "files/fx/par.glsl.js",
+  "source": "~/films/musicpage/fx/par.glsl.js",
+  "what": "Параллакс-шейдер"
+ }
+]

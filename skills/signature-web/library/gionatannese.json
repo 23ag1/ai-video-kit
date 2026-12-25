@@ -1,0 +1,92 @@
+{
+  "url": "https://www.gionatannese.com/",
+  "data": {
+    "fontSize": {
+      "14px": 6,
+      "15px": 3,
+      "11px": 3,
+      "16px": 24,
+      "13px": 1
+    },
+    "lineHeight": {
+      "20px": 2,
+      "16.5px": 3,
+      "15.4px": 3,
+      "24px": 23,
+      "19.5px": 1,
+      "19.6px": 4,
+      "16px": 1
+    },
+    "letterSpacing": {},
+    "fontFamily": {
+      "LayGrotesk": 31,
+      "Teodor": 6
+    },
+    "fontWeight": {
+      "400": 37
+    },
+    "spacing": {
+      "14px": 2,
+      "4px": 2,
+      "6px": 8,
+      "-1px": 2,
+      "4.2px": 4
+    },
+    "radius": {
+      "4px": 4,
+      "3.35544e+07px": 1
+    },
+    "shadow": {},
+    "transition": {
+      "0s": 78,
+      "0.45s": 1,
+      "0.3s": 1
+    },
+    "easing": {
+      "ease": 78,
+      "cubic-bezier(0.65, 0, 0.35, 1)": 1,
+      "cubic-bezier(0.4, 0, 0.2, 1)": 1
+    },
+    "colorText": {
+      "rgb(0, 0, 0)": 35,
+      "rgb(255, 255, 255)": 2
+    },
+    "colorBg": {
+      "rgba(237, 237, 237, 0.5)": 4,
+      "rgb(0, 0, 0)": 1,
+      "rgb(255, 255, 255)": 2
+    },
+    "animation": {}
+  },
+  "canvases": [
+    {
+      "w": 1440,
+      "h": 900
+    }
+  ],
+  "textNodes": 53,
+  "sections": [
+    900
+  ],
+  "container": [
+    1440,
+    1440
+  ],
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 900,
+  "fontsLoaded": [
+    "LayGrotesk 500",
+    "Teodor 300",
+    "Teodor 400"
+  ],
+  "weights": {
+    "js": 428,
+    "css": 155,
+    "image": 838,
+    "font": 141,
+    "total": 19868
+  }
+}

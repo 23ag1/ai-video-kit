@@ -1,0 +1,16 @@
+[
+  {
+    "file": "examples/07-one-drop-murmuration/murmuration-kadr.jpg",
+    "project": "07-one-drop-murmuration",
+    "what": "Кадр: стая птиц садится в водяной знак «23AG» на белом фоне",
+    "made_with": "Кодом: ASCII-птицы (2587 частиц) на WebGL/Canvas, страница film.html с FILM.renderFrame(t), рендер Playwright + ffmpeg через pipe; генеративных моделей нет",
+    "source": "~/films/one-drop/assets/murmuration/murmuration-23ag.mp4 (t=21 с)"
+  },
+  {
+    "file": "examples/07-one-drop-murmuration/murmuration-5s.mp4",
+    "project": "07-one-drop-murmuration",
+    "what": "Отрывок 5 с: стая летит и складывается в буквы «23AG» (без звука)",
+    "made_with": "Кодом: ASCII-птицы (2587 частиц) на WebGL/Canvas, страница film.html с FILM.renderFrame(t), рендер Playwright + ffmpeg через pipe; генеративных моделей нет",
+    "source": "~/films/one-drop/assets/murmuration/murmuration-23ag.mp4 (14,5–19,5 с)"
+  }
+]

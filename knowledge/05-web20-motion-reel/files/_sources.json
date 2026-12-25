@@ -1,0 +1,152 @@
+[
+ {
+  "file": "files/showcase-CLAUDE.md",
+  "source": "~/films/showcase/CLAUDE.md",
+  "what": "Dev Notes проекта: все чанки v4, вертикаль, QA-инструменты, решения по сценам (главный документ)"
+ },
+ {
+  "file": "files/v4_scheme.json",
+  "source": "~/films/showcase/v4_scheme.json",
+  "what": "Схема клипа: правила + чанки по ~15 с + сцены (время, строка, идея, зачем)"
+ },
+ {
+  "file": "files/web20.sync.json",
+  "source": "~/films/showcase/music/user/web20.sync.json",
+  "what": "Точная синхронизация трека: kicks, snares, слова, смешки (формат для нового трека)"
+ },
+ {
+  "file": "files/scripts/render.mjs",
+  "source": "~/films/showcase/render.mjs",
+  "what": "Один кадр моментa: Playwright Chrome + WebGL2 (angle=metal) -> PNG"
+ },
+ {
+  "file": "files/scripts/frames4.mjs",
+  "source": "~/films/showcase/frames4.mjs",
+  "what": "Рендер диапазона кадров t0..t1 в JPEG через window.renderAt(t) (первый чанк)"
+ },
+ {
+  "file": "files/scripts/frames4c3.mjs",
+  "source": "~/films/showcase/frames4c3.mjs",
+  "what": "То же для чанка 3 (pre-roll для afterimage)"
+ },
+ {
+  "file": "files/scripts/frames4c5.mjs",
+  "source": "~/films/showcase/frames4c5.mjs",
+  "what": "То же для чанка 5 (PRE env, WH для вертикали)"
+ },
+ {
+  "file": "files/scripts/finish_c5.sh",
+  "source": "~/films/showcase/finish_c5.sh",
+  "what": "Кодирование чанка: проверка на ошибки, tmp-имя, копии в Desktop/Movies, полный фильм"
+ },
+ {
+  "file": "files/scripts/finish_c3v2.sh",
+  "source": "~/films/showcase/finish_c3v2.sh",
+  "what": "Кодирование чанка 3 v2"
+ },
+ {
+  "file": "files/scripts/mont.sh",
+  "source": "~/films/showcase/mont.sh",
+  "what": "Контактный лист кадров (montage)"
+ },
+ {
+  "file": "files/scripts/build_frames.sh",
+  "source": "~/films/showcase/build_frames.sh",
+  "what": "Пересборка стиль-кадров фазы 1"
+ },
+ {
+  "file": "files/scripts/render_all4.sh",
+  "source": "~/films/showcase/render_all4.sh",
+  "what": "Пакетный рендер"
+ },
+ {
+  "file": "files/gen/gen.py",
+  "source": "~/films/showcase/assets/gen/gen.py",
+  "what": "txt2img Z-Image Turbo GGUF Q8 через ComfyUI API + лог в LOG.json (граф нод внутри)"
+ },
+ {
+  "file": "files/gen/jobs.json",
+  "source": "~/films/showcase/assets/gen/jobs.json",
+  "what": "Банк промптов: «WEB 2.0» хром, первые наборы"
+ },
+ {
+  "file": "files/gen/jobs6.json",
+  "source": "~/films/showcase/assets/gen/jobs6.json",
+  "what": "Банк промптов: ночные found-photo (купола, метро, рыбы, девушки)"
+ },
+ {
+  "file": "files/gen/jobs7.json",
+  "source": "~/films/showcase/assets/gen/jobs7.json",
+  "what": "Банк промптов: лиминальные подземные переходы/лестницы"
+ },
+ {
+  "file": "files/gen/jobs_c5.json",
+  "source": "~/films/showcase/assets/gen/jobs_c5.json",
+  "what": "Банк промптов: аватары вебкамеры 2006"
+ },
+ {
+  "file": "files/gen/upscale.py",
+  "source": "~/films/showcase/assets/gen/up2k/upscale.py",
+  "what": "Апскейл 4x Remacri через spandrel на MPS, тайлами 256"
+ },
+ {
+  "file": "files/globe/seg2.py",
+  "source": "~/films/showcase/assets/wikiglobe/v8/seg2.py",
+  "what": "Сегментация швов фото-глобуса (skeleton + OpenCV)"
+ },
+ {
+  "file": "files/globe/flat.py",
+  "source": "~/films/showcase/assets/wikiglobe/v8/flat.py",
+  "what": "Развёртка эквиректангуляра для глобуса"
+ },
+ {
+  "file": "files/engine/reel.js",
+  "source": "~/films/showcase/src/reel.js",
+  "what": "Страница-рендерер: window.seek/renderAt/READY"
+ },
+ {
+  "file": "files/engine/reel4.js",
+  "source": "~/films/showcase/src/v4/reel4.js",
+  "what": "Страница чанка с таймлайном"
+ },
+ {
+  "file": "files/engine/timeline4.js",
+  "source": "~/films/showcase/src/v4/timeline4.js",
+  "what": "Таймлайн чанка: события, глитч-обвязка"
+ },
+ {
+  "file": "files/engine/ascii3d.js",
+  "source": "~/films/showcase/src/v4/ascii3d.js",
+  "what": "3D ASCII: SDF/меш через ASCII-проход, постоянный размер ячейки"
+ },
+ {
+  "file": "files/engine/ascii_lib.js",
+  "source": "~/films/showcase/src/v4/ascii_lib.js",
+  "what": "Библиотека ASCII-рампы"
+ },
+ {
+  "file": "files/engine/c3_fx.js",
+  "source": "~/films/showcase/src/v4/c3_fx.js",
+  "what": "Набор глитчей (tear, split и т. д.)"
+ },
+ {
+  "file": "files/engine/port1.js",
+  "source": "~/films/showcase/src/v4/port1.js",
+  "what": "Хелперы вертикали (H>W)"
+ },
+ {
+  "file": "files/vertical/assemble_vertical.py",
+  "source": "~/Documents/Codex/2026-10-17/new-chat/work/assemble_vertical.py",
+  "what": "Сборка вертикали 9:16 из кусков по индексу кадра"
+ },
+ {
+  "file": "files/vertical/assembly.json",
+  "source": "~/Documents/Codex/2026-10-17/new-chat/work/assembly.json",
+  "what": "Карта: какой каталог кадров кормит какой диапазон"
+ },
+ {
+  "file": "files/vertical/stills.mjs",
+  "source": "~/Documents/Codex/2026-10-17/new-chat/work/stills.mjs",
+  "what": "Стиллы для проверки вертикали"
+ }
+]

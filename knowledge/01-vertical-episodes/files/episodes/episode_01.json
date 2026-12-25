@@ -1,0 +1,123 @@
+{
+  "id": "ep01_sestra",
+  "title": "Я сказал сестре, что её сын не от мужа",
+  "style_suffix": "shot on a phone camera, available light, slightly off-kilter framing, mundane interior, muted desaturated palette, visible grain, no people's faces, amateur snapshot, not cinematic",
+  "negative": "faces, portrait, smiling, professional photography, cinematic lighting, poster, text, watermark",
+  "seed": 4417,
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "tts": {
+    "voice": "eugene"
+  },
+  "audio": {
+    "ambience_gain": 0.22,
+    "layers": [
+      {
+        "synth": "room",
+        "gain": 0.55
+      },
+      {
+        "synth": "murmur",
+        "gain": 0.3
+      },
+      {
+        "synth": "air",
+        "gain": 0.2
+      }
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 3.0,
+      "type": "text",
+      "text": "Я сказал сестре,\nчто её сын\nне от её мужа",
+      "vo": "Я сказал сестре, что её сын не от Артёма."
+    },
+    {
+      "n": 2,
+      "dur": 2.5,
+      "type": "image",
+      "prompt": "empty banquet hall before guests arrive, long tables with white cloths, folded napkins, nobody present, harsh ceiling light",
+      "vo": "Прямо во время тоста.",
+      "move": "in"
+    },
+    {
+      "n": 3,
+      "dur": 3.5,
+      "type": "image",
+      "prompt": "close view of a woman's hands fastening the back of a pale dress, shot from behind, shoulders only, cropped above the neck, hotel room",
+      "vo": "Она знала это шесть лет. Артём не знал.",
+      "move": "out"
+    },
+    {
+      "n": 4,
+      "dur": 3.5,
+      "type": "image",
+      "prompt": "keys and a folded sheet of paper lying face down on a kitchen table next to a cold cup of tea, only the blank reverse side of the paper visible, no writing, no print, no letters anywhere, morning light",
+      "vo": "Он купил им квартиру и оформил на неё.",
+      "move": "in"
+    },
+    {
+      "n": 5,
+      "dur": 3.5,
+      "type": "image",
+      "prompt": "child's backpack and small shoes by a hallway door, adult coat hanging above, early morning, dim",
+      "vo": "Он возил Мишу в сад каждое утро. Шесть лет.",
+      "move": "left"
+    },
+    {
+      "n": 6,
+      "dur": 4.0,
+      "type": "image",
+      "prompt": "a single raised champagne glass photographed from below against a blank ceiling, empty banquet hall, deserted room, no people anywhere, no bodies, no hands, only the glass and empty chairs",
+      "vo": "Потом я встал с бокалом и сказал: за Артёма, который растит чужого ребёнка.",
+      "move": "in"
+    },
+    {
+      "n": 7,
+      "dur": 2.0,
+      "type": "black",
+      "vo": "",
+      "hold": true
+    },
+    {
+      "n": 8,
+      "dur": 3.5,
+      "type": "image",
+      "prompt": "narrow corridor with a door left ajar, banquet hall light spilling from behind, empty chair pushed aside",
+      "vo": "Сестра не закричала. Она просто вышла.",
+      "move": "out"
+    },
+    {
+      "n": 9,
+      "dur": 3.0,
+      "type": "image",
+      "prompt": "a tipped-over glass on a white tablecloth, spreading wet stain, single chair pushed back, nobody around",
+      "vo": "Гости доедали молча.",
+      "move": "in"
+    },
+    {
+      "n": 10,
+      "dur": 4.0,
+      "type": "image",
+      "prompt": "empty banquet hall after the event, chairs stacked crooked, crumpled napkins on the floor, one light still on",
+      "vo": "Мне говорят, я разрушил семью. Я думаю, семьи там не было.",
+      "move": "out"
+    },
+    {
+      "n": 11,
+      "dur": 2.5,
+      "type": "text",
+      "text": "Что бы сделал ты?",
+      "vo": ""
+    }
+  ]
+}

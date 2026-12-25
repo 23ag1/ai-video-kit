@@ -1,0 +1,12 @@
+[
+ {
+  "file": "files/memory-calligraphy-skill.md",
+  "source": "~/.claude/projects/-Users-a1/memory/calligraphy-skill.md",
+  "what": "заметка автора: состояние скилла, замеры читаемости, слабые места"
+ },
+ {
+  "file": "files/memory-feedback-calligraphy-just-fix.md",
+  "source": "~/.claude/projects/-Users-a1/memory/feedback-calligraphy-just-fix.md",
+  "what": "правило: не задавать лишних вопросов, чинить до плавности"
+ }
+]

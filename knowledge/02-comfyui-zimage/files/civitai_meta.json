@@ -1,0 +1,677 @@
+{
+ "2674760": {
+  "version": "Skin Texture ZTurbo v4.5",
+  "model": "Realistic Skin Texture style (Detailed Skin) XL + SD1.5 + F1D + Pony + Illu + ZIT + ZIB",
+  "modelId": 580857,
+  "base": "ZImageTurbo",
+  "words": [
+   "incredibly lifelike",
+   "cinematic",
+   "detailed",
+   "sharp",
+   "fine texture",
+   "Hyperrealistic",
+   "photorealistic"
+  ],
+  "nsfw": 13,
+  "sizeKB": 166140.4375,
+  "file": "skin texture Photorealistic style v4.5.safetensors",
+  "sha": "CE8B97F13563B64C57FF5DE22599C3E137A3E3937B9D4135A92F23CEF7450623",
+  "url": "https://civitai.com/api/download/models/2674760?fileId=2561406"
+ },
+ "2534692": {
+  "version": "Hands zit v2.1",
+  "model": "Hands XL + SD 1.5 + F1D + Pony + Illustrious + zit + ZIB",
+  "modelId": 200255,
+  "base": "ZImageTurbo",
+  "words": [
+   "cinematic realistic style",
+   "detailed",
+   "hand"
+  ],
+  "nsfw": 13,
+  "sizeKB": 166140.4375,
+  "file": "Hands v2.1.safetensors",
+  "sha": "4DC0CE8F1346EC00D12014BA273A824782E102C062B7BB4FAA91270F26B970BD",
+  "url": "https://civitai.com/api/download/models/2534692?fileId=2422570"
+ },
+ "2577477": {
+  "version": "Perfection zit v1.1",
+  "model": "Detailed Perfection style (Hands + Feet + Face + Body + All in one) XL + F1D + SD1.5 + Pony + Illu + zit + zib",
+  "modelId": 411088,
+  "base": "ZImageTurbo",
+  "words": [
+   "ultra detailed",
+   "cinematic",
+   "detailed photorealistic cinematic style",
+   "detailed skin pore",
+   "realism style",
+   "incredibly lifelike",
+   "incredibly lifelike cinematic style",
+   "sharp",
+   "realistic style"
+  ],
+  "nsfw": 31,
+  "sizeKB": 166140.4375,
+  "file": "Hands + Feet + skin v1.1.safetensors",
+  "sha": "936382643BE0F6AB4FDEDFAEBDED4B1BCAB82DE35288DA213B56D64F34C53F92",
+  "url": "https://civitai.com/api/download/models/2577477?fileId=2464717"
+ },
+ "2617751": {
+  "version": "ZIT v5 (Real Life)",
+  "model": "Realistic Snapshot (Z-Image-Turbo + Krea 2)",
+  "modelId": 2268008,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 15,
+  "sizeKB": 166140.3984375,
+  "file": "RealisticSnapshot-Zimage-Turbov5.safetensors",
+  "sha": "182D7F92475B8D7F792203127738D31270403E86E007FDC7792D324A3406E556",
+  "url": "https://civitai.com/api/download/models/2617751?fileId=2505151"
+ },
+ "2524532": {
+  "version": "Z-Image Turbo v1.0",
+  "model": "Amateur Photography",
+  "modelId": 652699,
+  "base": "ZImageTurbo",
+  "words": [
+   "A photo taken by the photographer Deedeemegadoodo, raw, unedited"
+  ],
+  "nsfw": 1,
+  "sizeKB": 332220.7421875,
+  "file": "amateur_photography_zimage_v1.safetensors",
+  "sha": "6A21A77A5C4AA679A1921C903E52ECB065A5833EFF5CFAE4078CD8FB8181E6B0",
+  "url": "https://civitai.com/api/download/models/2524532?fileId=2412274"
+ },
+ "2501671": {
+  "version": "v1.0",
+  "model": "Z-Image-Professional-Photographer-LoRA",
+  "modelId": 2222143,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 1,
+  "sizeKB": 664381.8515625,
+  "file": "Z-Image-Professional_Photographer_3500.safetensors",
+  "sha": "5BC2259A37119BF007FBD0822E0C59E3E585644C4667875AAE63E9923ADDC65B",
+  "url": "https://civitai.com/api/download/models/2501671?fileId=2389748"
+ },
+ "2456725": {
+  "version": "v1.0 Z-Image Turbo",
+  "model": "2000s Analog Core",
+  "modelId": 1134895,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 13,
+  "sizeKB": 83100.421875,
+  "file": "HI8.safetensors",
+  "sha": "51F37CFE4466ED57ED04E1690DD6B3C409F1DC76C31D3DFF7148FF002F5CB00A",
+  "url": "https://civitai.com/api/download/models/2456725?fileId=2346299"
+ },
+ "2466153": {
+  "version": "v0.2",
+  "model": "35mm Photo - Flux/Z-Turbo",
+  "modelId": 660731,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 31,
+  "sizeKB": 166140.8828125,
+  "file": "Z-TURBO_Photography_35mmPhoto_1536.safetensors",
+  "sha": "677E30C53F297904A8CB4ADB3B3154F661C59256B34A3FB9B4A9A481A4FB47FF",
+  "url": "https://civitai.com/api/download/models/2466153?fileId=2354765"
+ },
+ "2452071": {
+  "version": "v1.0 Z-Image Turbo",
+  "model": "Lenovo UltraReal",
+  "modelId": 1662740,
+  "base": "ZImageTurbo",
+  "words": [
+   "l3n0v0"
+  ],
+  "nsfw": 15,
+  "sizeKB": 83100.4296875,
+  "file": "lenovo_z.safetensors",
+  "sha": "B77465F098A65455364D1118A0C2465091F38FA3CED7CFB64BE7AC123EC0E773",
+  "url": "https://civitai.com/api/download/models/2452071?fileId=2343134"
+ },
+ "2508741": {
+  "version": "ZImageTurbo",
+  "model": "Hyperdetailed Colored Pencil",
+  "modelId": 1155749,
+  "base": "ZImageTurbo",
+  "words": [
+   "ArsMJStyle, Colored pencil hyperdetailed realism"
+  ],
+  "nsfw": 5,
+  "sizeKB": 166140.8671875,
+  "file": "HyperDetailedColoredPencilZ_000003000.safetensors",
+  "sha": "7972610FCF266B6AC630DDADBADDC94E32C6A13FBAB6A20F30A189C0B90A73CB",
+  "url": "https://civitai.com/api/download/models/2508741?fileId=2396715"
+ },
+ "2622701": {
+  "version": "v3.2 [z-image-turbo]",
+  "model": "Aesthetic Quality Modifiers - Masterpiece",
+  "modelId": 929497,
+  "base": "ZImageTurbo",
+  "words": [
+   "masterpiece",
+   "very aesthetic"
+  ],
+  "nsfw": 13,
+  "sizeKB": 170003.0546875,
+  "file": "zimage_masterpieces_v3.2.safetensors",
+  "sha": "3976B7E3C3362FE7F38C8045064BF646352A5B55045F6B77D5E0D36DA9D71A9C",
+  "url": "https://civitai.com/api/download/models/2622701?fileId=2510297"
+ },
+ "2448896": {
+  "version": "v1.0",
+  "model": "Z-Image Anime 01",
+  "modelId": 2174642,
+  "base": "ZImageTurbo",
+  "words": [
+   "anime style"
+  ],
+  "nsfw": 15,
+  "sizeKB": 166140.828125,
+  "file": "z-image-anime-01.safetensors",
+  "sha": "3F5D87A79BC4E567666B2882155606617C4781C540EEDA3FB07C4917664F1C17",
+  "url": "https://civitai.com/api/download/models/2448896?fileId=2340064"
+ },
+ "2448658": {
+  "version": "v1.0",
+  "model": "Z-Image 2.5D Anime 01",
+  "modelId": 2174436,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 15,
+  "sizeKB": 166140.828125,
+  "file": "z-image-anime-2.5D-01.safetensors",
+  "sha": "881C9E9D3AB2710F72EA3D84BDEEAD4D7A4F7A38BF89B581B4A77F3A60055B29",
+  "url": "https://civitai.com/api/download/models/2448658?fileId=2339834"
+ },
+ "2540433": {
+  "version": "v2.52 - Dream",
+  "model": "[Z Image Turbo] Anime Style Lora",
+  "modelId": 2186398,
+  "base": "ZImageTurbo",
+  "words": [
+   "anime style",
+   "illustrious style"
+  ],
+  "nsfw": 15,
+  "sizeKB": 166140.4375,
+  "file": "hina_zImageTurbo_anime_v2.52-dream.safetensors",
+  "sha": "E648DBAEB6AB8E589B4D148CB13656E13212F40F3F351678E2C966D52088643D",
+  "url": "https://civitai.com/api/download/models/2540433?fileId=2428540"
+ },
+ "2448521": {
+  "version": "v1.0 Z-Image Turbo",
+  "model": "Krea2+Qwen2511+Z-Image Illustria Anime 01",
+  "modelId": 2174309,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 6,
+  "sizeKB": 166140.828125,
+  "file": "z-image-illustria-01.safetensors",
+  "sha": "511F2C1F0D87164E0825E3319743FC60B9F3924EF1A0A7767662FF85354AD726",
+  "url": "https://civitai.com/api/download/models/2448521?fileId=2339689"
+ },
+ "2459399": {
+  "version": "Z-IMAGE TURBO",
+  "model": "Neurocore Anime Shadow Circuit by ChronoKnight - [FLUX, IL, ZIT, FLUX2 KLEIN 9B]",
+  "modelId": 938811,
+  "base": "ZImageTurbo",
+  "words": [
+   "in the style of cksc,"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166140.875,
+  "file": "ck-NeurocoreShadowCircuit-ZIT_000003000.safetensors",
+  "sha": "4169CD3F291C26054CF55120F4E0F2BE1119C7BE169AA50B82309513A4EA5C55",
+  "url": "https://civitai.com/api/download/models/2459399?fileId=2348010"
+ },
+ "2463751": {
+  "version": "ZImageTurbo",
+  "model": "Retro Sci-fi 90's anime style Krea2/IllustriousXL/Anima/ZImageTurbo/Flux/Chroma",
+  "modelId": 912942,
+  "base": "ZImageTurbo",
+  "words": [
+   "retro_scifi_90s, retro_artstyle, retro, cyberpunk,"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166140.8984375,
+  "file": "retro_scifi-90s_anime_style_Z_image_turbo.safetensors",
+  "sha": "4A61E425C6A4FB54B442EB1528D8F3CD251D353F1096BF38FF6CDFFEB057AB4D",
+  "url": "https://civitai.com/api/download/models/2463751?fileId=2352300"
+ },
+ "2534815": {
+  "version": "Dark Katana",
+  "model": "Anime art",
+  "modelId": 832858,
+  "base": "ZImageTurbo",
+  "words": [
+   "DarKata style"
+  ],
+  "nsfw": 5,
+  "sizeKB": 83099.9453125,
+  "file": "Dark Katana E8.safetensors",
+  "sha": "D0C8BF8C1386B22A5FB39F213DA6C3EE65E453EBBAE5DCFEA7518B1AFF59427C",
+  "url": "https://civitai.com/api/download/models/2534815?fileId=2422691"
+ },
+ "2504197": {
+  "version": "ZiT Detailed Anime",
+  "model": "Velvet's Mythic Fantasy Styles | Flux + Pony + illustrious + ZiT + Anima + Krea2",
+  "modelId": 599757,
+  "base": "ZImageTurbo",
+  "words": [
+   "D3tailed4nime"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166140.3984375,
+  "file": "ZiTD3tailed4nime.safetensors",
+  "sha": "99A6767B4D90BB71D94D8585A4EE00AD70C9EBB87F10B272CB05C786A94C505C",
+  "url": "https://civitai.com/api/download/models/2504197?fileId=2392210"
+ },
+ "2466747": {
+  "version": "ZiT Anime Lines",
+  "model": "Velvet's Mythic Fantasy Styles | Flux + Pony + illustrious + ZiT + Anima + Krea2",
+  "modelId": 599757,
+  "base": "ZImageTurbo",
+  "words": [
+   "An1meL1nes"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166140.3984375,
+  "file": "ZiTAn1meL1nes.safetensors",
+  "sha": "048C23AE326BFB376FC21CADD731CC4A82671E0A028A2C77FE2AC12F347803D9",
+  "url": "https://civitai.com/api/download/models/2466747?fileId=2355335"
+ },
+ "2494747": {
+  "version": "Z-IMAGE-TURBO",
+  "model": "Definitive Disney Studios - STYLE - Z-IMAGE TURBO | Illustrious XL | PONY | FLUX | - by YeiyeiArt",
+  "modelId": 404277,
+  "base": "ZImageTurbo",
+  "words": [
+   "DisneyIZT,,",
+   "This image is a Disney-Pixar 3D animation style, featuring a stylized, cartoon character, high detailed, ultra 4k, masterpiece,,"
+  ],
+  "nsfw": 5,
+  "sizeKB": 166140.3828125,
+  "file": "Disney_IZT_ATK_V1_000000750.safetensors",
+  "sha": "21ECC12DCD186C8FAB92206E394F7646D148A8A9D52C330C1ECF863947DD848C",
+  "url": "https://civitai.com/api/download/models/2494747?fileId=2382803"
+ },
+ "2616765": {
+  "version": "v2.1 [z-image-turbo]",
+  "model": "Flat Color - Style",
+  "modelId": 1132089,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 1,
+  "sizeKB": 170003.0546875,
+  "file": "zimage_flat_color_v2.1.safetensors",
+  "sha": "B9875B45FB9E77C50C18BAA36682BC675FAE28E4DF7FA2534B89170C5103D60B",
+  "url": "https://civitai.com/api/download/models/2616765?fileId=2504174"
+ },
+ "2550398": {
+  "version": "Opus V",
+  "model": "Comic book | Tome 1",
+  "modelId": 830230,
+  "base": "ZImageTurbo",
+  "words": [
+   "cinematic comic-book artistry style"
+  ],
+  "nsfw": 5,
+  "sizeKB": 83099.9453125,
+  "file": "Com Book E7 ZIT.safetensors",
+  "sha": "A219AC7D9F11ECB78D1DE3E0EC7A24A4FD88651048BBFEB9C8C654ADC205F9C1",
+  "url": "https://civitai.com/api/download/models/2550398?fileId=2438743"
+ },
+ "2540371": {
+  "version": "Pixar zit v2.1",
+  "model": "Pixar 3D cinematic style F1D + Pony + Illu + zit",
+  "modelId": 1681943,
+  "base": "ZImageTurbo",
+  "words": [
+   "Pixar cinematic style",
+   "3D cinematic film style"
+  ],
+  "nsfw": 13,
+  "sizeKB": 166140.4375,
+  "file": "Pixar style v2.1.safetensors",
+  "sha": "4755166DEC160A051751609AF4976E01BF24BED0E27D5396E6558D8F3B2397C9",
+  "url": "https://civitai.com/api/download/models/2540371?fileId=2428489"
+ },
+ "2473453": {
+  "version": "Z-Image-Turbo v1.0",
+  "model": "Animation Shot ✨",
+  "modelId": 883914,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 5,
+  "sizeKB": 166140.859375,
+  "file": "zy_AnimationShot_ZIT.safetensors",
+  "sha": "EF8B7A327BA994BA421A739969BF19E41FE7F593B8F231A23CCD06E9C0DBD66A",
+  "url": "https://civitai.com/api/download/models/2473453?fileId=2362088"
+ },
+ "2690276": {
+  "version": "ZIT",
+  "model": "Z Image ToonZ style by Loonalone",
+  "modelId": 2392626,
+  "base": "ZImageTurbo",
+  "words": [
+   "toonz"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166140.8671875,
+  "file": "Loonalone's ToonZ style.safetensors",
+  "sha": "B3A95740ABBF542EC5C59E666847A69B07BC5E91C544A5B865A576D65D6A6210",
+  "url": "https://civitai.com/api/download/models/2690276?fileId=2576064"
+ },
+ "2451323": {
+  "version": "v1.0",
+  "model": "Z-Image - \"LucasArts Style\" (1990s PC Adventure Games) - Z-Image LoRA",
+  "modelId": 2176812,
+  "base": "ZImageTurbo",
+  "words": [
+   "lcsrts gamestyle"
+  ],
+  "nsfw": 3,
+  "sizeKB": 209325.28125,
+  "file": "z-image-Lucasarts Artstyle - (Trigger is lcsrts gamestyle).safetensors",
+  "sha": "864DBF191385597A710D28CD2A257C7866629B425267C39E06B81C7FA272B7DD",
+  "url": "https://civitai.com/api/download/models/2451323?fileId=2342454"
+ },
+ "2465544": {
+  "version": "v1.0 | Zimage",
+  "model": "Mobile Kid Game Style",
+  "modelId": 774483,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 1,
+  "sizeKB": 166140.8359375,
+  "file": "carrtoon.safetensors",
+  "sha": "44419CB0F12DF55A3D64DDD3EC25EC07DE35F1B6364DC969D62902320636FE59",
+  "url": "https://civitai.com/api/download/models/2465544?fileId=2354137"
+ },
+ "2459873": {
+  "version": "ZIT v1.0",
+  "model": "3D Stylized Style",
+  "modelId": 1359013,
+  "base": "ZImageTurbo",
+  "words": [
+   "3dc4r1c4tur3, highly detailed stylized 3D cartoon character of"
+  ],
+  "nsfw": 5,
+  "sizeKB": 166140.90625,
+  "file": "Stylized 3D ZIT_000001176.safetensors",
+  "sha": "0404C5D2F5304A4E5111B7229BA59E534DE20D9C4EEB9F78BBEAB5F049E31981",
+  "url": "https://civitai.com/api/download/models/2459873?fileId=2348287"
+ },
+ "2486057": {
+  "version": "ZImageTurbo",
+  "model": "3D Game CG",
+  "modelId": 1532972,
+  "base": "ZImageTurbo",
+  "words": [
+   "ultra-high resolution game rendering ray-traced image",
+   "超高解析度遊戲渲染光追圖片"
+  ],
+  "nsfw": 3,
+  "sizeKB": 20819.578125,
+  "file": "3D_GAMECG_slider_z_v1.safetensors",
+  "sha": "81EE2E95E5CF6D9DD6B388F1FA706DDC952E488328E4A17C2AE60B25E5E077B4",
+  "url": "https://civitai.com/api/download/models/2486057?fileId=2374402"
+ },
+ "2653222": {
+  "version": "Unreal Engine zit v2.1",
+  "model": "Unreal Engine style F1D + XL + SD1.5 + zit",
+  "modelId": 383452,
+  "base": "ZImageTurbo",
+  "words": [
+   "cinematic style",
+   "Unreal Engine",
+   "3d",
+   "3d model",
+   "3d render"
+  ],
+  "nsfw": 13,
+  "sizeKB": 166140.4375,
+  "file": "unreal engine style v2.1.safetensors",
+  "sha": "E4438C94E3EA8719AF386E008196AFAB1B9F341C0BD7FCD6C59C098ABA010067",
+  "url": "https://civitai.com/api/download/models/2653222?fileId=2541051"
+ },
+ "2500612": {
+  "version": "-Z-IMAGE TURBO-",
+  "model": "Character Design Sheet (HELPER) (3-PERSPECTIVES)+(COLOR PALETTE) - Z-IMAGE TURBO | Illustrious XL | FLUX | XL PONY | SD 1.5 - by YeiyeiArt",
+  "modelId": 100435,
+  "base": "ZImageTurbo",
+  "words": [
+   "CharacterDesignIZT,,"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166140.390625,
+  "file": "CharacterDesign-IZT-V1.safetensors",
+  "sha": "B316B482539187EFFBA867514F0D9DB279279D738FBAE48BE5928A4E558B76EB",
+  "url": "https://civitai.com/api/download/models/2500612?fileId=2388655"
+ },
+ "2561406": {
+  "version": "ZImageTurbo",
+  "model": "DnD Darkest Fantasy",
+  "modelId": 637882,
+  "base": "ZImageTurbo",
+  "words": [
+   "dnddarkestfantasy"
+  ],
+  "nsfw": 7,
+  "sizeKB": 83100.3984375,
+  "file": "DnDDarkestFantasyZ.safetensors",
+  "sha": "ACF154C64B4CA7D8DB702B610FECF7EA5AD726F28410975A687DD110FB37EF76",
+  "url": "https://civitai.com/api/download/models/2561406?fileId=2449678"
+ },
+ "2579449": {
+  "version": "ZIT - Dark Fantasy - Mk.1",
+  "model": "Raz's Fantasy Style [FLUX+ZIT]",
+  "modelId": 2242801,
+  "base": "ZImageTurbo",
+  "words": [
+   "raz'sdarkfantasystyle-zit-mk.1"
+  ],
+  "nsfw": 7,
+  "sizeKB": 166140.3984375,
+  "file": "ZIT - Raz's  Dark Fantasy Style - Mk.1.safetensors",
+  "sha": "F848C7866F1438A82CD72397C19DCA429A9808542886E4B6E6C72ADB116A5212",
+  "url": "https://civitai.com/api/download/models/2579449?fileId=2466632"
+ },
+ "2458263": {
+  "version": "Experimental",
+  "model": "Arcane Violet | Style Lora",
+  "modelId": 2183167,
+  "base": "ZImageTurbo",
+  "words": [
+   "purpl3gr1m"
+  ],
+  "nsfw": 15,
+  "sizeKB": 166140.3984375,
+  "file": "Arcane Violet.safetensors",
+  "sha": "C04F6FDB5D8DD43E84F5C65A7E504141F71BFAEB6DC0F747C0E8F30710CEC82B",
+  "url": "https://civitai.com/api/download/models/2458263?fileId=2347298"
+ },
+ "2550731": {
+  "version": "ZIT",
+  "model": "Stylized Textures (Game Asset) [ZIT]",
+  "modelId": 503877,
+  "base": "ZImageTurbo",
+  "words": [
+   "A seamless tileable 2D texture pattern of  ---- Insert your prompt here ---- top-down flat view, perfectly tileable without edges, highly detailed leaf and brickwork, soft natural lighting, masterpiece, ultra-detailed, sharp focus,"
+  ],
+  "nsfw": 1,
+  "sizeKB": 176520.4296875,
+  "file": "StylizedTexture_ZIT.safetensors",
+  "sha": "600CF7989D6C0755FC686918669C95284652F2763C8CE0C45C2524F2FA01F560",
+  "url": "https://civitai.com/api/download/models/2550731?fileId=2439046"
+ },
+ "2455257": {
+  "version": "ZImage Turbo",
+  "model": "Low Poly Zelda 64: Ocarina of Time Style + Characters / Nintendo N64 Style",
+  "modelId": 573101,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 15,
+  "sizeKB": 166140.828125,
+  "file": "OOT64.safetensors",
+  "sha": "031F38E1C5555DFC03CB317C542283C3AE780E9F110183854F07D080F638B53C",
+  "url": "https://civitai.com/api/download/models/2455257?fileId=2345247"
+ },
+ "2547883": {
+  "version": "ZiT Realistic Fantasy",
+  "model": "Velvet's Mythic Fantasy Styles | Flux + Pony + illustrious + ZiT + Anima + Krea2",
+  "modelId": 599757,
+  "base": "ZImageTurbo",
+  "words": [
+   "R3alisticF"
+  ],
+  "nsfw": 1,
+  "sizeKB": 166140.3984375,
+  "file": "ZiTMythR3alisticF.safetensors",
+  "sha": "B4ED5275D14176A3AD4052090C54B7233756790F63AC02DE2C3F95D77DACB18A",
+  "url": "https://civitai.com/api/download/models/2547883?fileId=2436183"
+ },
+ "2608073": {
+  "version": "Diorama style ZIT",
+  "model": "Z Image DIORAMA style by Loonalone",
+  "modelId": 2318236,
+  "base": "ZImageTurbo",
+  "words": [],
+  "nsfw": 1,
+  "sizeKB": 166140.3984375,
+  "file": "loonalone_diorama.safetensors",
+  "sha": "5B56D9F9C619D867563CD18C3C55CDB9FF581AB6EEFB7B1A0909495B125A1290",
+  "url": "https://civitai.com/api/download/models/2608073?fileId=2567496"
+ },
+ "2539884": {
+  "version": "[UR] GemFX v2",
+  "model": "Ultra-Realist Style (Digital/CGI Illustrations)",
+  "modelId": 2192377,
+  "base": "ZImageTurbo",
+  "words": [
+   "gemfx"
+  ],
+  "nsfw": 15,
+  "sizeKB": 332221.140625,
+  "file": "gemfx_v2_dsv2_rank64_step8000.safetensors",
+  "sha": "9DAA21A1B79F7D8B283FF4E997D288A37DDD7D843BF60D9D981ED9C133076783",
+  "url": "https://civitai.com/api/download/models/2539884?fileId=2427956"
+ },
+ "2793131": {
+  "version": "10",
+  "model": "Illustration | Tome 1",
+  "modelId": 858800,
+  "base": "ZImageTurbo",
+  "words": [
+   "koumibouke art style"
+  ],
+  "nsfw": 13,
+  "sizeKB": 166142.015625,
+  "file": "Mike_Koubou_E10.safetensors",
+  "sha": "E837144C55AD6883933FC8BC31E5D633DB1563F321FA28971DCAD54DB33AE4B0",
+  "url": "https://civitai.com/api/download/models/2793131?fileId=2679180"
+ },
+ "2796296": {
+  "version": "7",
+  "model": "Watercolor painting",
+  "modelId": 749060,
+  "base": "ZImageTurbo",
+  "words": [
+   "VarcoterolV7 art style"
+  ],
+  "nsfw": 3,
+  "sizeKB": 166142.0234375,
+  "file": "Watercolor_V7_E10.safetensors",
+  "sha": "0AFE486EAD7976EAFF26B4B283835DFBC45FAC1932D9C5A404DF81A82E4CE49B",
+  "url": "https://civitai.com/api/download/models/2796296?fileId=2682297"
+ },
+ "2600027": {
+  "version": "ZImageTurbo",
+  "model": "Zen Ink Wash Sumi-e",
+  "modelId": 647926,
+  "base": "ZImageTurbo",
+  "words": [
+   "ArsMJStyle, Zen Ink Wash Sumi-e"
+  ],
+  "nsfw": 3,
+  "sizeKB": 83100.3984375,
+  "file": "ZenInkWashSumiEZ.safetensors",
+  "sha": "2657CB0747669A78FC2C59EA335F3768EB61E677E832BB29029B2B102EFD4AEF",
+  "url": "https://civitai.com/api/download/models/2600027?fileId=2487281"
+ },
+ "2587574": {
+  "version": "ZImageTurbo",
+  "model": "Impressionism",
+  "modelId": 545264,
+  "base": "ZImageTurbo",
+  "words": [
+   "ArsMJStyle, Impressionism"
+  ],
+  "nsfw": 3,
+  "sizeKB": 83100.390625,
+  "file": "ImpressionismZ_3000.safetensors",
+  "sha": "34F6D8D5B8CC6E0EF96521B3C84458790330A2A70AD0BF37F1FE7BFD7AC3680E",
+  "url": "https://civitai.com/api/download/models/2587574?fileId=2474976"
+ },
+ "2594229": {
+  "version": "ZImageTurbo",
+  "model": "Art Nouveau",
+  "modelId": 562604,
+  "base": "ZImageTurbo",
+  "words": [
+   "ArsMJStyle, art nouveau"
+  ],
+  "nsfw": 3,
+  "sizeKB": 83100.3828125,
+  "file": "ArtNoveauZ.safetensors",
+  "sha": "8BB3062065059BC04EA7239811C282BDCF68E69B06B8F2D5EA8A8B0A9BE939AF",
+  "url": "https://civitai.com/api/download/models/2594229?fileId=2481496"
+ },
+ "2603316": {
+  "version": "v1.0",
+  "model": "ZImage-Anime-Collage-Poster-Style-LoRA",
+  "modelId": 2313914,
+  "base": "ZImageTurbo",
+  "words": [
+   "Anime Art Collage Poster"
+  ],
+  "nsfw": 3,
+  "sizeKB": 83100.3984375,
+  "file": "ZImage-Anime-Collage-Poster-style-lora-3375.safetensors",
+  "sha": "99CB4FE9376D7517B58027DBAC44EE22FE8FF376FE34EFE650E594EC7A059F5A",
+  "url": "https://civitai.com/api/download/models/2603316?fileId=2490626"
+ },
+ "3017301": {
+  "version": "Opus VI-B",
+  "model": "Comics Factory | Tome 1",
+  "modelId": 1285927,
+  "base": "ZImageTurbo",
+  "words": [
+   "Bradhamel art style"
+  ],
+  "nsfw": 7,
+  "sizeKB": 166142.015625,
+  "file": "Comics_Factory_V6T1_E10.safetensors",
+  "sha": "AA437FEA662B993A6024245A0404A53473FCBC0D0124A72DDB930BA867AEBECD",
+  "url": "https://civitai.com/api/download/models/3017301?fileId=2896270"
+ },
+ "2502961": {
+  "version": "ZImageTurbo",
+  "model": "blueprint data sheet slider - leco train",
+  "modelId": 264505,
+  "base": "ZImageTurbo",
+  "words": [
+   "Industrial design, reference sheet, multiple views,"
+  ],
+  "nsfw": 5,
+  "sizeKB": 166140.9296875,
+  "file": "Industrial_Design_v1.safetensors",
+  "sha": "551499BAC0809AB48C8C04494CD674A8B628C1E0CD14BCBB2C7AB38C5F9E2E44",
+  "url": "https://civitai.com/api/download/models/2502961?fileId=2390981"
+ }
+}

@@ -1,0 +1,19 @@
+Настройки генерации по всем задачам проекта (число задач: настройки)
+79x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+9x {"loras": [["RealisticSnapshot-Zimage-Turbov5.safetensors", 0.65]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+6x {"loras": [["RealisticSnapshot v5 (default)", 0.5]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+6x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": 1.5, "hires_denoise": 0.28}
+6x {"loras": [["RealisticSnapshot v5 (default)", 0.55]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+5x {"loras": [["RealisticSnapshot v5 (default)", 0]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+2x {"loras": [["lenovo_z.safetensors", 0.4], ["RealisticSnapshot-Zimage-Turbov5.safetensors", 0.4], ["zit_skin_texture_v4.5.safetensors", 0.35]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["lenovo_z.safetensors", 0.45], ["RealisticSnapshot-Zimage-Turbov5.safetensors", 0.45]], "sampler": "res_multistep", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0]], "sampler": "euler", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": "euler", "scheduler": "simple", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0]], "sampler": "dpmpp_sde", "scheduler": "ddim_uniform", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": "dpmpp_sde", "scheduler": "ddim_uniform", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0]], "sampler": "euler", "scheduler": "beta", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": "euler", "scheduler": "beta", "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": null, "scheduler": null, "steps": null, "shift": null, "hires": 1.5, "hires_denoise": 0.4}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.65]], "sampler": "res_multistep", "scheduler": null, "steps": null, "shift": null, "hires": 1.5, "hires_denoise": 0.4}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.5]], "sampler": "res_multistep", "scheduler": null, "steps": null, "shift": null, "hires": null, "hires_denoise": null}
+1x {"loras": [["RealisticSnapshot v5 (default)", 0.8]], "sampler": "res_multistep", "scheduler": null, "steps": null, "shift": null, "hires": null, "hires_denoise": null}

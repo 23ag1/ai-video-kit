@@ -1,0 +1,3649 @@
+[
+ {
+  "file": "skills/music-visual/",
+  "project": "skills",
+  "what": "Скилл Claude Code «music-visual»: Playbook for making a frame-rendered music video / motion clip / visualiser for a track the owner supplies (first: «web 2.0» тёмный принц & silver gloria, Oct 2026). Use when the owner asks for a клип / визуал / моушн по",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/music-visual"
+ },
+ {
+  "file": "skills/cartoon-style/",
+  "project": "skills",
+  "what": "Скилл Claude Code «cartoon-style»: Define, build and compare VISUAL STYLES for the owner's code-only cartoon pipeline (Blender headless, no generative models). Use when the owner asks to create a new style, change how the film \"is drawn\", compare styles, ",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/cartoon-style"
+ },
+ {
+  "file": "skills/ink-wash-painting/",
+  "project": "skills",
+  "what": "Скилл Claude Code «ink-wash-painting»: Create high-quality Chinese ink-wash paintings (水墨 / 山水 / guohua / sumi-e style) of ANY subject as live browser art — landscapes, but also cities, markets, architecture close-ups (pagodas, temples), figures, animals, pla",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/ink-wash-painting"
+ },
+ {
+  "file": "skills/calligraphy/",
+  "project": "skills",
+  "what": "Скилл Claude Code «calligraphy»: Write any single Latin word as flourished script lettering (tattoo/Spencerian style with large interlocking ovals) and output a smooth vector SVG, with no font and no reference image. Use when the owner asks for a callig",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/calligraphy"
+ },
+ {
+  "file": "skills/episode/",
+  "project": "skills",
+  "what": "Скилл Claude Code «episode»: Превратить идею истории в манифест эпизода (JSON) и собрать вертикальный ролик. Использовать, когда пользователь описывает сюжет, признание или историю для короткого видео, просит \"сделай эпизод\", \"новый ролик\", \"собери ",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/Desktop/Проекты/tools/files/.claude/skills/episode"
+ },
+ {
+  "file": "skills/visual-taste/",
+  "project": "skills",
+  "what": "Скилл Claude Code «visual-taste»: Visual decisions and taste — how to choose typography, colour, rhythm, hierarchy and motion so the result does not look averaged. The signs of statistically average design and the way out of it, a narrow decision vocabul",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/visual-taste"
+ },
+ {
+  "file": "skills/site-teardown/",
+  "project": "skills",
+  "what": "Скилл Claude Code «site-teardown»: Reverse engineer any website into a complete build blueprint. Analyzes the HTML structure, fetches and extracts all animation/interaction code from the site's JavaScript, and pulls the complete design system from the CSS",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/films/one-drop/skills-src/site-teardown-skill"
+ },
+ {
+  "file": "skills/asset-fetch/",
+  "project": "skills",
+  "what": "Скилл Claude Code «asset-fetch»: Найти и скачать 3D-модели, HDRI и текстуры для Blender-сцены через API (Sketchfab, Poly Haven, ambientCG) — без браузера и кликов. Использовать всегда, когда для рендера, анимации или сцены нужен внешний ассет.",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/claude-harness/skills/asset-fetch"
+ },
+ {
+  "file": "skills/frontend-quality/",
+  "project": "skills",
+  "what": "Скилл Claude Code «frontend-quality»: A frontend quality standard — the working process, laws of interface behaviour, a 50-point rubric, mechanical checks in a real browser (layout, states, touch and gestures, the on-screen keyboard, double taps and stale re",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/frontend-quality"
+ },
+ {
+  "file": "skills/signature-web/",
+  "project": "skills",
+  "what": "Скилл Claude Code «signature-web»: Сайты уровня Awwwards и FWA — порядок работ, один сильный приём вместо мудрёжа, бюджеты производительности для тяжёлой графики и измерение движения. Использовать, когда нужен выразительный сайт с анимацией, скроллом, Web",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/claude-harness/skills/signature-web"
+ },
+ {
+  "file": "skills/frontend-performance/",
+  "project": "skills",
+  "what": "Скилл Claude Code «frontend-performance»: Frontend performance — how to reach 60 frames per second with the CPU throttled 20 times: the arithmetic of the frame budget, a measurement method on production builds, analysis attributed to functions through long-anima",
+  "made_with": "Claude Code skill (SKILL.md + скрипты)",
+  "source": "~/.claude/skills/frontend-performance (взят из набора в репозитории)"
+ },
+ {
+  "file": "knowledge/00-общее/README.md",
+  "project": "00-общее",
+  "what": "Общее: как автор делает ролики и картинки — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/00-общее/ресурсы-из-telegram.md",
+  "project": "00-общее",
+  "what": "Что посмотреть: посты из Telegram-каналов про вайб-кодинг (видео, картинки, 3D, голос)",
+  "made_with": "сводка с Мака",
+  "source": "~/Desktop/Медиа/ИИ-ролики/сводка-с-мака.md"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/README.md",
+  "project": "01-vertical-episodes",
+  "what": "01. Вертикальные ролики «истории из ИИ-картинок» (тру-крайм, городские легенды) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/ошибки.md",
+  "project": "01-vertical-episodes",
+  "what": "Ошибки и тупики: конвейер вертикальных роликов (Draw Things + ESpeech + ffmpeg) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/CLAUDE.md",
+  "project": "01-vertical-episodes",
+  "what": "Правила проекта: формат, стек, артефакты озвучки, приёмка, грабли, формат манифеста",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/README.md",
+  "project": "01-vertical-episodes",
+  "what": "Документ для проектирования платформы: что работает, чего нет, цифры, железо",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/README.md"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/build.py",
+  "project": "01-vertical-episodes",
+  "what": "CLI и порядок стадий конвейера",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/build.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/manifest.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: manifest",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/manifest.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/images.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: images",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/images.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/backend_dtcli.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: backend_dtcli",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_dtcli.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/backend_dtscript.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: backend_dtscript",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_dtscript.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/backend_drawthings.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: backend_drawthings",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_drawthings.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/backend_mflux.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: backend_mflux",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/backend_mflux.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/tts.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: tts",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/tts.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/tts_espeech.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: tts_espeech",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/tts_espeech.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/prosody.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: prosody",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/prosody.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/timeline.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: timeline",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/timeline.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/video.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: video",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/video.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/textcard.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: textcard",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/textcard.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/audio.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: audio",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/audio.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/ambience.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: ambience",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/ambience.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/shell.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: shell",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/shell.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/lint.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: lint",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/lint.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/qa.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: qa",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/qa.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/vision.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: vision",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/vision.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/pipeline/catalog.py",
+  "project": "01-vertical-episodes",
+  "what": "конвейер: catalog",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/pipeline/catalog.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/f5_synth.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: f5_synth",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/f5_synth.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/f5_check.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: f5_check",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/f5_check.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/selftest.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: selftest",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/selftest.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/report.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: report",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/report.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/batch.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: batch",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/batch.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/ab_compare.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: ab_compare",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/ab_compare.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/tools/qwen_synth.py",
+  "project": "01-vertical-episodes",
+  "what": "инструмент: qwen_synth",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/tools/qwen_synth.py"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/assets/stress.json",
+  "project": "01-vertical-episodes",
+  "what": "общий словарь ударений сериала (ruaccent не знает имён)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/assets/stress.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/episode_01.json",
+  "project": "01-vertical-episodes",
+  "what": "первый (брошенный) эпизод, формат манифеста v0",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episode_01.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep02_olhovaya_p1.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep02_olhovaya_p1",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep02_olhovaya_p1.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep03_olhovaya_p2.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep03_olhovaya_p2",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep03_olhovaya_p2.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep04_olhovaya_p3.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep04_olhovaya_p3",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep04_olhovaya_p3.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep05_dispetcher.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep05_dispetcher",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep05_dispetcher.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep06_kotelnaya_p1.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep06_kotelnaya_p1",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep06_kotelnaya_p1.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep07_kotelnaya_p2.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep07_kotelnaya_p2",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep07_kotelnaya_p2.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/episodes/ep08_chainik.json",
+  "project": "01-vertical-episodes",
+  "what": "манифест эпизода ep08_chainik",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/episodes/ep08_chainik.json"
+ },
+ {
+  "file": "knowledge/01-vertical-episodes/files/catalog_dump.md",
+  "project": "01-vertical-episodes",
+  "what": "Выгрузка каталога SQLite текстом: эпизоды, статистика сборок (время по стадиям, перегенерации), завязки",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/files/catalog.db"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/README.md",
+  "project": "02-comfyui-zimage",
+  "what": "02. ComfyUI + Z-Image Turbo на Mac: реалистичные фото, банк LoRA, пресеты стилей — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/ошибки.md",
+  "project": "02-comfyui-zimage",
+  "what": "Ошибки и тупики: ComfyUI + Z-Image Turbo на Mac — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/CLAUDE-comfyui.md",
+  "project": "02-comfyui-zimage",
+  "what": "Рабочие заметки автора по ComfyUI на Маке: запуск, пресеты, ограничения, Dev Notes",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/INSTRUCTION.md",
+  "project": "02-comfyui-zimage",
+  "what": "Полная инструкция: модели, флаги run_style.py, настройки по моделям, траблшутинг",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/docs/INSTRUCTION.md"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/realism-research.md",
+  "project": "02-comfyui-zimage",
+  "what": "Ресерч фотореализма (15.10.2026): что проверено, что пробовать, что не работает на Mac",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/.planning/realism-research.md"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/LORAS.md",
+  "project": "02-comfyui-zimage",
+  "what": "Каталог 78 LoRA: путь, триггер, вес, источник (HF)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/bank/LORAS.md"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/lora_index.json",
+  "project": "02-comfyui-zimage",
+  "what": "Машинный индекс LoRA (repo, триггеры, заметки)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/bank/lora_index.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/civitai_meta.json",
+  "project": "02-comfyui-zimage",
+  "what": "Метаданные Civitai по 48 версиям LoRA (modelId, версия, триггер-слова, размер, sha256)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/bank/civitai_meta.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/bank.json",
+  "project": "02-comfyui-zimage",
+  "what": "42 пресета стилей: промпт, LoRA с весами, шаги/CFG/сэмплер, face/detail/grain",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/styles/bank.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/ZIT-Face Detailer.json",
+  "project": "02-comfyui-zimage",
+  "what": "Воркфлоу Smyshnikof ZIT-Face Detailer (база для пайплайна; см. ссылку в README)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/user/default/workflows/ZIT-Face Detailer.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/ZIT.json",
+  "project": "02-comfyui-zimage",
+  "what": "Воркфлоу ZIT (база без FaceDetailer)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/user/default/workflows/ZIT.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/Z-Image Batch.json",
+  "project": "02-comfyui-zimage",
+  "what": "Пакетная генерация Z-Image по списку промптов",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/user/default/workflows/Z-Image Batch.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/Florence2_BatchPromptingV2.json",
+  "project": "02-comfyui-zimage",
+  "what": "Описание папки картинок через Florence2 -> промпты",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/user/default/workflows/Florence2_BatchPromptingV2.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/Qwen3VL Prompting.json",
+  "project": "02-comfyui-zimage",
+  "what": "Описание картинок через Qwen3-VL -> промпты",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/user/default/workflows/Qwen3VL Prompting.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/image_z_image_turbo.json",
+  "project": "02-comfyui-zimage",
+  "what": "Официальный шаблон Z-Image Turbo (ComfyUI)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/workflows/library/image_z_image_turbo.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/image_z_image.json",
+  "project": "02-comfyui-zimage",
+  "what": "Официальный шаблон Z-Image Base",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/workflows/library/image_z_image.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/workflows/image_anima_base_v1.json",
+  "project": "02-comfyui-zimage",
+  "what": "Официальный шаблон Anima",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/workflows/library/image_anima_base_v1.json"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/run_best.py",
+  "project": "02-comfyui-zimage",
+  "what": "Лучший пайплайн: база ClownsharK + SeedVR2 + зерно, пресеты day/neon",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/run_best.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/run_zit.py",
+  "project": "02-comfyui-zimage",
+  "what": "UI-воркфлоу Смышникова -> API с правками под Mac (--gguf, --soft-pre-upscale, --face-*, --grain)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/run_zit.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/run_style.py",
+  "project": "02-comfyui-zimage",
+  "what": "Универсальный раннер стилей (ZIT/Anima/SDXL, LoRA, face, detail, grain, upscale)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/run_style.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/run_clown.py",
+  "project": "02-comfyui-zimage",
+  "what": "Граф ClownsharK 10+12 + UltimateSD (статья Diffusion Doodles) и submit() для API",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/run_clown.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/fix_region.py",
+  "project": "02-comfyui-zimage",
+  "what": "Перерисовка прямоугольника (MaskToSEGS + DetailerForEach); на руках работает плохо",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/fix_region.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/lab/phase3b.py",
+  "project": "02-comfyui-zimage",
+  "what": "Доводка готовой базы: кожа -> лицо -> SeedVR2 -> зерно отдельными запусками",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/lab/phase3b.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/lab/phase2.py",
+  "project": "02-comfyui-zimage",
+  "what": "Доводка баз (эксперименты phase2)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/lab/phase2.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/lab/phase1.sh",
+  "project": "02-comfyui-zimage",
+  "what": "6 баз на разных сидах",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/lab/phase1.sh"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/lab/bank_test.sh",
+  "project": "02-comfyui-zimage",
+  "what": "Прогон стилей банка",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/lab/bank_test.sh"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/lab/sheet.py",
+  "project": "02-comfyui-zimage",
+  "what": "Лист сравнения (контактный лист вариантов)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/lab/sheet.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/bank/check_loras.py",
+  "project": "02-comfyui-zimage",
+  "what": "Проверка обрезанных safetensors",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/bank/check_loras.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/bank/build_index.py",
+  "project": "02-comfyui-zimage",
+  "what": "Пересборка индекса LoRA из HF README",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/bank/build_index.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/scripts/bank/download_civarchive.py",
+  "project": "02-comfyui-zimage",
+  "what": "Скачивание LoRA через зеркала CivArchive -> HF",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/bank/download_civarchive.py"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/girl_clean.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Промпт неон-кадра (без слов про шум) для пресета neon",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/girl_clean.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/girl_face.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Промпт FaceDetailer для того же кадра",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/girl_face.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/instagirl_neg.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Негатив из воркфлоу автора (при CFG 1 игнорируется)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/instagirl_neg.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/realism.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: реализм",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/realism.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/anime_zit.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: аниме на Z-Image",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/anime_zit.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/anime_anima.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: аниме на Anima (теги)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/anime_anima.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/anime_nova.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: Nova Anime XL",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/anime_nova.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/cartoon.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: мультики",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/cartoon.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/game.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: игры",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/game.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/illustration.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Банк промптов: иллюстрации",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/illustration.txt"
+ },
+ {
+  "file": "knowledge/02-comfyui-zimage/files/prompts/bank/negative.txt",
+  "project": "02-comfyui-zimage",
+  "what": "Негативы банка",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/comfyui/prompts/bank/negative.txt"
+ },
+ {
+  "file": "knowledge/03-madk1d/README.md",
+  "project": "03-madk1d",
+  "what": "03. madk1d «Крипипасты»: музыкальный клип из ИИ-картинок + кодовый движок (Z-Image, Canvas2D/three.js) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/03-madk1d/ошибки.md",
+  "project": "03-madk1d",
+  "what": "Ошибки и тупики: клип «Крипипасты» (Z-Image + Canvas2D) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/CLAUDE.md",
+  "project": "03-madk1d",
+  "what": "Рабочие заметки по проекту: стек, синхронизация с битом, решения автора, отклонённые версии (имена реальных людей заменены)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/MOTION_BRIEF.md",
+  "project": "03-madk1d",
+  "what": "Бриф для моушен-агента: мир, смесь, жёсткие правила (каждое = отказ автора), инструменты, палитра «несовершенств»",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/MOTION_BRIEF.md"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/planning/scenario.md",
+  "project": "03-madk1d",
+  "what": "Сценарий v1: визуальная система, сквозной образ «лишний человек», хронометраж куплета/припева",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/.planning/scenario.md"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/planning/hook-handoff-2026-10-27.md",
+  "project": "03-madk1d",
+  "what": "Передача: вердикты автора по версиям припева и процесс исправления «халтуры»",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/.planning/hook-handoff-2026-10-27.md"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/finish.sh",
+  "project": "03-madk1d",
+  "what": "рендер диапазона кадров + кодирование + доставка",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/finish.sh"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/tools/gen.py",
+  "project": "03-madk1d",
+  "what": "последовательный раннер Z-Image (GGUF Q8, LoRA) через ComfyUI API",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/gen.py"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/tools/fullpipe.py",
+  "project": "03-madk1d",
+  "what": "полный конвейер на одном кадре: база -> hires -> SeedVR2/Remacri -> postfx -> LUT -> 2.5D параллакс",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/tools/fullpipe.py"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/tools/postfx.py",
+  "project": "03-madk1d",
+  "what": "проход «несовершенств» после генерации (вспышка, трейлы, баланс белого, фокус, CA, jpeg, наклон)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/tools/postfx.py"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/tools/postfx_batch.py",
+  "project": "03-madk1d",
+  "what": "пакетный прогон postfx",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/tools/postfx_batch.py"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/tools/depth.py",
+  "project": "03-madk1d",
+  "what": "карта глубины (Depth Anything V2) для 2.5D параллакса и рельефа",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/tools/depth.py"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/tools/manifest.py",
+  "project": "03-madk1d",
+  "what": "манифест выбранных/отклонённых кадров",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/tools/manifest.py"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/main.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: main",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/main.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/timeline.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: timeline",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/timeline.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/grade.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: grade",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/grade.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/leak.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: leak",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/leak.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/logs.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: logs",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/logs.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/overlays.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: overlays",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/overlays.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/util.js",
+  "project": "03-madk1d",
+  "what": "движок Canvas2D: util",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/src/util.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/modules/typo.js",
+  "project": "03-madk1d",
+  "what": "модуль сцены: typo",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/typo.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/modules/popfx.js",
+  "project": "03-madk1d",
+  "what": "модуль сцены: popfx",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/popfx.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/modules/night.js",
+  "project": "03-madk1d",
+  "what": "модуль сцены: night",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/night.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/modules/night_cut.js",
+  "project": "03-madk1d",
+  "what": "модуль сцены: night_cut",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/night_cut.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/modules/paper.js",
+  "project": "03-madk1d",
+  "what": "модуль сцены: paper",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/paper.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/src/modules/paper_cut.js",
+  "project": "03-madk1d",
+  "what": "модуль сцены: paper_cut",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/paper_cut.js"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs1.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs1.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_J06_2mp.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_J06_2mp.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_artifact.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_artifact.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_chorus1.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_chorus1.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_chorus1_l2.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_chorus1_l2.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_chorus1_vid.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_chorus1_vid.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_creature.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_creature.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_creepy.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_creepy.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_game.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_game.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_gunfront.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_gunfront.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_hero_hires.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_hero_hires.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_intro2026.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_intro2026.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_intro2026b.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_intro2026b.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_intro2026c.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_intro2026c.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_lora_stack.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_lora_stack.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_night.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_night.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_night2.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_night2.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_night3.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_night3.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_room.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_room.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_silver.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_silver.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_lp.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_lp2.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp2.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_lp3.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp3.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_lp4.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_lp4.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_vid.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_vid4.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid4.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_vid5.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid5.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_webcam_vid6.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_webcam_vid6.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/jobs_zit_test.json",
+  "project": "03-madk1d",
+  "what": "Задачи генерации Z-Image, отфильтрованные: оставлены только предметные кадры без людей. Формат [\"img\", папка, имя, промпт, w, h, seed, опции]",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs_zit_test.json"
+ },
+ {
+  "file": "knowledge/03-madk1d/files/jobs/_generation_options_used.txt",
+  "project": "03-madk1d",
+  "what": "Сводка настроек генерации (LoRA/веса/сэмплер/hires) по всем задачам проекта, с частотой",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/madk1d/assets/gen/jobs*.json"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/README.md",
+  "project": "04-marker-sketch",
+  "what": "04. Рисунки «маркером от руки» (xerox-линия) на Z-Image + LoRA Journal Sketching — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/ошибки.md",
+  "project": "04-marker-sketch",
+  "what": "Ошибки и тупики: рисунки «маркером» (Journal Sketching + xerox) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/xerox.py",
+  "project": "04-marker-sketch",
+  "what": "рисунок -> чистая чёрная линия на прозрачном фоне с «ксероксным» краем (порог, зерно бумаги, утолщение, дрожание)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/xerox.py"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/run_test.sh",
+  "project": "04-marker-sketch",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_test.sh"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/run_dataset.sh",
+  "project": "04-marker-sketch",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_dataset.sh"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/run_rough.sh",
+  "project": "04-marker-sketch",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_rough.sh"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/run_soft.sh",
+  "project": "04-marker-sketch",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_soft.sh"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/run_sharpie.sh",
+  "project": "04-marker-sketch",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_sharpie.sh"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/run_unfin.sh",
+  "project": "04-marker-sketch",
+  "what": "скрипт тестовой генерации/датасета (Z-Image + LoRA или SDXL)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/run_unfin.sh"
+ },
+ {
+  "file": "knowledge/04-marker-sketch/files/memory-marker-sketch.md",
+  "project": "04-marker-sketch",
+  "what": "заметка автора по проекту (выводы, лицензии, где остановились)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/.claude/projects/-Users-a1/memory/marker-sketch.md"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/README.md",
+  "project": "05-web20-motion-reel",
+  "what": "05 · Клип web20 и motion-reel (кадр = функция от t) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/ошибки.md",
+  "project": "05-web20-motion-reel",
+  "what": "Ошибки и тупики: клип web20 и motion-reel — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/showcase-CLAUDE.md",
+  "project": "05-web20-motion-reel",
+  "what": "Dev Notes проекта: все чанки v4, вертикаль, QA-инструменты, решения по сценам (главный документ)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/v4_scheme.json",
+  "project": "05-web20-motion-reel",
+  "what": "Схема клипа: правила + чанки по ~15 с + сцены (время, строка, идея, зачем)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/v4_scheme.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/web20.sync.json",
+  "project": "05-web20-motion-reel",
+  "what": "Точная синхронизация трека: kicks, snares, слова, смешки (формат для нового трека)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/music/user/web20.sync.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/render.mjs",
+  "project": "05-web20-motion-reel",
+  "what": "Один кадр моментa: Playwright Chrome + WebGL2 (angle=metal) -> PNG",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/render.mjs"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/frames4.mjs",
+  "project": "05-web20-motion-reel",
+  "what": "Рендер диапазона кадров t0..t1 в JPEG через window.renderAt(t) (первый чанк)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/frames4.mjs"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/frames4c3.mjs",
+  "project": "05-web20-motion-reel",
+  "what": "То же для чанка 3 (pre-roll для afterimage)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/frames4c3.mjs"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/frames4c5.mjs",
+  "project": "05-web20-motion-reel",
+  "what": "То же для чанка 5 (PRE env, WH для вертикали)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/frames4c5.mjs"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/finish_c5.sh",
+  "project": "05-web20-motion-reel",
+  "what": "Кодирование чанка: проверка на ошибки, tmp-имя, копии в Desktop/Movies, полный фильм",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/finish_c5.sh"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/finish_c3v2.sh",
+  "project": "05-web20-motion-reel",
+  "what": "Кодирование чанка 3 v2",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/finish_c3v2.sh"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/mont.sh",
+  "project": "05-web20-motion-reel",
+  "what": "Контактный лист кадров (montage)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/mont.sh"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/build_frames.sh",
+  "project": "05-web20-motion-reel",
+  "what": "Пересборка стиль-кадров фазы 1",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/build_frames.sh"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/scripts/render_all4.sh",
+  "project": "05-web20-motion-reel",
+  "what": "Пакетный рендер",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/render_all4.sh"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/gen/gen.py",
+  "project": "05-web20-motion-reel",
+  "what": "txt2img Z-Image Turbo GGUF Q8 через ComfyUI API + лог в LOG.json (граф нод внутри)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/gen/gen.py"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/gen/jobs.json",
+  "project": "05-web20-motion-reel",
+  "what": "Банк промптов: «WEB 2.0» хром, первые наборы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/gen/jobs.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/gen/jobs6.json",
+  "project": "05-web20-motion-reel",
+  "what": "Банк промптов: ночные found-photo (купола, метро, рыбы, девушки)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/gen/jobs6.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/gen/jobs7.json",
+  "project": "05-web20-motion-reel",
+  "what": "Банк промптов: лиминальные подземные переходы/лестницы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/gen/jobs7.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/gen/jobs_c5.json",
+  "project": "05-web20-motion-reel",
+  "what": "Банк промптов: аватары вебкамеры 2006",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/gen/jobs_c5.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/gen/upscale.py",
+  "project": "05-web20-motion-reel",
+  "what": "Апскейл 4x Remacri через spandrel на MPS, тайлами 256",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/gen/up2k/upscale.py"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/globe/seg2.py",
+  "project": "05-web20-motion-reel",
+  "what": "Сегментация швов фото-глобуса (skeleton + OpenCV)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/wikiglobe/v8/seg2.py"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/globe/flat.py",
+  "project": "05-web20-motion-reel",
+  "what": "Развёртка эквиректангуляра для глобуса",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/assets/wikiglobe/v8/flat.py"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/reel.js",
+  "project": "05-web20-motion-reel",
+  "what": "Страница-рендерер: window.seek/renderAt/READY",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/reel.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/reel4.js",
+  "project": "05-web20-motion-reel",
+  "what": "Страница чанка с таймлайном",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/v4/reel4.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/timeline4.js",
+  "project": "05-web20-motion-reel",
+  "what": "Таймлайн чанка: события, глитч-обвязка",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/v4/timeline4.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/ascii3d.js",
+  "project": "05-web20-motion-reel",
+  "what": "3D ASCII: SDF/меш через ASCII-проход, постоянный размер ячейки",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/v4/ascii3d.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/ascii_lib.js",
+  "project": "05-web20-motion-reel",
+  "what": "Библиотека ASCII-рампы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/v4/ascii_lib.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/c3_fx.js",
+  "project": "05-web20-motion-reel",
+  "what": "Набор глитчей (tear, split и т. д.)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/v4/c3_fx.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/engine/port1.js",
+  "project": "05-web20-motion-reel",
+  "what": "Хелперы вертикали (H>W)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/showcase/src/v4/port1.js"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/vertical/assemble_vertical.py",
+  "project": "05-web20-motion-reel",
+  "what": "Сборка вертикали 9:16 из кусков по индексу кадра",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Documents/Codex/2026-10-17/new-chat/work/assemble_vertical.py"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/vertical/assembly.json",
+  "project": "05-web20-motion-reel",
+  "what": "Карта: какой каталог кадров кормит какой диапазон",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Documents/Codex/2026-10-17/new-chat/work/assembly.json"
+ },
+ {
+  "file": "knowledge/05-web20-motion-reel/files/vertical/stills.mjs",
+  "project": "05-web20-motion-reel",
+  "what": "Стиллы для проверки вертикали",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Documents/Codex/2026-10-17/new-chat/work/stills.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/README.md",
+  "project": "06-musicpage",
+  "what": "06 · musicpage — lyric-ролики для музыкального TikTok на Remotion — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/06-musicpage/ошибки.md",
+  "project": "06-musicpage",
+  "what": "Ошибки и тупики: musicpage (Remotion, lyric-ролики) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/musicpage-CLAUDE.md",
+  "project": "06-musicpage",
+  "what": "Главный документ проекта: стек, запуск, Dev Notes, brat, align",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/planning/plan.md",
+  "project": "06-musicpage",
+  "what": "План",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/.planning/plan.md"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/planning/resources.md",
+  "project": "06-musicpage",
+  "what": "Подборка готовых ресурсов и лицензий",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/.planning/resources.md"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/README.md",
+  "project": "06-musicpage",
+  "what": "Как переводить чужие эффекты (LUT, gl-transitions, ISF, Lottie, AE/Premiere/Resolve/CapCut)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/README.md"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/import_effect.mjs",
+  "project": "06-musicpage",
+  "what": "Точка входа импорта эффекта",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/import_effect.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/index.js",
+  "project": "06-musicpage",
+  "what": "Реестр импортёров",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/index.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/isf.js",
+  "project": "06-musicpage",
+  "what": "ISF/ShaderToy -> шейдер",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/isf.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/lut.js",
+  "project": "06-musicpage",
+  "what": ".cube LUT",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/lut.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/gltrans.js",
+  "project": "06-musicpage",
+  "what": "gl-transitions",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/gltrans.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/glutil.js",
+  "project": "06-musicpage",
+  "what": "GL-утилиты",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/glutil.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/lottie.js",
+  "project": "06-musicpage",
+  "what": "Lottie",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/lottie.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/remotion.js",
+  "project": "06-musicpage",
+  "what": "Мост в Remotion",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/remotion.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/ae_inspect.py",
+  "project": "06-musicpage",
+  "what": "Инспектор After Effects .ffx",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/ae_inspect.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/ae_riff.py",
+  "project": "06-musicpage",
+  "what": "RIFF-разбор .ffx",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/ae_riff.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/ae_map.json",
+  "project": "06-musicpage",
+  "what": "Карта эффектов AE -> наши",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/ae_map.json"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/capcut_inspect.py",
+  "project": "06-musicpage",
+  "what": "Инспектор CapCut drafts",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/capcut_inspect.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/ppro_inspect.py",
+  "project": "06-musicpage",
+  "what": "Инспектор Premiere .prfpset",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/ppro_inspect.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/resolve_inspect.py",
+  "project": "06-musicpage",
+  "what": "Инспектор Resolve .drfx",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/resolve_inspect.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/mapping.py",
+  "project": "06-musicpage",
+  "what": "Сопоставление параметров",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/mapping.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/importers/library.json",
+  "project": "06-musicpage",
+  "what": "Библиотека импортированных эффектов",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/importers/library.json"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/engine/director.mjs",
+  "project": "06-musicpage",
+  "what": "Режиссёр: биты/энергия + слова -> рецепт",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/engine/director.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/engine/registry.js",
+  "project": "06-musicpage",
+  "what": "Метаданные техник",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/engine/registry.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tech/pass.js",
+  "project": "06-musicpage",
+  "what": "Техники: проходы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tech/pass.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tech/shot.js",
+  "project": "06-musicpage",
+  "what": "Техники: движение кадра",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tech/shot.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tech/text.js",
+  "project": "06-musicpage",
+  "what": "Техники: текст",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tech/text.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tech/transition.js",
+  "project": "06-musicpage",
+  "what": "Техники: переходы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tech/transition.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tools/align.py",
+  "project": "06-musicpage",
+  "what": "Тайминги слов: demucs + stable-ts forced alignment",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tools/align.py"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tools/gallery_recipe.mjs",
+  "project": "06-musicpage",
+  "what": "Галерея одного приёма",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tools/gallery_recipe.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/tools/make_recipe.mjs",
+  "project": "06-musicpage",
+  "what": "Сборка рецепта",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/tools/make_recipe.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/recipes/gallery_shot_parallax.json",
+  "project": "06-musicpage",
+  "what": "Рецепт-галерея: параллакс",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/recipes/gallery_shot_parallax.json"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/recipes/gallery_text_punch.json",
+  "project": "06-musicpage",
+  "what": "Рецепт-галерея: ударный текст",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/recipes/gallery_text_punch.json"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/recipes/gallery_transition_whipPan.json",
+  "project": "06-musicpage",
+  "what": "Рецепт-галерея: whip pan",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/recipes/gallery_transition_whipPan.json"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/BratLyrics.tsx",
+  "project": "06-musicpage",
+  "what": "Brat-композиция (аналог bratify)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/BratLyrics.tsx"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/Demo.tsx",
+  "project": "06-musicpage",
+  "what": "Демо-композиция",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/Demo.tsx"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/HandV2.tsx",
+  "project": "06-musicpage",
+  "what": "Ручной монтаж hand_v2",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/HandV2.tsx"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/Root.tsx",
+  "project": "06-musicpage",
+  "what": "Регистрация композиций",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/Root.tsx"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/scene/Scene.tsx",
+  "project": "06-musicpage",
+  "what": "Сцена",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/scene/Scene.tsx"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/scene/gfx.ts",
+  "project": "06-musicpage",
+  "what": "pixi-обработки",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/scene/gfx.ts"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/scene/motion.ts",
+  "project": "06-musicpage",
+  "what": "Движение",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/scene/motion.ts"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/text/Text.tsx",
+  "project": "06-musicpage",
+  "what": "Текстовые приёмы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/text/Text.tsx"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/src/types.ts",
+  "project": "06-musicpage",
+  "what": "Типы рецепта",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/src/types.ts"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/package.json",
+  "project": "06-musicpage",
+  "what": "Зависимости (версии)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/package.json"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/remotion.config.ts",
+  "project": "06-musicpage",
+  "what": "Конфиг рендера",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/remotion.config.ts"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/sub.mjs",
+  "project": "06-musicpage",
+  "what": "Субтитры/распознавание (из шаблона)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/sub.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/remotion/whisper-config.mjs",
+  "project": "06-musicpage",
+  "what": "Конфиг whisper.cpp",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/remotion/whisper-config.mjs"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/fx/fx.js",
+  "project": "06-musicpage",
+  "what": "Набор FX madk1d (engrave/riso/xerox)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/fx/fx.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/fx/shaders.glsl.js",
+  "project": "06-musicpage",
+  "what": "Шейдеры FX",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/fx/shaders.glsl.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/fx/presets.glsl.js",
+  "project": "06-musicpage",
+  "what": "Пресеты FX",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/fx/presets.glsl.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/fx/common.glsl.js",
+  "project": "06-musicpage",
+  "what": "Общие функции",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/fx/common.glsl.js"
+ },
+ {
+  "file": "knowledge/06-musicpage/files/fx/par.glsl.js",
+  "project": "06-musicpage",
+  "what": "Параллакс-шейдер",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/musicpage/fx/par.glsl.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/README.md",
+  "project": "07-one-drop-murmuration",
+  "what": "07 · one-drop и murmuration: офлайн-кино из кода (GLSL-тушь, «комнаты», синтез звука) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/ошибки.md",
+  "project": "07-one-drop-murmuration",
+  "what": "Ошибки и тупики: one-drop (техника) и murmuration — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/studies/studies.md",
+  "project": "07-one-drop-murmuration",
+  "what": "Разбор музейных свитков: что берём из каждого (пустота 60%, 3 тона, водопад — полоска бумаги)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/studies/studies.md"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/studies/decisions.md",
+  "project": "07-one-drop-murmuration",
+  "what": "Решения по физике, композиции, пустоте, цвету для «One Drop»",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/studies/decisions.md"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/murmuration/README.md",
+  "project": "07-one-drop-murmuration",
+  "what": "README murmuration: чистая функция от t, рендер двумя половинами",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/assets/…/murmuration/README.md"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/murmuration/film.html",
+  "project": "07-one-drop-murmuration",
+  "what": "Весь фильм одной страницей: кадр = функция t, ASCII-птицы, FILM.renderFrame",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/assets/…/murmuration/film.html"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/murmuration/render.mjs",
+  "project": "07-one-drop-murmuration",
+  "what": "Playwright + ffmpeg через pipe, режимы stills/film/cues",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/assets/…/murmuration/render.mjs"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/murmuration/sound.py",
+  "project": "07-one-drop-murmuration",
+  "what": "Синтез звука из cues.json (размер стаи, взмахи, посадки)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/assets/…/murmuration/sound.py"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/murmuration/cues.json",
+  "project": "07-one-drop-murmuration",
+  "what": "Cues для звука (экспорт из страницы)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/assets/…/murmuration/cues.json"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/common.glsl",
+  "project": "07-one-drop-murmuration",
+  "what": "Общие функции шейдеров",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/common.glsl"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/ink.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Композит туши",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/ink.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/relief.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Рельеф бумаги и косой свет",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/relief.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/view.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Финальный проход вида",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/view.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/hpass.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Проход высоты",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/hpass.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/birds/bird.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Птицы-мазки (инстансинг)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/birds/bird.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/adv.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: адвекция",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/adv.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/dep.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: осаждение пигмента",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/dep.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/div.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: дивергенция",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/div.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/fib.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: поле волокон бумаги",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/fib.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/jac.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: Якоби для давления",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/jac.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/proj.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: проекция",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/proj.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/src.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: источники (капля, кольцо)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/src.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/shaders/sim/wick.frag",
+  "project": "07-one-drop-murmuration",
+  "what": "Симуляция: капиллярное впитывание вдоль волокон",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/shaders/sim/wick.frag"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/src/sim.js",
+  "project": "07-one-drop-murmuration",
+  "what": "GPU-симуляция туши на мокрой бумаге, фикс. шаг 1/60",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/src/sim.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/src/schedule.js",
+  "project": "07-one-drop-murmuration",
+  "what": "«Партитура» первого движения: что делает рисующий и когда",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/src/schedule.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/src/main.js",
+  "project": "07-one-drop-murmuration",
+  "what": "Главный цикл сцены",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/src/main.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/src/ridges.js",
+  "project": "07-one-drop-murmuration",
+  "what": "Хребты из фронтов туши",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/src/ridges.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/src/birds.js",
+  "project": "07-one-drop-murmuration",
+  "what": "Стая-мазки",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/src/birds.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/painting/tools/render.mjs",
+  "project": "07-one-drop-murmuration",
+  "what": "Рендер одного кадра headless",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/painting/tools/render.mjs"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/film/engine.js",
+  "project": "07-one-drop-murmuration",
+  "what": "Общий движок глав: renderAsync(t), seeded hash, без таймеров и CSS-анимаций",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/film/engine.js"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/film/render.mjs",
+  "project": "07-one-drop-murmuration",
+  "what": "Рендер страницы главы: stills/seq",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/film/render.mjs"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/film/asm/render-chapter.mjs",
+  "project": "07-one-drop-murmuration",
+  "what": "Рендер главы в out/frames/chN",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/film/asm/render-chapter.mjs"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/film/asm/trans.html",
+  "project": "07-one-drop-murmuration",
+  "what": "Страница переходов",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/film/asm/trans.html"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/sound/mix.py",
+  "project": "07-one-drop-murmuration",
+  "what": "Микшер по cues: типы звуков, LUFS -16, TP -1",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/sound/mix.py"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/sound/synth.py",
+  "project": "07-one-drop-murmuration",
+  "what": "Процедурный фоли/SFX на numpy/scipy, детерминированный (seed)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/sound/synth.py"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/sound/render_sfx.py",
+  "project": "07-one-drop-murmuration",
+  "what": "Рендер эффектов",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/sound/render_sfx.py"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/sound/sfx_qc.json",
+  "project": "07-one-drop-murmuration",
+  "what": "QC звуков (пики, спектр)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/sound/sfx_qc.json"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/sound/SOURCES.json",
+  "project": "07-one-drop-murmuration",
+  "what": "Кандидаты фоновой музыки (Mixkit, свободная лицензия), не в финале",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/sound/music/SOURCES.json"
+ },
+ {
+  "file": "knowledge/07-one-drop-murmuration/files/murmuration-BRIEF-mac.md",
+  "project": "07-one-drop-murmuration",
+  "what": "Бриф второй попытки после «пустовато» (адреса сервера убраны)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/films/one-drop/assets/BRIEF-mac.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/README.md",
+  "project": "08-cartoon-blender",
+  "what": "08 — Мультфильмы кодом: Blender 5.2 headless + MPFB + CC0-база — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/ошибки.md",
+  "project": "08-cartoon-blender",
+  "what": "08 — ошибки и тупики (мультики кодом, Blender + MPFB) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/CLAUDE.md",
+  "project": "08-cartoon-blender",
+  "what": "журнал проекта, раунды r4–r7.3",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/PANGRAM.md",
+  "project": "08-cartoon-blender",
+  "what": "сцена-панграмма «Булочки»",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/.claude/skills/cartoon-style/bench/PANGRAM.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/v7-review-checklist.md",
+  "project": "08-cartoon-blender",
+  "what": "чек-лист ревью v7",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/v7-review-checklist.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/CREDITS-human-base-meshes.txt",
+  "project": "08-cartoon-blender",
+  "what": "проверка лицензий CC0",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/assets/CREDITS.txt"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/stroke-lab/stroke_field.py",
+  "project": "08-cartoon-blender",
+  "what": "штрих как поле расстояний",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/stroke-lab/stroke_field.py"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/stroke-lab/ink_paper.py",
+  "project": "08-cartoon-blender",
+  "what": "бумага и растекание туши",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/stroke-lab/ink_paper.py"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/blender-shorts/BRIEF.md",
+  "project": "08-cartoon-blender",
+  "what": "ТЗ цикла «посмотри-назови-пойми»",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/.planning/BRIEF.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/blender-shorts/STYLE.md",
+  "project": "08-cartoon-blender",
+  "what": "спека стиля Тёплая тушь",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/.planning/STYLE.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/blender-shorts/CREDITS.txt",
+  "project": "08-cartoon-blender",
+  "what": "лицензии MPFB и ассетов",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/05_source/CREDITS.txt"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/numbers/body_numbers_v7_3.json",
+  "project": "08-cartoon-blender",
+  "what": "замеры тел v7.3",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/cast_v7/body_numbers_v7_3.json"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/numbers/checks_genres_r2.json",
+  "project": "08-cartoon-blender",
+  "what": "проверки жанров r2",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/styles/checks_genres_r2.json"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/numbers/form_checks.json",
+  "project": "08-cartoon-blender",
+  "what": "проверки формы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/form/checks.json"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/A-pros.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование A",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/A-pros.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/B-models.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование B",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/B-models.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/C-character-craft.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование C",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/C-character-craft.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/D-adjacent.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование D",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/D-adjacent.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/E-cartoon-bases.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование E",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/E-cartoon-bases.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/F-cartoon-techniques.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование F",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/F-cartoon-techniques.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/G-head-construction.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование G",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/G-head-construction.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/H-stylized-bases.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование H",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/H-stylized-bases.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/I-model-sheet.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование I",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/I-model-sheet.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/J-feature-film-refs.md",
+  "project": "08-cartoon-blender",
+  "what": "исследование J",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/J-feature-film-refs.md"
+ },
+ {
+  "file": "knowledge/08-cartoon-blender/files/ai-research/00-synthesis.md",
+  "project": "08-cartoon-blender",
+  "what": "итог исследования",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/.planning/ai-research/00-synthesis.md"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/README.md",
+  "project": "09-cygnus-dirty-storm",
+  "what": "09 · Кодовые петли WebGL2: cygnus-x1 (чёрная дыра) и dirty-storm (вулканическая гроза) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/ошибки.md",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Ошибки и тупики: cygnus-x1 и dirty-storm — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/CLAUDE.md",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Описание проекта: стек, поток данных, вид v3, запуск, конвенции",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/common.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: common (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/common.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/disk.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: disk (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/disk.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/down.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: down (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/down.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/present.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: present (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/present.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/sky.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: sky (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/sky.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/star.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: star (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/star.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/stream.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: stream (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/stream.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/trace.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: trace (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/trace.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/glsl/up.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер cygnus-x1: up (трассировка фотонов, диск, звезда, поток, небо, bloom)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/glsl/up.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/gpu.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS cygnus-x1: gpu",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/gpu.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/main.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS cygnus-x1: main",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/main.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/render.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS cygnus-x1: render",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/render.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/scene.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS cygnus-x1: scene",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/scene.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/viewer.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS cygnus-x1: viewer",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/viewer.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/seam_check.sh",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Проверка шва петли (кадр 0 и 300 должны совпасть)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/seam_check.sh"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/serve.py",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Локальный сервер 127.0.0.1 + сохранение PNG",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/serve.py"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/cygnus-x1/index.html",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Страница рендера",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/src/index.html"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/CLAUDE.md",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Описание проекта: стек, поток данных, ключевые файлы, запуск петли",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/ash.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: ash",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/ash.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/bake.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: bake",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/bake.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/carve.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: carve",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/carve.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/clouds.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: clouds",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/clouds.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/common.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: common",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/common.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/ground.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: ground",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/ground.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/lava.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: lava",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/lava.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/plume.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: plume",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/plume.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/post.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: post",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/post.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/scene.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: scene",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/scene.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/shadow.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: shadow",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/shadow.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/sky.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: sky",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/sky.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/terrain.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: terrain",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/terrain.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/glsl/vol.glsl",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Шейдер dirty-storm: vol",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/glsl/vol.glsl"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/axes.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: axes",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/axes.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/gpu.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: gpu",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/gpu.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/main.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: main",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/main.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/plume.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: plume",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/plume.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/render.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: render",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/render.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/viewer.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: viewer",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/viewer.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/world.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: world",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/world.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/world-anim.js",
+  "project": "09-cygnus-dirty-storm",
+  "what": "JS dirty-storm: world-anim",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/world-anim.js"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/make_loop.sh",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Склейка бесшовной петли ffmpeg",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/make_loop.sh"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/serve.py",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Локальный сервер + сохранение PNG",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/serve.py"
+ },
+ {
+  "file": "knowledge/09-cygnus-dirty-storm/files/dirty-storm/index.html",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Страница рендера",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/src/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/README.md",
+  "project": "10-ink-oil-painting",
+  "what": "10 — Процедурная живопись в браузере: тушь, масло, «Арарат», девять стилей — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/ошибки.md",
+  "project": "10-ink-oil-painting",
+  "what": "10 — ошибки и тупики (тушь, масло, Арарат, девять стилей) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/oil-impasto/README.md",
+  "project": "10-ink-oil-painting",
+  "what": "описание движка масла и источники",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/README.md"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/oil-impasto/oil.mjs",
+  "project": "10-ink-oil-painting",
+  "what": "движок масла по волоскам",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/05_source/oil.mjs"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/oil-impasto/road.mjs",
+  "project": "10-ink-oil-painting",
+  "what": "сцена «дорога» (r8)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/05_source/road.mjs"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/oil-impasto/swatch.mjs",
+  "project": "10-ink-oil-painting",
+  "what": "пробный образец материала",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/05_source/swatch.mjs"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/README.md",
+  "project": "10-ink-oil-painting",
+  "what": "фон Арарат: структура",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/README.md"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/core.js",
+  "project": "10-ink-oil-painting",
+  "what": "шум и мазок",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/core.js"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/relief.js",
+  "project": "10-ink-oil-painting",
+  "what": "рельеф, мазки по склону",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/relief.js"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/scene.js",
+  "project": "10-ink-oil-painting",
+  "what": "небо и гора",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/scene.js"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/valley.js",
+  "project": "10-ink-oil-painting",
+  "what": "долина, монастырь, река",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/valley.js"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/shot.sh",
+  "project": "10-ink-oil-painting",
+  "what": "снимок через невидимый Chrome",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/shot.sh"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/dem/bake.mjs",
+  "project": "10-ink-oil-painting",
+  "what": "запечь высоты в ararat.js",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/dem/bake.mjs"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/morning-brief-bg/dem/dem.mjs",
+  "project": "10-ink-oil-painting",
+  "what": "скачивание тайлов высот",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/dem/dem.mjs"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/mid-autumn-ink/CLAUDE.md",
+  "project": "10-ink-oil-painting",
+  "what": "архитектура движка туши",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/mid-autumn-ink/HANDOFF.md",
+  "project": "10-ink-oil-painting",
+  "what": "состояние и предпочтения автора",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/.planning/HANDOFF.md"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/mid-autumn-ink/scene.js",
+  "project": "10-ink-oil-painting",
+  "what": "описание всей картины",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/scene.js"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/mid-autumn-ink/ink.js",
+  "project": "10-ink-oil-painting",
+  "what": "примитивы кисти",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/ink.js"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/04_stained-glass.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля 04_stained-glass",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/04_stained-glass/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/05_pointillism.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля 05_pointillism",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/05_pointillism/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/06_risograph.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля 06_risograph",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/06_risograph/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/07_oil-impasto.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля 07_oil-impasto",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/07_oil-impasto/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/08_linocut.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля 08_linocut",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/08_linocut/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/09_watercolor.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля 09_watercolor",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/09_watercolor/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/girih.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля girih",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/girih/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/op-art.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля op-art",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/op-art/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/style-samples/suprematism.html",
+  "project": "10-ink-oil-painting",
+  "what": "образец стиля suprematism",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/suprematism/index.html"
+ },
+ {
+  "file": "knowledge/10-ink-oil-painting/files/model-comparison/README-opus-55-vs-56.md",
+  "project": "10-ink-oil-painting",
+  "what": "итог сравнения Opus 5.5 и 5.6",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/lab/opus-55-vs-56/README.md"
+ },
+ {
+  "file": "knowledge/11-calligraphy/README.md",
+  "project": "11-calligraphy",
+  "what": "11 — Каллиграфия кодом: Python → SVG без шрифта — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/11-calligraphy/ошибки.md",
+  "project": "11-calligraphy",
+  "what": "11 — ошибки и тупики (каллиграфия Python → SVG) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/11-calligraphy/files/memory-calligraphy-skill.md",
+  "project": "11-calligraphy",
+  "what": "заметка автора: состояние скилла, замеры читаемости, слабые места",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/.claude/projects/-Users-a1/memory/calligraphy-skill.md"
+ },
+ {
+  "file": "knowledge/11-calligraphy/files/memory-feedback-calligraphy-just-fix.md",
+  "project": "11-calligraphy",
+  "what": "правило: не задавать лишних вопросов, чинить до плавности",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/.claude/projects/-Users-a1/memory/feedback-calligraphy-just-fix.md"
+ },
+ {
+  "file": "knowledge/12-bereg-trailer/README.md",
+  "project": "12-bereg-trailer",
+  "what": "12 · Трейлер игры «Берег» (49 с, 17 планов, снят движком Godot 4.8) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/12-bereg-trailer/ошибки.md",
+  "project": "12-bereg-trailer",
+  "what": "Ошибки и тупики: трейлер игры «Берег» — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/13-karuseli/README.md",
+  "project": "13-karuseli",
+  "what": "13. «Карусели»: визуальный и ИИ-подход (обложки, слайды, «Свет карусели», «Пометка» и «Без фона», шрифты, идея → карусель) — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/13-karuseli/ошибки.md",
+  "project": "13-karuseli",
+  "what": "Ошибки и тупики: «Карусели» (визуал и ИИ-подход) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/14-ornament/README.md",
+  "project": "14-ornament",
+  "what": "14 · Ornament: из фото в чистые линии, из линий в объём; и промо-ролик инструмента — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/14-ornament/ошибки.md",
+  "project": "14-ornament",
+  "what": "Ошибки и тупики: Ornament (редактор, 3D, промо-ролик) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/15-influe/README.md",
+  "project": "15-influe",
+  "what": "15 — Разбор канала об ИИ-инфлюенсинге: образец подачи для своего канала — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/15-influe/ошибки.md",
+  "project": "15-influe",
+  "what": "15 — ошибки и ограничения разбора канала — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/15-influe/files/razbor-sanitized.md",
+  "project": "15-influe",
+  "what": "разбор канала; имена людей заменены, ссылки на закрытые чаты не включены; posts.md (сырые посты) не копировался",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Медиа/influe/разбор.md"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/README.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "16 — Blender для сайта: мокапы устройств Apple и барельефы — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/ошибки.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "16 — ошибки и тупики (мокапы устройств в Blender; барельефы) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/CLAUDE.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/README.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/README.md"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/animate_lid.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/animate_lid.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/build.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/build.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/devices.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/devices.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/export_web.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/export_web.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/inspect_model.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/inspect_model.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/mockup_kit.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/mockup_kit.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/orbit_phone.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/orbit_phone.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/blender/showcase.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/showcase.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/tools/check_screen.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/check_screen.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/tools/encode.sh",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/encode.sh"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/tools/make_overlay.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/make_overlay.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/tools/make_test_pattern.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/make_test_pattern.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/tools/verify_rect.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/verify_rect.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/web/index.html",
+  "project": "16-blender-mockups-reliefs",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/web/index.html"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/mockups/web/iphone17.json",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/tools/mockups/web/iphone17.json"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/CLAUDE.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/CLAUDE.md"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/model-licenses.txt",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/models/*/license.txt"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/planning/3d-session.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/.planning/3d-session.md"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/ref/BRIEF-relief.md",
+  "project": "16-blender-mockups-reliefs",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/ref/BRIEF-relief.md"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/bake.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/bake.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/build_scene.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/build_scene.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/column.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/column.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/density.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/density.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/foliage.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/foliage.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/importer.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/importer.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/owl.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/owl.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/pack.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/pack.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/relief_lib.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/relief_lib.py"
+ },
+ {
+  "file": "knowledge/16-blender-mockups-reliefs/files/tres-relief/src/vig_common.py",
+  "project": "16-blender-mockups-reliefs",
+  "what": "копия через scrub.py",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/vig_common.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/README.md",
+  "project": "17-stickman-mromidev",
+  "what": "17 — «Только смотрели»: свой движок стикмен-шортов и разбор репозиториев mromidev — как делали: конвейер, инструменты, модели, настройки, промпты, решения",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/ошибки.md",
+  "project": "17-stickman-mromidev",
+  "what": "17 — ошибки и выводы («только смотрели»: stickman-shorts и репозитории mromidev) — ошибки и тупики: что пробовали, что вышло, почему, как решили",
+  "made_with": "заметки проекта, память ассистента, транскрипты сессий",
+  "source": "см. раздел «Источники»/«Ссылки» в файле"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/cues.md",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/cues.md"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/dsp.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/dsp.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/instruments.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/instruments.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/mix.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/mix.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/music.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/music.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/sfx.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/sfx.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/sfx_gen.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/sfx_gen.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/audio/timeline.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/audio/timeline.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/package.json",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/package.json"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/scripts/bridge-stills.mjs",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/bridge-stills.mjs"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/scripts/bridge_merge.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/bridge_merge.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/scripts/bridge_shots.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/bridge_shots.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/scripts/sbs_sheet.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/sbs_sheet.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/scripts/short_qa.py",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/scripts/short_qa.py"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/Bridge.tsx",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/Bridge.tsx"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/Root.tsx",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/Root.tsx"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/build.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/build.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/cardshade.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/cardshade.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/cast.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/cast.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/grade.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/grade.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/ink.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/ink.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/lensblur.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/lensblur.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/lights.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/lights.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/paint.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/paint.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/shade.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/shade.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/story.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/story.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/toon.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/toon.ts"
+ },
+ {
+  "file": "knowledge/17-stickman-mromidev/files/src-bridge/world.ts",
+  "project": "17-stickman-mromidev",
+  "what": "собственный движок stickman-shorts (Remotion + numpy-звук)",
+  "made_with": "копия файла проекта (пути и секреты вычищены)",
+  "source": "~/Desktop/Проекты/art/shorts/stickman-shorts/engine/src/videos/bridge/world.ts"
+ },
+ {
+  "file": "examples/01-vertical-episodes/ep01-07-obzor-listom.jpg",
+  "project": "01-vertical-episodes",
+  "what": "Лист 4×2 с кадрами из всех 7 эпизодов (ep01 sestra, ep02–04 «Ольховая», ep05 «Диспетчер», ep06–07 «Котельная»); восьмая ячейка — второй кадр ep02. Лиц нет.",
+  "made_with": "Статичные ИИ-кадры Z-Image Turbo (draw-things-cli), озвучка ESpeech-TTS-1 (F5), монтаж ffmpeg: zoompan, зерно, аналоговый грейд, синтезированная атмосфера; видео-модели не используются",
+  "source": "~/Desktop/Проекты/tools/files/ep0{1..7}_*.mp4 (ep01_sestra, ep02_olhovaya_p1, ep03_olhovaya_p2, ep04_olhovaya_p3, ep05_dispetcher, ep06_kotelnaya_p1, ep07_kotelnaya_p2)"
+ },
+ {
+  "file": "examples/01-vertical-episodes/ep02-olhovaya-5s.mp4",
+  "project": "01-vertical-episodes",
+  "what": "Отрывок 5 с без звука из ep02 «Ольховая», ч.1 (магнитофон, медленный наезд камеры), исходный звук вырезан",
+  "made_with": "Статичные ИИ-кадры Z-Image Turbo (draw-things-cli), озвучка ESpeech-TTS-1 (F5), монтаж ffmpeg: zoompan, зерно, аналоговый грейд, синтезированная атмосфера; видео-модели не используются",
+  "source": "~/Desktop/Проекты/tools/files/ep02_olhovaya_p1.mp4 (13,5–18,5 с)"
+ },
+ {
+  "file": "examples/01-vertical-episodes/ep06-kotelnaya-5s.mp4",
+  "project": "01-vertical-episodes",
+  "what": "Отрывок 5 с без звука из ep06 «Котельная на Заречной», ч.1 (котёл с цепью и замком)",
+  "made_with": "Статичные ИИ-кадры Z-Image Turbo (draw-things-cli), озвучка ESpeech-TTS-1 (F5), монтаж ffmpeg: zoompan, зерно, аналоговый грейд, синтезированная атмосфера; видео-модели не используются",
+  "source": "~/Desktop/Проекты/tools/files/ep06_kotelnaya_p1.mp4 (13,5–18,5 с)"
+ },
+ {
+  "file": "examples/02-comfyui-zimage/zimage-do.jpg",
+  "project": "02-comfyui-zimage",
+  "what": "«До»: сид 101, базовый конвейер 1:1 как в исходном воркфлоу, финал ×4; на коже видны блёстки (артефакт жёсткого апскейла перед refine)",
+  "made_with": "Z-Image Turbo (GGUF) + LoRA Lenovo UltraReal вес 1.0, генерация 768×1024 → апскейл+refine (Remacri) → FaceDetailer → финал ×4 (4608×6144, ужато до 900×1200)",
+  "source": "~/Desktop/Проекты/art/lab/Z-Image/s101 v1 — как у автора (блёстки)/4 — финал 4608x6144.png"
+ },
+ {
+  "file": "examples/02-comfyui-zimage/zimage-posle.jpg",
+  "project": "02-comfyui-zimage",
+  "what": "«После»: тот же сид 101 и тот же образ, рецепт v6 из лаборатории — кожа чистая, без блёсток, зерно плёночное",
+  "made_with": "Z-Image Turbo + ClownsharK sampler res_2s + scheduler bong_tangent, 8 шагов, 1200×1600 → SeedVR2 ×1.5 (3B Q8 GGUF, ужато до 900×1200) → плёночное зерно; LoRA Lenovo UltraReal",
+  "source": "~/Desktop/Проекты/art/lab/Z-Image/★ ЛУЧШИЙ пайплайн s101/3 — финал с зерном 1800x2400.png"
+ },
+ {
+  "file": "examples/02-comfyui-zimage/zimage-lora-isometric.jpg",
+  "project": "02-comfyui-zimage",
+  "what": "Пример одной LoRA из банка: изометрическая «комната на острове» (пресет game_iso)",
+  "made_with": "Z-Image Turbo + LoRA redmond_isometric вес 0.85 (триггер ISOMETRIC / ISOMETRICREDM), 1024×1024, 8 шагов CFG 1.0, sampler res_multistep / scheduler simple",
+  "source": "~/comfyui/output/bank/game_iso_v1_00001_.png"
+ },
+ {
+  "file": "examples/03-madk1d/madk1d-cloth-kadr.jpg",
+  "project": "03-madk1d",
+  "what": "Кадр: логотип «MADK1D КРИПИПАСТЫ» на колышущейся бумаге-ткани, чёрный фон, людей в кадре нет",
+  "made_with": "Кодовый движок клипа: HTML-страница с render(t), ткань-бумага на Verlet (paper.js, three.js/Canvas2D), рендер Playwright (Chrome) + ffmpeg; генеративных моделей в этом фрагменте нет",
+  "source": "~/Desktop/Проекты/art/shorts/madk1d/6_renders/madk1d-cloth-test.mp4 (t=3,4 с)"
+ },
+ {
+  "file": "examples/03-madk1d/madk1d-cloth-5s.mp4",
+  "project": "03-madk1d",
+  "what": "Отрывок 5 с: тот же элемент в движении (тестовый рендер ткани 1080×1080, не финальный клип; финальные версии содержат кадры с людьми и не взяты)",
+  "made_with": "Кодовый движок клипа: HTML-страница с render(t), ткань-бумага на Verlet (paper.js, three.js/Canvas2D), рендер Playwright (Chrome) + ffmpeg; генеративных моделей в этом фрагменте нет",
+  "source": "~/Desktop/Проекты/art/shorts/madk1d/6_renders/madk1d-cloth-test.mp4 (1,8–6,8 с)"
+ },
+ {
+  "file": "examples/04-marker-sketch/marker-sketch-bag.jpg",
+  "project": "04-marker-sketch",
+  "what": "Рисунок «маркером»: сумка-термокороб с лямками, после обработки xerox.py",
+  "made_with": "Z-Image Turbo + LoRA Journal Sketching вес 0.9, триггер rfri10, промпт «rfri10, quick loose black ink line drawing of …, isolated on plain white paper, minimal lines, no shading, no color, monochrome»; затем xerox.py --thick 2 (чёрная «ксероксная» линия на прозрачном фоне, здесь положена на белый)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/03_processed/ms_journal_03_00001__t2.png (исходная генерация 02_gen/ms_journal_03_00001_.png)"
+ },
+ {
+  "file": "examples/04-marker-sketch/marker-sketch-glasses.jpg",
+  "project": "04-marker-sketch",
+  "what": "Рисунок «маркером»: солнцезащитные очки, после обработки xerox.py",
+  "made_with": "Z-Image Turbo + LoRA Journal Sketching вес 0.9, триггер rfri10, промпт «rfri10, quick loose black ink line drawing of …, isolated on plain white paper, minimal lines, no shading, no color, monochrome»; затем xerox.py --thick 2 (чёрная «ксероксная» линия на прозрачном фоне, здесь положена на белый)",
+  "source": "~/Desktop/Проекты/art/lab/marker-sketch/03_processed/ms_journal_04_00001__t2.png (исходная генерация 02_gen/ms_journal_04_00001_.png)"
+ },
+ {
+  "file": "examples/05-web20-motion-reel/web20-badge-kadr.jpg",
+  "project": "05-web20-motion-reel",
+  "what": "Кадр из вертикальной версии: значок «WEB 2.0 beta» в стиле нулевых («моё тело содержит…»)",
+  "made_with": "Всё нарисовано кодом: WebGL2, Canvas2D, three.js, HTML-страницы; кадры снимает Playwright, сборка ffmpeg, 60 fps; ИИ-картинки только как сырьё, видео-генерации нет",
+  "source": "~/Desktop/Проекты/art/shorts/web20/04_renders/final/web20-vertical.mp4 (t=45 с)"
+ },
+ {
+  "file": "examples/05-web20-motion-reel/web20-horizontal-5s.mp4",
+  "project": "05-web20-motion-reel",
+  "what": "Отрывок 5 с из горизонтальной версии: страницы «сеть 2.0» (псевдо-соцсеть нулевых), без звука",
+  "made_with": "Всё нарисовано кодом: WebGL2, Canvas2D, three.js, HTML-страницы; кадры снимает Playwright, сборка ffmpeg, 60 fps; ИИ-картинки только как сырьё, видео-генерации нет",
+  "source": "~/Desktop/Проекты/art/shorts/web20/04_renders/final/web20-full.mp4 (70,5–75,5 с)"
+ },
+ {
+  "file": "examples/05-web20-motion-reel/web20-vertical-5s.mp4",
+  "project": "05-web20-motion-reel",
+  "what": "Отрывок 5 с из вертикальной версии 9:16: значок WEB 2.0 и паутина с сердцем, без звука",
+  "made_with": "Всё нарисовано кодом: WebGL2, Canvas2D, three.js, HTML-страницы; кадры снимает Playwright, сборка ffmpeg, 60 fps; ИИ-картинки только как сырьё, видео-генерации нет",
+  "source": "~/Desktop/Проекты/art/shorts/web20/04_renders/final/web20-vertical.mp4 (44–49 с); тот же файл лежит как ~/films/showcase/render8/web20-vertical.mp4"
+ },
+ {
+  "file": "examples/06-musicpage/musicpage-hand-v2-kadr.jpg",
+  "project": "06-musicpage",
+  "what": "Кадр: слово «убил» собирается на чёрном поверх дождя на стекле (ручной ролик hand_v2)",
+  "made_with": "Remotion (React) + движок приёмов проекта: текст по словам по выравниванию голоса (tools/align.py), ночная съёмка-подложка с зерном; ручной ролик «на уровне референса», сборка вручную; генерации картинок нет",
+  "source": "~/films/musicpage/render/hand_v2.mp4 (t=3,2 с)"
+ },
+ {
+  "file": "examples/06-musicpage/musicpage-hand-v2-5s.mp4",
+  "project": "06-musicpage",
+  "what": "Отрывок 5 с: строка собирается по слову на чёрном, затем растворяется в зернистой ночной съёмке (без звука, людей нет)",
+  "made_with": "Remotion (React) + движок приёмов проекта: текст по словам по выравниванию голоса (tools/align.py), ночная съёмка-подложка с зерном; ручной ролик «на уровне референса», сборка вручную; генерации картинок нет",
+  "source": "~/films/musicpage/render/hand_v2.mp4 (1,0–6,0 с)"
+ },
+ {
+  "file": "examples/07-one-drop-murmuration/murmuration-kadr.jpg",
+  "project": "07-one-drop-murmuration",
+  "what": "Кадр: стая птиц садится в водяной знак «23AG» на белом фоне",
+  "made_with": "Кодом: ASCII-птицы (2587 частиц) на WebGL/Canvas, страница film.html с FILM.renderFrame(t), рендер Playwright + ffmpeg через pipe; генеративных моделей нет",
+  "source": "~/films/one-drop/assets/murmuration/murmuration-23ag.mp4 (t=21 с)"
+ },
+ {
+  "file": "examples/07-one-drop-murmuration/murmuration-5s.mp4",
+  "project": "07-one-drop-murmuration",
+  "what": "Отрывок 5 с: стая летит и складывается в буквы «23AG» (без звука)",
+  "made_with": "Кодом: ASCII-птицы (2587 частиц) на WebGL/Canvas, страница film.html с FILM.renderFrame(t), рендер Playwright + ffmpeg через pipe; генеративных моделей нет",
+  "source": "~/films/one-drop/assets/murmuration/murmuration-23ag.mp4 (14,5–19,5 с)"
+ },
+ {
+  "file": "examples/08-cartoon-blender/styles-warm-ink-soft-clay-graphic-flat.jpg",
+  "project": "08-cartoon-blender",
+  "what": "Лист сравнения трёх стилей (warm-ink, soft-clay, graphic-flat) на одной сцене: общий, средний, крупный план, предмет, лента",
+  "made_with": "Blender 5.2 в фоне (headless), своя система стилей из 8 слоёв, герой из MPFB; без генеративных моделей, всё кодом",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/styles/compare.jpg"
+ },
+ {
+  "file": "examples/08-cartoon-blender/genres-bulochki-4-zhanra.jpg",
+  "project": "08-cartoon-blender",
+  "what": "Сцена-панграмма «Булочки» (дед, соседка, внук на веранде) в четырёх жанровых стилях, итог раунда 6",
+  "made_with": "Blender 5.2 headless, каст v7 (дед, внук, соседка), сравнение жанров скриптом compare.py; без генеративных моделей",
+  "source": "~/Desktop/Проекты/art/shorts/cartoon-pipeline/styles/genres_compare_bodies_r6_1100.jpg"
+ },
+ {
+  "file": "examples/08-cartoon-blender/s01-kadr.jpg",
+  "project": "08-cartoon-blender",
+  "what": "Кадр из старого шорта s01: герой в комбинезоне и шляпе идёт по лугу (вертикаль 9:16)",
+  "made_with": "Blender headless, низкополигональный стиль, ранняя попытка от 07.12.2026",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/04_renders/s01.mp4"
+ },
+ {
+  "file": "examples/08-cartoon-blender/s01-5s.mp4",
+  "project": "08-cartoon-blender",
+  "what": "Весь шорт s01 целиком (5 с, 540x960 пересжато до 405x720, без звука)",
+  "made_with": "Blender headless, рендер кадрами, сборка ffmpeg",
+  "source": "~/Desktop/Проекты/art/shorts/blender-shorts/04_renders/s01.mp4"
+ },
+ {
+  "file": "examples/09-cygnus-dirty-storm/cygnus-v3-kadr.jpg",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Кадр петли «Cygnus X-1»: чёрная дыра с аккреционным диском, поток вещества от звезды-компаньона",
+  "made_with": "чистый WebGL2 + GLSL в браузере, без библиотек; версия v3; видео собрано ffmpeg",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/04_renders/02_cygnus_loop_v3.mp4"
+ },
+ {
+  "file": "examples/09-cygnus-dirty-storm/cygnus-v3-5s.mp4",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Отрывок 5 с из бесшовной 10-секундной петли «Cygnus X-1» v3",
+  "made_with": "WebGL2 + GLSL, 1920x1080 исходник, здесь пересжато до 720 px по длинной стороне, без звука",
+  "source": "~/Desktop/Проекты/art/shorts/cygnus-x1/04_renders/02_cygnus_loop_v3.mp4"
+ },
+ {
+  "file": "examples/09-cygnus-dirty-storm/dirty-storm-v6-kadr.jpg",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Кадр петли «Грязная гроза»: ночное извержение вулкана, молния в столбе пепла, лава в воде",
+  "made_with": "чистый WebGL2 + GLSL в браузере; версия v6; сначала 4K-стилл, потом бесшовная петля через ffmpeg",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/04_renders/06_dirty_storm_loop_v6.mp4"
+ },
+ {
+  "file": "examples/09-cygnus-dirty-storm/dirty-storm-v6-5s.mp4",
+  "project": "09-cygnus-dirty-storm",
+  "what": "Отрывок 5 с из 10-секундной петли «Грязная гроза» v6",
+  "made_with": "WebGL2 + GLSL, 1920x1080 исходник, здесь 720 px по длинной стороне, без звука",
+  "source": "~/Desktop/Проекты/art/shorts/dirty-storm/04_renders/06_dirty_storm_loop_v6.mp4"
+ },
+ {
+  "file": "examples/10-ink-oil-painting/tush-lotos-i-lastochka.jpg",
+  "project": "10-ink-oil-painting",
+  "what": "Тушь: лотос, бутон и ласточка на рисовой бумаге, иероглифическая надпись и красная печать",
+  "made_with": "процедурная живопись в браузере: WebGL2-шейдеры (диффузия туши по волокнам бумаги) + Canvas2D-мазки, скилл ink-wash-painting; без генерации картинок",
+  "source": "~/Desktop/Проекты/art/lab/ink-wash/01_images/paintings/05_hetang_lotus-pond.png"
+ },
+ {
+  "file": "examples/10-ink-oil-painting/maslo-doroga-zakat.jpg",
+  "project": "10-ink-oil-painting",
+  "what": "Масло в манере густого мазка: дорога через жёлтое поле с маками, кипарисы, закат, раунд 8",
+  "made_with": "свой движок мазка oil-impasto (мазок по волоскам, Node + Canvas), сверка 1:1 с музейным CC0-фото; без генерации картинок",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/01_images/r8_road.png"
+ },
+ {
+  "file": "examples/10-ink-oil-painting/ararat-den.jpg",
+  "project": "10-ink-oil-painting",
+  "what": "Фон «Арарат» для Morning brief, дневная версия: гора, туман, монастырь Хор Вирап, цапля",
+  "made_with": "Canvas 2D кодом, без библиотек; рельеф из открытых данных высот Terrarium (AWS), мазки по склону; версия r10",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/01_images/r10_wide_day.png"
+ },
+ {
+  "file": "examples/11-calligraphy/kalligrafiya-grace.jpg",
+  "project": "11-calligraphy",
+  "what": "Слово Grace спенсерианским росчерком: тонкие связки, несколько переплетённых овалов",
+  "made_with": "скилл calligraphy, Python (numpy, scipy, pillow) пишет путь и отдаёт SVG; здесь PNG-растр того же результата, без шрифта и референса",
+  "source": "~/Desktop/Проекты/art/lab/calligraphy-engine/samples/Grace_0.png (вектор рядом: Grace_0.svg)"
+ },
+ {
+  "file": "examples/11-calligraphy/kalligrafiya-wild.jpg",
+  "project": "11-calligraphy",
+  "what": "Слово Wild тем же росчерком: крупная заглавная W с овалом, строчные мелкие",
+  "made_with": "скилл calligraphy, Python движок engine.py; PNG-растр результата, вектор в Wild_0.svg",
+  "source": "~/Desktop/Проекты/art/lab/calligraphy-engine/samples/Wild_0.png (вектор рядом: Wild_0.svg)"
+ },
+ {
+  "file": "examples/12-bereg-trailer/bereg-kadr-lavanda.jpg",
+  "project": "12-bereg-trailer",
+  "what": "Кадр трейлера игры «Берег»: лавандовое поле на закате, горы вдали",
+  "made_with": "игровой движок Godot 4.8, съёмка планов камерой внутри игры, монтаж под трек",
+  "source": "~/Movies/chillgame/Берег-трейлер-1080.mp4 (9 с)"
+ },
+ {
+  "file": "examples/12-bereg-trailer/bereg-5s.mp4",
+  "project": "12-bereg-trailer",
+  "what": "Отрывок 5 с из начала трейлера «Берег»: машина едет по прибрежной дороге на закате",
+  "made_with": "Godot 4.8, 1080p исходник (49 с, 17 планов), здесь 720 px, без звука",
+  "source": "~/Movies/chillgame/Берег-трейлер-1080.mp4 (с 1,5 с)"
+ },
+ {
+  "file": "examples/13-karuseli/karuseli-svet-zastavka.jpg",
+  "project": "13-karuseli",
+  "what": "Визуал A «Свет карусели»: веер обложек на мягком синем свечении, заставка приложения (обрезана без кнопок)",
+  "made_with": "макет визуала для iPhone-приложения «Карусели», вырезка из общего листа макетов",
+  "source": "~/Desktop/Проекты/karuseli/Карусели/визуал-A-свет.png"
+ },
+ {
+  "file": "examples/13-karuseli/karuseli-oblozhka-sinyaya.jpg",
+  "project": "13-karuseli",
+  "what": "Готовая обложка карусели: синий фон, плакатный шрифт, заголовок «Почему я перестала писать длинные посты»",
+  "made_with": "шаблон обложки из приложения «Карусели», вырезка только карточки из макета без интерфейса",
+  "source": "~/Desktop/Проекты/karuseli/Карусели/визуал-A-свет.png"
+ },
+ {
+  "file": "examples/14-ornament/ornament-promo-kadr-zoloto.jpg",
+  "project": "14-ornament",
+  "what": "Кадр промо-ролика Ornament: фото машины превращено в золотой рельеф",
+  "made_with": "эффект инструмента Ornament (фото в линии и рельеф), кадры Playwright, сборка ffmpeg; фото с Pexels",
+  "source": "~/Desktop/Медиа/Видео/ornament-motion-v7.mp4 (19 с)"
+ },
+ {
+  "file": "examples/14-ornament/ornament-promo-5s.mp4",
+  "project": "14-ornament",
+  "what": "Отрывок 5 с из промо «One image. Ways to see it.»: переход из чёрно-белой гравюры в красную версию и титр WAYS",
+  "made_with": "финал v7, рендер кадрами (Playwright, ffmpeg), 60 fps исходник, здесь 30 fps, 720 px, без звука",
+  "source": "~/Desktop/Медиа/Видео/ornament-motion-v7.mp4 (с 9,5 с)"
+ },
+ {
+  "file": "examples/14-ornament/ornament-3d-zoloto-relief.jpg",
+  "project": "14-ornament",
+  "what": "Результат Ornament 3D: линии картинки превращены в золотой объёмный рельеф, вырезан только 3D-объект",
+  "made_with": "страница Ornament 3D, свой рендерер на WebGL2 (gl.js, без three.js); вырезка из кадра промо без интерфейса",
+  "source": "~/Desktop/Медиа/Видео/ornament-motion-v7.mp4 (27 с)"
+ },
+ {
+  "file": "docs/истории-фото-промпты.md",
+  "project": "docs",
+  "what": "Истории, фото, промпты: рабочая записка",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/картинки-comfyui-lora.md",
+  "project": "docs",
+  "what": "Картинки на своём Mac: ComfyUI, LoRA, графика, карусели, мокапы",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/клипы-3d-графика-кодом.md",
+  "project": "docs",
+  "what": "Клипы, 3D и графика кодом: рабочая записка",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/ошибки.md",
+  "project": "docs",
+  "what": "Ошибки и пометки",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/посты-telegram.md",
+  "project": "docs",
+  "what": "Посты Telegram: AI-видео, картинки, 3D, звук",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/разборы-роликов.md",
+  "project": "docs",
+  "what": "Разборы роликов: AI-видео, картинки, 3D, монтаж, карусели",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/репозитории.md",
+  "project": "docs",
+  "what": "Репозитории",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/рецепты.md",
+  "project": "docs",
+  "what": "Рецепты",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/справочник.md",
+  "project": "docs",
+  "what": "Справочник: модели, LoRA, промпты, звук, скиллы, правила",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "docs/ссылки.md",
+  "project": "docs",
+  "what": "Ссылки",
+  "made_with": "сводный текст",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "page/index.html",
+  "project": "page",
+  "what": "офлайн-страница: рецепты, ошибки, примеры, репозитории, ссылки с поиском",
+  "made_with": "HTML + JS (данные в page/*.js)",
+  "source": "артефакт «ИИ-ролики и картинки», версия 5"
+ },
+ {
+  "file": "examples/bambuk.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (bambuk.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/luna-detal.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (luna-detal.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/luna.mp4",
+  "project": "recipes",
+  "what": "картинка к рецепту (luna.mp4)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/luna.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (luna.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/ornament-liniya.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (ornament-liniya.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/ornament-neon.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (ornament-neon.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/ornament-stili.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (ornament-stili.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/raketa-vert.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (raketa-vert.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/raketa.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (raketa.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/rynok.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (rynok.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "examples/svitok.webp",
+  "project": "recipes",
+  "what": "картинка к рецепту (svitok.webp)",
+  "made_with": "см. рецепт в docs/рецепты.md",
+  "source": "набор из репозитория 23ag1/ai-video-kit (собран другой сессией 25.12.2026 из тех же материалов)"
+ },
+ {
+  "file": "README.md",
+  "project": "root",
+  "what": "с чего начать и что где лежит",
+  "made_with": "текст",
+  "source": "написано для пакета"
+ },
+ {
+  "file": "CLAUDE.md",
+  "project": "root",
+  "what": "инструкция для агента друга (Claude Code)",
+  "made_with": "текст",
+  "source": "написано для пакета"
+ },
+ {
+  "file": "AGENTS.md",
+  "project": "root",
+  "what": "та же инструкция для других агентов",
+  "made_with": "текст",
+  "source": "написано для пакета"
+ }
+]

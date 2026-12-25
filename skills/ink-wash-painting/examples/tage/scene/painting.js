@@ -5,6 +5,7 @@
 // Darkest: the near boulders and the willow; palest: far pinnacles and mist. Only colour: the seal.
 import { slabPeak, farPinnacle } from './peaks.js';
 import { boulder, massRock, facetRock } from './rocks.js';
+import { axeRock } from './axerock.js';
 import { pine, willow, bareTree } from './trees.js';
 import { willowTree } from './willow.js';
 import { palace, ground, figure, poem, reeds } from './details.js';
@@ -13,18 +14,23 @@ import { rng } from '../../../kit/brush/brush.js';
 import { blob } from '../../../kit/brush/ink.js';
 import { hairyStroke } from '../../../kit/brush/hairy.js';
 
-// study mode: one rock, large and alone, to compare with the master's at the same size
-export const STUDY_ROCK = {
-  outline: [[70, 540], [190, 452], [330, 440], [446, 482], [526, 574], [546, 712], [508, 830], [300, 866], [96, 856], [56, 712], [70, 540]],
-  faces: [
-    { poly: [[70, 540], [190, 452], [330, 440], [446, 482], [400, 528], [262, 552], [140, 584]], tone: .08, dir: .25, chop: [60, 16] },
-    { poly: [[70, 540], [140, 584], [262, 552], [306, 706], [292, 866], [96, 856], [56, 712]], tone: .9, dir: 1.3, chop: [70, 34] },
-    { poly: [[262, 552], [400, 528], [446, 482], [526, 574], [546, 712], [508, 830], [292, 866], [306, 706]], tone: .55, dir: 1.05, chop: [64, 30] },
-  ],
-  breaks: [[[140, 584], [262, 552], [400, 528], [446, 482]], [[262, 552], [290, 640], [306, 706], [298, 800]]],
-  depth: .1, seed: 77, base: 866,
-};
-export function paintStudy(c) { facetRock(c, STUDY_ROCK, false); }
+// study mode: Ma Yuan's two near boulders at the size of the scan crop, to compare stroke for stroke
+const STUDY = [
+  { outline: [[396, 690], [440, 650], [560, 640], [620, 668], [626, 860], [400, 860], [396, 690]],
+    faces: [
+      { poly: [[396, 690], [440, 650], [560, 640], [620, 668], [580, 700], [430, 708]], dir: .25, tone: .12, chop: [60, 12] },
+      { poly: [[396, 690], [430, 708], [580, 700], [620, 668], [626, 860], [400, 860]], dir: 1.62, tone: .75, chop: [110, 20] },
+    ],
+    breaks: [[[396, 690], [430, 708], [580, 700], [620, 668]]], depth: .12, seed: 72, base: 860 },
+  { outline: [[20, 860], [20, 330], [44, 300], [150, 352], [262, 420], [300, 446], [336, 560], [364, 700], [380, 860], [20, 860]],
+    faces: [
+      { poly: [[20, 330], [44, 300], [150, 352], [262, 420], [300, 446], [318, 560], [300, 700], [250, 860], [20, 860]], dir: 2.0, tone: .3, chop: [150, 18], rows: 4 },
+      { poly: [[300, 446], [336, 560], [364, 700], [380, 860], [250, 860], [300, 700], [318, 560]], dir: 1.72, tone: .92, chop: [120, 22], rows: 4, density: 1.4 },
+    ],
+    breaks: [[[300, 446], [318, 560], [300, 700], [262, 840]]],
+    clefts: [[[364, 700], [400, 700], [410, 860], [380, 860]]], depth: .1, seed: 69, base: 860, ridge: 7 },
+];
+export function paintStudy(c) { for (const sp of STUDY) axeRock(c, sp, false); }
 
 export function paintScene(c, notan) {
   // far pinnacles right, in the sky above the mist
@@ -64,35 +70,42 @@ export function paintScene(c, notan) {
   // near ground: the boulders bottom left, a bare tree on them, the path, the willow, the dancers
   ground(c, [[0, 962], [60, 958], [120, 950], [190, 962], [250, 978], [300, 994], [360, 1012], [420, 1022], [470, 1026], [560, 1018], [640, 1012]], [[0, 1004], [70, 998], [140, 994], [200, 1006], [262, 1022], [310, 1044], [362, 1062], [420, 1072], [480, 1078], [560, 1070], [640, 1064]], notan);
   // the near rocks: two great rounded boulders with a dark cleft between them, sunk in their ground shadow
-  facetRock(c, {
-    outline: [[0, 690], [60, 676], [160, 688], [244, 738], [290, 822], [282, 910], [180, 934], [0, 944], [0, 690]],
+  // the near rocks, cut like Ma Yuan's: a great leaning slab whose ridge runs down to the right (its long face
+  // swept from the ridge, its steep end in shadow), a dark cleft, a lower block with a lit top and a dark front
+  axeRock(c, {
+    outline: [[214, 870], [254, 842], [318, 846], [350, 872], [354, 950], [222, 954], [214, 870]],
     faces: [
-      { poly: [[0, 690], [60, 676], [160, 688], [244, 738], [196, 752], [104, 736], [0, 748]], tone: .2, dir: .35, chop: [50, 18] },
-      { poly: [[0, 748], [104, 736], [196, 752], [244, 738], [290, 822], [282, 910], [180, 934], [0, 944]], tone: .85, dir: 1.3, chop: [70, 30] },
+      { poly: [[214, 870], [254, 842], [318, 846], [350, 872], [312, 884], [244, 888]], dir: .3, tone: .1, chop: [40, 9] },
+      { poly: [[214, 870], [244, 888], [312, 884], [350, 872], [354, 950], [222, 954]], dir: 1.62, tone: .82, chop: [80, 16] },
     ],
-    breaks: [[[0, 748], [104, 736], [196, 752], [244, 738]], [[150, 744], [166, 820], [160, 930]]], depth: .12, seed: 69, base: 938,
+    breaks: [[[214, 870], [244, 888], [312, 884], [350, 872]]], depth: .1, seed: 72, base: 950, ridge: 2.8,
   }, notan);
-  facetRock(c, {
-    outline: [[214, 874], [262, 846], [312, 850], [344, 882], [350, 920], [326, 948], [250, 952], [220, 926], [214, 874]],
+  axeRock(c, {
+    outline: [[0, 944], [0, 668], [26, 652], [110, 690], [196, 746], [232, 770], [262, 846], [280, 940], [0, 944]],
     faces: [
-      { poly: [[214, 874], [262, 846], [312, 850], [344, 882], [300, 880], [250, 888]], tone: .2, dir: .3, chop: [36, 14] },
-      { poly: [[214, 874], [250, 888], [300, 880], [344, 882], [350, 920], [326, 948], [250, 952], [220, 926]], tone: .7, dir: 1.4, chop: [50, 24] },
+      { poly: [[0, 668], [26, 652], [110, 690], [196, 746], [232, 770], [244, 846], [226, 940], [0, 944]], dir: 2.0, tone: .34, chop: [110, 15],
+        folds: [[[0, 790], [70, 808], [150, 846], [214, 900]], [[60, 724], [110, 745]]] },
+      { poly: [[232, 770], [262, 846], [280, 940], [226, 940], [244, 846]], dir: 1.72, tone: .92, chop: [90, 16] },
     ],
-    breaks: [[[214, 874], [250, 888], [300, 880], [344, 882]]], depth: .1, seed: 72, base: 950,
+    breaks: [[[232, 770], [244, 846], [230, 930]]],
+    clefts: [[[260, 846], [278, 854], [296, 950], [278, 950]]], depth: .12, seed: 69, base: 940, ridge: 3.2,
   }, notan);
   bareTree(c, { x: 90, y: 696, ang: -1.75, len: 80, seed: 81 }, notan);
   bareTree(c, { x: 168, y: 728, ang: -1.2, len: 64, seed: 82 }, notan);
   reeds(c, [[470, 1000, 22], [500, 992, 14], [40, 950, 16]], notan);
   willowTree(c, {
-    // grown as one tree: the trunk from the bank (an S), flowing on into the main limb arching over the path;
-    // the other crown limbs leave its top; branches all along the trunk; strands from the twig tips
-    trunk: [[606, 1010], [613, 976], [612, 940], [601, 902], [587, 862], [575, 822], [566, 786], [560, 742]],
-    w0: 34,
-    leader: { ang: -2.45, len: 270, G: .45 },
-    limbs: [[-1.8, 190, .5], [-1.0, 170, .45], [-2.75, 230, .3], [-2.45, 210, .4]],   // [angle, length, gravity]
-    roots: [[2.95, 32, 10], [.2, 26, 9], [2.45, 18, 7]],
-    trunkBranches: 1,                                // a willow's trunk is nearly bare: one thin shoot
-    strandsAbove: 900,
+    // a whole weeping willow: a short gnarled trunk from the right edge to a knotty head at ~.67 of the height,
+    // limbs arching into a dome above it, curtains of whips falling to a ragged hem above the path
+    trunk: [[628, 1006], [634, 968], [628, 930], [610, 894], [586, 860], [568, 822], [563, 790]],
+    w0: 32,
+    head: [],
+    dome: [505, 625, 165, 130],                                       // [cx, cy, rx, ry] the crown the branches grow into
+    limbW: 17,                                                        // limbs: [deg, length, width, x, y on the trunk]
+    // pipe model: the three that continue the trunk (~28 wide at the top) are ~16 each (3 × 16² ≈ 28²), starting
+    // inside the trunk below its top; two smaller side limbs leave lower down
+    limbs: [[-122, 175, .95, 566, 790], [-92, 190, 1, 561, 776], [-60, 150, .9, 566, 784], [-155, 130, .5, 574, 830], [-25, 100, .45, 578, 818]],
+    knots: [[566, 800, 4], [590, 880, 4], [606, 930, 5]],
+    hem: 930, wind: -8, keep: .6, perSite: 3, whipDepth: 2, backShare: .4,
     seed: 91,
   }, notan);
   if (!notan) {

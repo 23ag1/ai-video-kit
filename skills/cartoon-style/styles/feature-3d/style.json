@@ -1,0 +1,96 @@
+{
+ "name": "feature-3d",
+ "intent": "Big-screen 3D animated feature look: no line, soft smooth light falloff, warm key + cool fill + rim, glowing skin (warm sub-surface shadow), soft cast shadows, light depth of field and bloom, saturated but natural colour, catch-light in the eyes.",
+ "form": {
+  "eye_scale": 0.94,
+  "shade_smooth": "smooth"
+ },
+ "line": {
+  "method": "none"
+ },
+ "shading": {
+  "model": "smooth_toon",
+  "steps": 6,
+  "threshold_low": 0.4,
+  "threshold_high": 1.0,
+  "softness": 1.0,
+  "shadow_multiplier": "#A9B0D8",
+  "light_multiplier": "#FFFEFA",
+  "light_gain": 1.03,
+  "rim_strength": 0.22,
+  "rim_width": 0.3,
+  "rim_colour": "#C4DCFF",
+  "spec_style": "soft",
+  "spec_strength": 0.22,
+  "spec_size": 0.55,
+  "sss_colour": "#B8A39F",
+  "sss_hue_shift_deg": 20.0
+ },
+ "colour": {
+  "mode": "keep",
+  "saturation": 0.88,
+  "value": 1.0,
+  "contrast": 1.0,
+  "black_lift": 0.015,
+  "light_tint": "#FFEBD6"
+ },
+ "materials": {
+  "albedo": "keep",
+  "texture_keep": 1.0,
+  "eye_highlight": 0.9
+ },
+ "light": {
+  "preset": "three_point",
+  "overrides": {
+   "key": {
+    "azimuth": -44,
+    "elevation": 20,
+    "energy": 1.05,
+    "colour": "#FFE2BE",
+    "softness": 6
+   },
+   "fill": {
+    "energy": 0.2
+   },
+   "rim": {
+    "azimuth": 160,
+    "elevation": 30,
+    "energy": 1.0,
+    "colour": "#D6E8FF",
+    "softness": 14
+   }
+  },
+  "ambient": 0.2,
+  "ambient_colour": "#C9D8F0",
+  "shadows": true,
+  "shadow_softness": 1.0,
+  "time_of_day": "day",
+  "ao_strength": 0.6,
+  "ao_distance_m": 0.12,
+  "ao_bg_distance_m": 0.8
+ },
+ "space": {
+  "sky_model": "gradient",
+  "sky_zenith": "#78ADE4",
+  "sky_horizon": "#EAF1F5",
+  "haze_strength": 0.12,
+  "haze_colour": "#DCE8F2",
+  "haze_start_m": 4.0,
+  "haze_depth_m": 10.0,
+  "dof_enabled": true,
+  "dof_fstop": 4.5,
+  "background": "same"
+ },
+ "post": {
+  "saturation": 0.93,
+  "contrast": 0.03,
+  "shadow_tint": "#C4D2F2",
+  "highlight_tint": "#FFF0DC",
+  "tint_strength": 0.12,
+  "bloom_strength": 0.14,
+  "bloom_threshold": 0.78,
+  "bloom_size": 7,
+  "grain_amount": 0.03,
+  "vignette": 0.1
+ }
+}

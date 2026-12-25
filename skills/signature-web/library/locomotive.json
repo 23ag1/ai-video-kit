@@ -1,0 +1,69 @@
+{
+  "url": "https://locomotive.ca",
+  "data": {
+    "fontSize": {
+      "40px": 1,
+      "24px": 1,
+      "16px": 1,
+      "12px": 5
+    },
+    "lineHeight": {
+      "50px": 1,
+      "30px": 1,
+      "24px": 1,
+      "18px": 5
+    },
+    "letterSpacing": {},
+    "fontFamily": {
+      "system-ui": 7,
+      "monospace": 1
+    },
+    "fontWeight": {
+      "400": 6,
+      "600": 2
+    },
+    "spacing": {
+      "128px": 2,
+      "16px": 4,
+      "8px": 4,
+      "32px": 1
+    },
+    "radius": {},
+    "shadow": {},
+    "transition": {
+      "0s": 22
+    },
+    "easing": {
+      "ease": 22
+    },
+    "colorText": {
+      "rgb(49, 49, 49)": 6,
+      "rgb(0, 0, 238)": 2
+    },
+    "colorBg": {},
+    "animation": {}
+  },
+  "canvases": [],
+  "textNodes": 11,
+  "sections": [
+    831,
+    69
+  ],
+  "container": [
+    960,
+    896
+  ],
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 900,
+  "fontsLoaded": [],
+  "weights": {
+    "js": 108,
+    "css": 0,
+    "image": 2,
+    "font": 0,
+    "total": 141
+  }
+}

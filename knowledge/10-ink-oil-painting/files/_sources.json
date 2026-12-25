@@ -1,0 +1,132 @@
+[
+ {
+  "file": "files/oil-impasto/README.md",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/README.md",
+  "what": "описание движка масла и источники"
+ },
+ {
+  "file": "files/oil-impasto/oil.mjs",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/05_source/oil.mjs",
+  "what": "движок масла по волоскам"
+ },
+ {
+  "file": "files/oil-impasto/road.mjs",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/05_source/road.mjs",
+  "what": "сцена «дорога» (r8)"
+ },
+ {
+  "file": "files/oil-impasto/swatch.mjs",
+  "source": "~/Desktop/Проекты/art/lab/oil-impasto/05_source/swatch.mjs",
+  "what": "пробный образец материала"
+ },
+ {
+  "file": "files/morning-brief-bg/README.md",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/README.md",
+  "what": "фон Арарат: структура"
+ },
+ {
+  "file": "files/morning-brief-bg/core.js",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/core.js",
+  "what": "шум и мазок"
+ },
+ {
+  "file": "files/morning-brief-bg/relief.js",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/relief.js",
+  "what": "рельеф, мазки по склону"
+ },
+ {
+  "file": "files/morning-brief-bg/scene.js",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/scene.js",
+  "what": "небо и гора"
+ },
+ {
+  "file": "files/morning-brief-bg/valley.js",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/valley.js",
+  "what": "долина, монастырь, река"
+ },
+ {
+  "file": "files/morning-brief-bg/shot.sh",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/shot.sh",
+  "what": "снимок через невидимый Chrome"
+ },
+ {
+  "file": "files/morning-brief-bg/dem/bake.mjs",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/dem/bake.mjs",
+  "what": "запечь высоты в ararat.js"
+ },
+ {
+  "file": "files/morning-brief-bg/dem/dem.mjs",
+  "source": "~/Desktop/Проекты/art/lab/morning-brief-bg/05_source/dem/dem.mjs",
+  "what": "скачивание тайлов высот"
+ },
+ {
+  "file": "files/mid-autumn-ink/CLAUDE.md",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/CLAUDE.md",
+  "what": "архитектура движка туши"
+ },
+ {
+  "file": "files/mid-autumn-ink/HANDOFF.md",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/.planning/HANDOFF.md",
+  "what": "состояние и предпочтения автора"
+ },
+ {
+  "file": "files/mid-autumn-ink/scene.js",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/scene.js",
+  "what": "описание всей картины"
+ },
+ {
+  "file": "files/mid-autumn-ink/ink.js",
+  "source": "~/Desktop/Проекты/art/lab/mid-autumn-ink/ink.js",
+  "what": "примитивы кисти"
+ },
+ {
+  "file": "files/style-samples/04_stained-glass.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/04_stained-glass/index.html",
+  "what": "образец стиля 04_stained-glass"
+ },
+ {
+  "file": "files/style-samples/05_pointillism.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/05_pointillism/index.html",
+  "what": "образец стиля 05_pointillism"
+ },
+ {
+  "file": "files/style-samples/06_risograph.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/06_risograph/index.html",
+  "what": "образец стиля 06_risograph"
+ },
+ {
+  "file": "files/style-samples/07_oil-impasto.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/07_oil-impasto/index.html",
+  "what": "образец стиля 07_oil-impasto"
+ },
+ {
+  "file": "files/style-samples/08_linocut.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/08_linocut/index.html",
+  "what": "образец стиля 08_linocut"
+ },
+ {
+  "file": "files/style-samples/09_watercolor.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/09_watercolor/index.html",
+  "what": "образец стиля 09_watercolor"
+ },
+ {
+  "file": "files/style-samples/girih.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/girih/index.html",
+  "what": "образец стиля girih"
+ },
+ {
+  "file": "files/style-samples/op-art.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/op-art/index.html",
+  "what": "образец стиля op-art"
+ },
+ {
+  "file": "files/style-samples/suprematism.html",
+  "source": "~/Desktop/Проекты/art/lab/style-samples/05_source/suprematism/index.html",
+  "what": "образец стиля suprematism"
+ },
+ {
+  "file": "files/model-comparison/README-opus-55-vs-56.md",
+  "source": "~/Desktop/Проекты/art/lab/opus-55-vs-56/README.md",
+  "what": "итог сравнения Opus 5.5 и 5.6"
+ }
+]

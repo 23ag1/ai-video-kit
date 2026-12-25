@@ -5,6 +5,7 @@ import { createRuntime } from '../../kit/runtime.js';
 import { recordInkTimes } from '../../kit/brush/inktime.js';
 import { makeLayers, DW, DH } from './scene/layers.js';
 import { paintScene, paintStudy } from './scene/painting.js';
+import { paintChopLab, paintPineLab, paintFigureLab } from './scene/lab.js';
 
 async function start() {
   const q = new URLSearchParams(location.search);
@@ -18,7 +19,7 @@ async function start() {
   // the reveal (painting appearing on blank paper, then the mist starts to drift): ?still skips it, ?t=3 freezes it
   const still = q.has('still') || notan || q.get('study');
   const timeCv = still ? null : recordInkTimes(c.l, c.canvases.ink.width, c.canvases.ink.height, { seed: 31337, dur: .22 });
-  if (q.get('study') === 'rock') paintStudy(c); else paintScene(c, notan);
+  if (q.get('study') === 'rock') paintStudy(c); else if (q.get('study') === 'chop') paintChopLab(c); else if (q.get('study') === 'pine') paintPineLab(c); else if (q.get('study') === 'figure') paintFigureLab(c); else paintScene(c, notan);
 
   const rt = await createRuntime(canvas, { preserveDrawingBuffer: true });
   if (!rt.float) throw new Error('EXT_color_buffer_float is not available');

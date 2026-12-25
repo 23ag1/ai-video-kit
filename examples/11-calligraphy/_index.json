@@ -1,0 +1,4 @@
+[
+{"file": "examples/11-calligraphy/kalligrafiya-grace.jpg", "project": "11-calligraphy", "what": "Слово Grace спенсерианским росчерком: тонкие связки, несколько переплетённых овалов", "made_with": "скилл calligraphy, Python (numpy, scipy, pillow) пишет путь и отдаёт SVG; здесь PNG-растр того же результата, без шрифта и референса", "source": "~/Desktop/Проекты/art/lab/calligraphy-engine/samples/Grace_0.png (вектор рядом: Grace_0.svg)"},
+{"file": "examples/11-calligraphy/kalligrafiya-wild.jpg", "project": "11-calligraphy", "what": "Слово Wild тем же росчерком: крупная заглавная W с овалом, строчные мелкие", "made_with": "скилл calligraphy, Python движок engine.py; PNG-растр результата, вектор в Wild_0.svg", "source": "~/Desktop/Проекты/art/lab/calligraphy-engine/samples/Wild_0.png (вектор рядом: Wild_0.svg)"}
+]

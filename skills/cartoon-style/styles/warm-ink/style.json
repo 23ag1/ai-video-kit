@@ -1,0 +1,142 @@
+{
+ "name": "warm-ink",
+ "intent": "Ink and watercolour storybook: warm brown ink line, two warm tones per form, soft hazy washes behind, paper grain.",
+ "form": {
+  "head_scale": 1.18,
+  "neck_scale": 0.9,
+  "eye_scale": 1.0,
+  "hand_scale": 0.95,
+  "shade_smooth": "smooth",
+  "soften_iterations": 1,
+  "soften_factor": 0.4,
+  "soften_roles": [
+   "prop"
+  ]
+ },
+ "line": {
+  "method": "freestyle",
+  "extent": "full",
+  "width_px": 12.0,
+  "inner_ratio": 0.5,
+  "far_ratio": 0.7,
+  "near_m": 3.0,
+  "far_m": 12.0,
+  "taper": 0.7,
+  "pressure": "shadow_side",
+  "pressure_amount": 0.9,
+  "colour": "#3B2819",
+  "alpha": 1.0,
+  "crease_angle_deg": 110,
+  "jitter_px": 1.4,
+  "jitter_scale": 40,
+  "background_lines": false
+ },
+ "shading": {
+  "model": "cel",
+  "steps": 2,
+  "threshold_low": 0.3,
+  "threshold_high": 0.7,
+  "softness": 0.55,
+  "shadow_multiplier": "#E0CCCC",
+  "light_multiplier": "#FFFFFF",
+  "light_gain": 1.0,
+  "rim_strength": 0.0,
+  "spec_style": "none"
+ },
+ "colour": {
+  "mode": "keep",
+  "palette": [
+   "#F3EADB",
+   "#C8664A",
+   "#E0A43A",
+   "#34477A",
+   "#8BA388",
+   "#6E4A6B"
+  ],
+  "snap_stage": "albedo",
+  "role_colours": {
+   "skin": "#E8B48F",
+   "hair": "#5A3E2B",
+   "cloth": "#BE5F47",
+   "shoe": "#6E4A6B",
+   "foliage": "#8FA67A",
+   "wood": "#C4905C",
+   "stone": "#E3D6BC",
+   "ground": "#A8B58A",
+   "prop": "#8FA67A"
+  },
+  "role_detail": 0.8,
+  "saturation": 0.92,
+  "value": 1.04,
+  "contrast": 1.0,
+  "tint": "#FFFFFF",
+  "black_lift": 0.08,
+  "light_tint": "#FFF6EA"
+ },
+ "materials": {
+  "albedo": "keep",
+  "texture_keep": 0.6,
+  "overlay_type": "paper",
+  "overlay_amount": 0.22,
+  "overlay_scale": 1.0,
+  "overlay_space": "screen",
+  "wash_unevenness": 0.4,
+  "wash_scale": 6.0
+ },
+ "light": {
+  "preset": "three_point",
+  "overrides": {
+   "key": {
+    "azimuth": -50,
+    "elevation": 38,
+    "energy": 0.95,
+    "softness": 22
+   },
+   "fill": {
+    "energy": 0.35,
+    "softness": 40
+   },
+   "rim": {
+    "energy": 0.45
+   }
+  },
+  "ambient": 0.34,
+  "ambient_colour": "#F0DCC8",
+  "shadows": true,
+  "shadow_softness": 1.3,
+  "time_of_day": "day"
+ },
+ "space": {
+  "sky_model": "gradient",
+  "sky_zenith": "#78B4DD",
+  "sky_horizon": "#C5E0EE",
+  "haze_strength": 0.16,
+  "haze_colour": "#F3EADB",
+  "haze_start_m": 3.0,
+  "haze_depth_m": 7.0,
+  "background": "painted_flat",
+  "bg_steps": 2,
+  "bg_texture_keep": 0.0,
+  "bg_saturation": 0.9,
+  "bg_value": 1.12,
+  "bg_tint": "#F3EADB",
+  "bg_tint_amount": 0.05,
+  "bg_mottle": 0.2,
+  "bg_haze_boost": 1.3,
+  "ground_albedo": "flatten"
+ },
+ "post": {
+  "saturation": 0.96,
+  "shadow_tint": "#D9B3A0",
+  "highlight_tint": "#FFE6C2",
+  "tint_strength": 0.22,
+  "kuwahara_size": 2,
+  "grain_amount": 0.3,
+  "grain_scale": 1.2,
+  "grain_blotch": 0.5,
+  "vignette": 0.12,
+  "frame_hold": 1,
+  "edge_darkening": 0.85,
+  "edge_width_px": 2.2
+ }
+}

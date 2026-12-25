@@ -1,0 +1,23 @@
+[
+  {
+    "file": "examples/05-web20-motion-reel/web20-badge-kadr.jpg",
+    "project": "05-web20-motion-reel",
+    "what": "Кадр из вертикальной версии: значок «WEB 2.0 beta» в стиле нулевых («моё тело содержит…»)",
+    "made_with": "Всё нарисовано кодом: WebGL2, Canvas2D, three.js, HTML-страницы; кадры снимает Playwright, сборка ffmpeg, 60 fps; ИИ-картинки только как сырьё, видео-генерации нет",
+    "source": "~/Desktop/Проекты/art/shorts/web20/04_renders/final/web20-vertical.mp4 (t=45 с)"
+  },
+  {
+    "file": "examples/05-web20-motion-reel/web20-horizontal-5s.mp4",
+    "project": "05-web20-motion-reel",
+    "what": "Отрывок 5 с из горизонтальной версии: страницы «сеть 2.0» (псевдо-соцсеть нулевых), без звука",
+    "made_with": "Всё нарисовано кодом: WebGL2, Canvas2D, three.js, HTML-страницы; кадры снимает Playwright, сборка ffmpeg, 60 fps; ИИ-картинки только как сырьё, видео-генерации нет",
+    "source": "~/Desktop/Проекты/art/shorts/web20/04_renders/final/web20-full.mp4 (70,5–75,5 с)"
+  },
+  {
+    "file": "examples/05-web20-motion-reel/web20-vertical-5s.mp4",
+    "project": "05-web20-motion-reel",
+    "what": "Отрывок 5 с из вертикальной версии 9:16: значок WEB 2.0 и паутина с сердцем, без звука",
+    "made_with": "Всё нарисовано кодом: WebGL2, Canvas2D, three.js, HTML-страницы; кадры снимает Playwright, сборка ffmpeg, 60 fps; ИИ-картинки только как сырьё, видео-генерации нет",
+    "source": "~/Desktop/Проекты/art/shorts/web20/04_renders/final/web20-vertical.mp4 (44–49 с); тот же файл лежит как ~/films/showcase/render8/web20-vertical.mp4"
+  }
+]

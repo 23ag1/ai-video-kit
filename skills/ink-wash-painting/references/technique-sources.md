@@ -143,3 +143,59 @@ to every tip. Decompose into chains: the child with the same branchSize CONTINUE
 flows on into the longest limb as one stroke); every other child starts a new chain AT THE PARENT NODE with the
 parent's radius there, and thins faster over its shorter path. Chains are Catmull-Rom smoothed before drawing.
 Take: no thickness jump at any fork; one continuous stroke per chain. (Its Fresnel/pulse shading is not for ink.)
+
+## Procedural trees and brushwork in code (read 2026-12-07)
+How others GENERATE ink paintings and trees — code and docs actually read, with what was taken into the kit.
+- **LingDong Huang, {Shan, Shui}*** (github.com/LingDong-/shan-shui-inf, MIT; `index.html` read, tree01–tree08,
+  `branch`, `twig`, `barkify`). A tree is ONE silhouette: each branch outline is spliced into its parent's outline,
+  filled with paper, stroked once with a noisy width. Contours are BROKEN (the outline cut at random into pieces,
+  each jittered). Bark = small lens strokes lying along the trunk at random places across it, thinner at the
+  edges, plus rows of knot dots at the edge → `tree.js barkMarks`. Leaves = blobs in fives at twig ends.
+- **Leonxlnx/shanshui** (ten ink landscapes in WebGL2 + Canvas2D; `src/lib/flora.js`, `docs/STYLE.md`,
+  `docs/ENGINE.md` read). `planMaple`: a crown ellipse first; every child steered to stay inside it (`rayEllipse`,
+  pull toward the centre, length cut to the room left); side shoots fill the inside; foliage sites = clusters at
+  twig tips + bunches along the outer twigs, kept or dropped by WHOLE groups to a coverage target (~.8 of the crown
+  area) so clumps stay dense with paper between; painted in tiers: pale back dabs → dark tier → wood → front tiers
+  over the wood (twig ends tuck into the leaves) → `crown.js`. STYLE.md: measured palette from references, near
+  ink true black, far 65–85 % tone, "trees are vocabulary, not noise". `paintCulm`: per-pixel (u across, v along)
+  bamboo — the same idea as `field.js`.
+- **Blender Studio Brushstroke Tools** (extensions.blender.org/add-ons/brushstroke-tools; docs at
+  studio.blender.org/tools/addons/brushstroke_tools read; the atlas blog post is paywalled). Strokes are textured
+  mesh STRIPS generated from curves; a "Fill" layer floods a surface with curves along a flow field (guide curves /
+  UV); each strip maps a cell of a scanned real-brush ATLAS by its (u along, v across) coordinates, with an
+  opacity curve on the texture. Lesson: the realism of brushwork comes from real brush scans mapped along the
+  stroke — `field.js` already gives (u, v) per pixel, so a scanned bristle atlas can be sampled there (needs real
+  scans; none downloaded yet).
+- **Ciallo / brush-rendering-tutorial** (github.com/ShenCiao/brush-rendering-tutorial; SIGGRAPH 2024; Stamp chapter
+  read): stamp brushes on the GPU — stamps placed equidistantly by arc length (prefix sum), each fragment loops
+  only over the stamps that can cover it. The way to move textured stamp strokes into a shader.
+- **Blender Sapling, willow preset** (blender-addons `add_curve_sapling/presets/willow.py`, via a research agent):
+  levels 2, baseSplits 2, curve (0,40,0,0), curveBack (20,80,0,0), downAngle (0,20,30,20), length (.8,.5,1.5,.1),
+  attractUp −3 — branches arch up and curve back down; whips long (length 1.5 at level 2), pulled down.
+- **Runions, Lane, Prusinkiewicz 2007, space colonization** (algorithmicbotany.org/papers/colonization.egwnp2007;
+  abstract-level): the crown envelope (attraction points) controls the silhouette — the reason for "envelope first".
+- **Stylized "fluffy" tree crowns in games** (Unreal forum threads, Peterson & Lee "aggregate normals"; agent
+  summary): foliage cards shaded with normals of an enclosing sphere, so a crown reads as lit MASSES. In 2D ink:
+  a light and a dark side per clump, a wash per clump — not per leaf.
+- **Minecraft "Ink Wash" shader pack** (modrinth.com/project/5taDo0oi; agent summary): xuan paper as tri-scale FBM
+  with horizontal fibre bias; a diffusion pass that spreads light ink and keeps dark ink crisp; luminance mapped
+  to 5 ink tones; depth fades to paper.
+- Not reachable: Shadertoy (Cloudflare challenge, not bypassed); Way, Lin & Shih 2002 ink trees and Amati &
+  Brostow 2010 (PDFs failed — abstracts only: Way derives outline + bark texture strokes from a 3D tree's
+  silhouette and surface orientation).
+
+## Masters read at full size (2026-12-07)
+- **Ma Yuan, 踏歌图 Singing and Dancing** (Palace Museum; Wikimedia Commons scan, 3840 px crops of the near
+  boulders and the figures): the axe-cut rock rules in `pitfalls.md` §5 and `kit/brush/rock.js`; the dancing
+  peasants (dark cap, belt and straw shoes, pale robe, hooked folds).
+- **Met Open Access** (public domain; `v1.1/search?q=…&hasImages=true` — v1/search is retired — then
+  `v1/objects/{id}` → `primaryImage`): 36037 and 36055 (moon leaves after Ma Yuan / Ma Lin: a SMALL moon, the pine
+  as protagonist with hanging vines, far ranges as low ridges washed from the crest down), 40086 (scholar and boy
+  under a pine: the standing scholar's broken-reed robe line, the hanging sleeve, the boy's two buns), 44638,
+  40087, 36141 (pine needles and trunks at native resolution). Kept only as untrusted reference images in the
+  session scratchpad, never shipped.
+- **Bada Shanren 八大山人, birds and lotus** (Met 49143, crops at full size): the bird as a value design — a wet
+  black mass with a hairy edge, a paler wing patch with scallops laid into it while wet, the eye left as paper (a
+  ring, the pupil pressed to its top: the bird looks up), dry sharp legs; the lotus leaves as broad wet side
+  strokes that land dark at the rim and lift dry toward the hub, a pale centre, a few quick veins. Rules in
+  `pitfalls.md` §5 (Lotus, Small birds); built in `examples/hetang`.

@@ -1,0 +1,267 @@
+{
+  "id": "ep02_olhovaya_p1",
+  "title": "Дом на Ольховой, 6 — часть 1",
+  "style_suffix": "shot on expired 35mm film with a direct on-camera flash at night, harsh light falloff into pure black, deep crushed shadows, sickly green and amber colour cast, heavy film grain, damp peeling late-soviet interior, chipped paint, cold humid air, police evidence photograph, unglamorous, deteriorated, nobody present, no people, no faces, no bodies",
+  "seed": 7719,
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 2.4,
+      "type": "text",
+      "text": "Дверь была\nзаперта изнутри.\n\nВнутри —\nникого.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.0,
+      "type": "image",
+      "prompt": "low three-quarter view of the entrance to a five-storey grey panel apartment block at night, heavy steel door with a broken spring closer standing slightly open, one bare yellow bulb in a wire cage above it directly over the lens, wet March snow trampled into grey slush across four concrete steps, a rusted handrail bent outward, cigarette butts frozen into the ice, painted house number 6 peeling off the wall, one window lit on the third floor and all the rest black, bare wet birch branches at the edge of frame, nobody outside, no silhouettes",
+      "vo": "Ольховая, шесть. | Март _девяносто седьмого_.",
+      "move": "in",
+      "vo_gain": 0.85
+    },
+    {
+      "n": 23,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "corner of a child's room, a school satchel propped against a folding cot, exercise books and a pencil case on a small desk, hand-drawn pictures pinned to floral wallpaper, a knitted blanket half slid onto the floor, one slipper under the cot, warm dust in the flash light, deep black beyond, nobody in the room, no people",
+      "vo": "Валя Дроздова работала в детском саду напротив. || Митю растила _одна_.",
+      "move": "left",
+      "vo_gain": 0.92
+    },
+    {
+      "n": 7,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "low view from floor level under a kitchen table, an old reel-to-reel tape recorder in a scuffed wooden case standing on worn herringbone parquet, its small indicator lamp still glowing dull orange, both reels motionless, a fabric-braided power cable stretched taut across the floor to a loose socket, dust, crumbs and a dropped matchbox around it, table legs framing the shot, flash light raking across the floorboards, empty room, nobody present",
+      "vo": "Митя собирал _голоса_. || Записывал радиоспектакли, разговоры соседей, голос матери.",
+      "move": "in",
+      "vo_gain": 0.92
+    },
+    {
+      "n": 20,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "night guard booth at a factory checkpoint, grimy lit window with a kettle and a folded newspaper inside, striped barrier arm down across the road, snow banked against concrete blocks, sodium lamp overhead throwing a cone of orange light, black industrial silhouettes behind, the booth empty, nobody in frame, no people",
+      "vo": "В феврале к ним переехал Валин брат Костя. || Только _освободился_.",
+      "move": "out",
+      "vo_gain": 1.0
+    },
+    {
+      "n": 4,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "straight-on view of an apartment door numbered 14 on a dark stairwell landing, quilted brown dermantine upholstery split along one seam with grey wadding pushing out, a torn paper evidence seal with an ink stamp and signature pasted across the gap, the deadbolt cylinder drilled out leaving bright metal shavings on the threshold, worn tile floor, a dead electric meter box beside the frame, flash light falling off into pure black at the edges, nobody in frame",
+      "vo": "Соседи говорили: | Валя боялась не _брата_. || А _тех_, кто к нему ходил.",
+      "move": "in",
+      "vo_gain": 1.0
+    },
+    {
+      "n": 9,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "interior view of a kitchen window at night, thick condensation on the lower panes and frost creeping up the corners, wooden frame with flaking white paint and a rolled towel wedged along the sill against the draught, washed dishes standing to dry on the sill, beyond the glass wet snow falling through the beam of a single courtyard lamp onto a row of empty benches, everything else black, deserted, nobody outside",
+      "vo": "Шестого марта за стеной слышали мужские голоса. Потом грохот. || К полуночи _стихло_.",
+      "move": "left",
+      "vo_gain": 1.05
+    },
+    {
+      "n": 6,
+      "dur": 1.0,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 3,
+      "dur": 2.0,
+      "type": "image",
+      "prompt": "tight frontal close view of a wall of battered communal mailboxes in an unlit stairwell, thin sheet metal painted institutional green and scratched down to primer, hand-scrawled flat numbers, three adjacent boxes crammed so full that yellowed newspapers and damp envelopes bulge through the slots and hang out, the neighbouring boxes empty with doors ajar, one padlock hanging open, harsh direct flash from half a metre throwing a hard shadow of the papers onto the wall, chipped plaster and graffiti above, nobody in frame, no hands",
+      "vo": "_Девять дней_ | никто не забирал почту.",
+      "move": "right",
+      "vo_gain": 0.88
+    },
+    {
+      "n": 21,
+      "dur": 2.6,
+      "type": "image",
+      "prompt": "apartment hallway seen from a forced doorway, two packed canvas bags and a child's rucksack standing ready on the floor, small boots placed neatly beside them, winter coats still on the hooks above, undisturbed dust around the bags, harsh flash from the threshold falling off into black, nobody in frame, no people",
+      "vo": "Пятнадцатого дверь вскрыли. || В прихожей стояли собранные сумки. Рядом стоял Митин _рюкзак_.",
+      "move": "in",
+      "vo_gain": 1.0
+    },
+    {
+      "n": 5,
+      "dur": 2.2,
+      "type": "image",
+      "prompt": "eye-level view across a small kitchen table under a low conical lamp, four white enamel mugs with chipped rims standing close together in the middle, tea in them gone cold with a dull film on the surface, one wooden chair pulled back at an angle, an overflowing glass ashtray, a plate with a dried heel of black bread, oilcloth tablecloth in a faded floral pattern with cigarette burns, damp wallpaper behind, the fourth mug slightly apart from the other three, deserted room, nobody present",
+      "vo": "В _четырёх_ кружках стыл чай.",
+      "move": "out",
+      "vo_gain": 1.05
+    },
+    {
+      "n": 10,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "narrow apartment corridor photographed lengthwise with direct flash, a door at the far end standing slightly ajar with absolute unbroken darkness in the gap, winter coats and a fur hat crowded on wall hooks, a worn striped runner rug rucked up in the middle of the floor, a telephone on a small shelf with its cord hanging down, wallpaper seams peeling at the ceiling, light falling off sharply into the gap, nobody there, no figures",
+      "vo": "Ни крови, ни взлома, ни людей. || Дверь заперта _изнутри_.",
+      "move": "left",
+      "vo_gain": 1.08
+    },
+    {
+      "n": 8,
+      "dur": 2.2,
+      "type": "image",
+      "prompt": "extreme macro view of a reel of magnetic tape wound completely to its end, the loose brown tail hanging free past the scratched aluminium spool, fine dust caught on the tape surface, a paper label with faded handwriting stuck to the hub, harsh specular flash reflection burning off the metal, everything beyond the reel dropping into black, no hands, nobody",
+      "vo": "Работал только магнитофон. || Плёнка домотана _до конца_.",
+      "move": "in",
+      "vo_gain": 0.95
+    },
+    {
+      "n": 11,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "close frontal view of a cheap round wall clock hanging on peeling floral wallpaper, plastic bezel yellowed with age, dust on the dial, the second hand caught mid-tick, a dead moth lying inside against the glass, a pale rectangle on the wallpaper where a picture used to hang beside it, harsh flash reflection across the glass, empty room behind, nobody",
+      "vo": "Первые сорок минут — _обычный_ вечер. | Радио, посуда, Митя смеётся.",
+      "move": "out",
+      "vo_gain": 0.88
+    },
+    {
+      "n": 12,
+      "dur": 3.0,
+      "type": "image",
+      "prompt": "steep downward view into a concrete basement stairwell descending into blackness, rough unpainted steps with crumbling edges, standing water on the landing reflecting the light, a single caged bulb on the wall, thick lagged pipes running along the brickwork with torn insulation, rust streaks and white efflorescence stains, the last visible step half swallowed by dark, nobody on the stairs, no figures",
+      "vo": "На сорок первой звук обрывается. || Двенадцать секунд _тишины_. || Потом голос вплотную к микрофону: | _не выключай_.",
+      "move": "down",
+      "vo_gain": 1.12
+    },
+    {
+      "n": 14,
+      "dur": 2.4,
+      "type": "image",
+      "prompt": "cardboard evidence box on a metal shelf in a cold storage room, tied with rough string and sealed with wax, a handwritten paper tag with a case number and two dates, corners softened by damp, more numbered boxes receding into darkness behind it, bare concrete wall, breath-cold air, flash light falling off steeply, nobody present",
+      "vo": "Плёнку давали слушать соседям. || Этот голос не узнал _никто_.",
+      "move": "in",
+      "vo_gain": 1.0
+    },
+    {
+      "n": 22,
+      "dur": 3.0,
+      "type": "image",
+      "prompt": "typed interrogation protocol lying on a scratched office desk under a bare lamp, cyrillic pages with one short handwritten line and a signature at the bottom, a chipped glass of cold tea and a full ashtray beside it, dark green painted wall behind, cold institutional light, nobody at the desk, no hands, no people",
+      "vo": "Костю взяли через два года по чужому паспорту. || Он сказал _одну фразу_. | И больше не говорил _никогда_.",
+      "move": "out",
+      "vo_gain": 1.1
+    },
+    {
+      "n": 15,
+      "dur": 2.6,
+      "type": "text",
+      "text": "Часть вторая —\nчетвёртая кружка.",
+      "vo": ""
+    }
+  ]
+}

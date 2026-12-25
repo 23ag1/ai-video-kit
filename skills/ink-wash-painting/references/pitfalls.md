@@ -42,6 +42,9 @@ in one table near the end.
 - **Earn the void** — an interlocking edge, forms dissolving toward it with lost edges, no stray scraps in it.
 - **After cleaning up, fill emptiness with depth, not objects** (pale far ranges, distant trees, a sail, a
   pagoda on a crest) — removing noise also removed fullness.
+- **Check the masses in the notan, not the lines:** hetang's lower half held three stems and a small pod — lines only,
+  so the picture hung from its top-right host. A pale far mass on the diagonal (a floating leaf, cut by the edge)
+  answered it; the remaining corner then reads as water, not as a hole.
 - **Don't park the subject dead centre** — put the boat in the moon's glitter path, on a diagonal with the building.
 - **One text per picture** — plum + big title + poem columns + two seals + pagoda in one corner = crowded;
   title + poem = "too heavy". Title + one seal.
@@ -65,6 +68,11 @@ in one table near the end.
   side by side, merged by diffusion — no canvas blur.
 - **Softness from a wetness map, edges from anisotropic fibre diffusion** (+ halo, edge darkening) — one global
   blur is plastic, Gaussian edges are plastic.
+- **A mark that leaves its occluder must carry depth with it.** Depth defaults to far (.95) where nothing wrote it,
+  and far ink is veiled pale: a bird's tail, beak and legs outside its body came out grey wisps and the body's
+  edge read as a black blob — until each stroke wrote depth along its path.
+- **Mist adds wetness** (`oWet = max(wet, mist)`): everything in the mist band diffuses. A mist band across the
+  lower third blurred a leaf and the stems there; keep it at the water.
 - **Write depth for every mark at exactly its own shape/width, including hidden parts** (the start of a limb
   buried in the trunk). No depth → the mist veils near things as far (white gap at a joint, hazed leaves);
   too wide → halos and black silhouettes on things behind; round caps past the object → domes in the mist.
@@ -125,6 +133,15 @@ Reference: `examples/tage/scene/willow.js` (the final approach).
   blossoms (three sticks and an overgrown mass were both wrong). Blossoms: noisy blobs, front/side/bud kinds,
   black sepals — never identical circles.
 
+- **Whole trees, not literal sparse copies:** copying a master's sparse pollard literally gave "a stick with three
+  hairs". Build the envelope, the pipe-model split and the clumps first (`trees.md` §2).
+- **Stump with sticks:** limbs much thinner than the trunk, starting at its flat top, in another ink style. Limbs
+  as thick as the split (pipe model), starting inside the trunk, flared, same style at the joint.
+- **Broken forks:** a continuing branch drawn as a new stroke from its parent's end, or a style chosen by width
+  (it jumps at a fork) — continue the leader in the same stroke, vary style by path length.
+- **Willow veil / umbrella:** whips on every bud of every branch = a uniform veil of rain; whips only at branch
+  tips = an umbrella frame with a fringe. Clumps along the outer strokes, whole clumps kept or dropped.
+
 ## 5. Structure: rocks, mountains, figures, architecture, other motifs
 **Rocks** (from a crop of Ma Yuan's own; failed first: cardboard slabs + stamps, Catmull-Rom eggs, inward-radiating
 strokes = scallop shell, Western domes with spots):
@@ -139,10 +156,40 @@ strokes = scallop shell, Western domes with spots):
 - Keep rocks in the picture's weight — heavy faceted rocks sink an airy picture (a reed shallow may serve better);
   enlarging them to fix them overruns the composition.
 
+**Axe-cut rocks as field strokes** (`kit/brush/rock.js`, tuned stroke by stroke against Ma Yuan's 踏歌图 at full
+size — each line below was a real failure):
+- A chop is a side brush: a constant belly that runs DRY, the tip edge straight, the head cut straight — a
+  symmetric taper reads as an icicle, a teardrop or a shark fin.
+- Heads spaced evenly along a ridge = a comb; cluster them by noise. Heads cut square to the stroke = a sawtooth;
+  cut them parallel to the ridge they hang from.
+- A dark plane is ONE wet mass of broad sweeps without a rim per stroke (rims drew a corrugated curtain); fan the
+  angle slowly; vary lengths widely (one length = a fringe at one height); a lifted, ragged end (a round cap
+  scalloped the foot of a plane).
+- A big face of parallel sweeps reads as a curtain of drips: build a cliff of BLOCKS — each facet hangs its own
+  strokes from its own upper edge, in its own direction and tone, silk left along the breaks.
+- A cleft is a crooked wedge that opens at the ridge and closes to nothing (`cracks`), never a bar with parallel
+  sides. A lit top outlined on both edges is a plank: line the silhouette, not the front edge of the top.
+- Vector-hard edges on wide marks read as Paint: feather them (`feather.js`). A lab must set its depth near, or
+  the aerial veil pales every mark and you tune against a lie.
+
+**Pine** (`kit/brush/pine.js`, after Ma Yuan / Ma Lin): pads only at limb tips = a stick with puffballs (pads go
+ALONG the limbs in tiers); needles all one length = a sea urchin (dense short core, sparse long fringe); a grey
+wash larger than the needles = a helmet; a smooth pipe trunk = drawn with a ruler (lumpy edges, knots, collars);
+limbs drawn across the trunk (erase limb ink inside the trunk body); a pale trunk with two outlines = a strip of
+road (an opaque bark-toned body darker than the silk, a shadow band, dry bark streaks along it); a zig-zag of equal
+legs = a lightning bolt (vary the legs); a depth ellipse per pad shows as a halo in the mist (record depth from the
+ink itself). The moon in a pine picture is SMALL (2–3% of the width, Met 36055/36037), not a disc.
+
 **Mountains:** broad shoulders, half-width ≳ .8 × height (255 high on 130 half-width was a spike); ridged fractal
 crest + lumps, asymmetric half-widths, x-only silhouette wobble — never pure symmetric triangles.
 
-**Figures:** choose motifs that survive tiny scale (孤舟蓑笠翁 fisherman in a boat; silhouettes) — a tiny walking
+**Figures** (`kit/brush/figure.js`, after Ma Yuan's scholars, Met 40086/36037 at full size): a contour is 2–3
+strokes with gaps, not one closed outline; a pressed knob at every start bigger than ~40% of the width reads as a
+row of balls; a sleeve held in front as a round bag reads as a basket (it hangs as a long narrow drape from the
+forearm); edge roughness and a dry exit break a 2-px line into specks (scale them with the line's device width);
+an attendant's load must not cross his face; darks (hair, shoes) and lines must write depth or the mist greys
+them. Below ~110 units tall drop eye, ear and beard.
+**Figures (tiny):** choose motifs that survive tiny scale (孤舟蓑笠翁 fisherman in a boat; silhouettes) — a tiny walking
 figure became a mushroom ghost. A hat is one solid shallow cone with a dark underside hiding the head (not a
 sombrero, lampshade, or a brim stroke over a head dot). Never place a new element over the focal figures.
 
@@ -165,10 +212,62 @@ sombrero, lampshade, or a brim stroke over a head dot). Never place a new elemen
   飞白 in the middle; segments meet at the node, marked by two uneven dark touches (never a white band, never a
   closed ring). Twigs leave from the culm's EDGE at a node with a knot, thick at the base, tapering, never crossing it.
 
+**Lotus (写意荷, from the hetang labs; Bada Met 49143 read at full size):**
+- A leaf is NOT wedges round a hub: even sectors = an umbrella, clipped fans = a paper fan. It is a pale wet pass of
+  side strokes landing dark on the rim and dragging in, spaced UNEVENLY (mostly overlapping, a seam of paper now
+  and then, a wide sweep then two narrow ones), a dark pass only on the shadow half, two or three black accents.
+- 干湿: a leaf at ONE sharpness is either out of focus (all blurred) or a sunburst of streaks (all crisp). The pale
+  pass wet and merged (feather ~2.5, few dry hairs), the dark pass half-wet, the blacks and two lead veins dry and
+  sharp on the ink layer on top; the other veins faint, half lost in the wet (Bada: soft grey masses, a few sharp
+  darks). The pipeline's diffusion is only ~2–3 design units — it cannot make a wet mass by itself.
+- Narrow sector strokes (14 round the leaf) still read as a sunburst however unevenly spaced: the hair streaks of
+  every stroke point at the hub. A big leaf is 6–9 BROAD side-brush strokes (`broad`: each ~a radius wide), curved
+  (the arm sweeps — straight wedges read as folded paper), almost no hair streaks, the tone graded ACROSS each
+  stroke (tip side dark, belly pale) — that grading gives the pleats; no pooled edge on the pale strokes (edge
+  lines between wedges = origami). The radiating lines come only from the veins.
+- 水渍 backruns are a SHAPE with a FRONT, not a blur: paler middle, pigment piled at the water front (crisp outside,
+  fading inward), the front a chain of uneven lobes, strong along part of the edge and gone elsewhere (a closed
+  even ring = a drawn cell / cartoon cloud). A coarse wetness-gated diffusion pass was tried for 破墨 and only made
+  the leaf look like a defocused photo — blur spreads both ways and has no front. 2–3 per big leaf, on the shadow
+  half, away from the hub.
+- Cover the whole silhouette with a pale base: bare paper inside the rim makes the rim accent read as an outline.
+- A far leaf floating on the water (hetang's lower left): seen at a grazing angle (ry ≈ .27 rx), pale, far depth, and
+  `far: true` — no veins, hub or black accents (with them it was a flat umbrella / a spider web on the water) — its
+  far rim lifted off into the mist (a crisp edge all round = a plate). Paint it FIRST with its own rng: behind the
+  stems, and the scene's running sequence untouched.
+- The hub sits toward the FAR rim (a cup seen from the front); in the middle of the ellipse it is an umbrella.
+  Veins: 5–7, each its own curve, starting a little off the hub, some broken once — straight full-length veins
+  from one point = umbrella ribs; veins broken into many pieces = a dotted line.
+- Arc strokes laid along the rim give rings; very wide short strokes give a cross-streak dome (streak length must
+  scale with stroke length, hairs with width).
+- Bud: a peach with a bent tip, the stroke loaded pale with a deep-rouge tip (dark point → pale base), little
+  water (a wet bud melts into a pink cloud), a symmetric smooth drop = an icon; the receptacle is the stem
+  swelling, not a dark disc. Do NOT clip the petal strokes to a smooth silhouette (a vector drop): the side
+  strokes' outer edges are the contour. A few broken rouge veins base → point on the shadow and middle petals
+  (lotus petals are ribbed; on every petal, evenly spaced = a striped melon).
+- A rolled young leaf: two side strokes with the dark edge outside and a paper slit; veins on both halves = fishbone.
+  At the scale of the whole picture it still read as a willow leaf or a pod — hetang uses a seed pod instead.
+- Seed pod (莲蓬): an inverted cone with CONVEX sides rounding over a shoulder into the flat face (a spinning top at a
+  tilt) — a straight cone is a funnel, and a concave bell flaring from a narrow neck (tried next) read as a trumpet /
+  gramophone horn. Do not clip the body strokes to the smooth silhouette (a vector horn, as with the bud): clip them
+  only below the face plane and outside the face (their round ends rose past the face as two lobes — a heart), so their
+  own ragged edges are the contour. The two side strokes must overlap down the middle (a paper seam = a crack), and a
+  second load must not run past the first (a pale double contour). The shadow side in real ink on the ink layer,
+  loaded twice, with hair streaks along the length (one flat black wedge = cut paper; washes alone = a pale toy horn);
+  a short neck stroke over the stem joint. Face: a wash with an uneven edge fading toward the far rim, the near rim
+  two pressed touches with a gap — a closed elliptic outline is a dish. Seeds: few and large (radius ~.07–.13 of the
+  face), uneven, each with a soft grey halo in the wet face, some only that, a few on the rim breaking it; a ring at
+  most a short arc (a long hook curled into an @); small round dots = polka dots.
+**Small birds (Bada):** value design first — black head and back as ONE mass, the belly paper closed by a single
+line, tail dark flicks. Five overlapping grey strokes = a smudged pigeon. The mass is a silhouette (noisy, hair-
+scale ragged edge — in design units, not scaled with the bird) filled by strokes along the feathers and clipped;
+strokes running out of it (primaries, tail) must start thin inside the body (wide heads pile into a black blob at
+the tail root). The bird OCCLUDES what is behind (wash and ink under its body) — a stem showed through the belly.
+
 **Reeds:** clumps leaning both ways, broken stems — symmetric leaf pairs are a fence of palms.
 
-**Text & seal:** brushed glyphs on the ink layer (jitter, uneven ink, dry streaks, wet halo), worn seal edges —
-never typeset text over the art; no subtitle in the water (video caption); vertical inscription or none.
+**Text & seal:** glyphs written stroke by stroke on the ink layer (see §10: a font with jitter and dry streaks still
+reads typeset), wet halo, worn seal edges — never typeset text over the art; no subtitle in the water (video caption); vertical inscription or none.
 
 ## 6. Joints
 Joints were the most repeated failure. All of these hold:
@@ -188,6 +287,9 @@ Joints were the most repeated failure. All of these hold:
 - **A knot is a slanting scar** — a ring with a dot is an eye.
 - **Along one chain, plain continuation** — swelling every segment joint makes bamboo nodes.
 
+**Drawn clouds:** rows of round arches read as a fence, curling swells as scribbles — a cloud sea in this medium
+is soft washed lobes (pale top, faint underside) under the mist, not lines.
+
 ## 7. Brush & marks
 - **No flat single-tone strokes** (the biggest digital tell): belly + offset core (点墨), dryness along the length,
   pressed entry, thinning exit.
@@ -202,6 +304,14 @@ Joints were the most repeated failure. All of these hold:
 - **A side-held brush has a dark crisp tip edge and a dry heel** — `hairyStroke` models it with `tipSide`.
 - **Limbs are brushed** (pale base + long wet strokes along the limb + one dry side-brush stroke on the shadow
   edge), never a flat fill with dashes on top (birch, bamboo, plastic tube).
+- **`feathered` radius is a blur, not a brush edge**: 1.6–2.4 design units on wide leaf strokes erased every hair
+  (the whole leaf out of focus at 1:1). Keep ≤ .5–.8 on strokes; softness comes from the wetness map. Wetness
+  everywhere (.4) blurs too — wet the rim band, keep the body ~.2–.3.
+- **Threshold gradient noise, never value noise.** Smoothstep value noise is flat on every lattice line, so a
+  threshold on it (dry hairs, a ragged edge) snaps to the grid: dry streaks and stroke edges stepped sideways at
+  every cell (stairs along every wide stroke). `brushShade` uses `gnoise` (Perlin, contrast-matched) for both.
+- **Sample a curved stroke densely** (≥ 24 points for a long one): at each joint of a coarse polyline the hairs
+  shift and the dry streaks step like stairs.
 - **Cross-bands on a thick stroke read as bamboo nodes** — no width ripple, no strong dry cross-streaks.
 
 ## 8. False words
@@ -276,6 +386,11 @@ Joints were the most repeated failure. All of these hold:
 - **Stale modules:** serve with no-store (`kit/serve.py`) or edited ES modules/shaders don't reload.
 - **Determinism:** never insert `r()` calls into an existing sequence (later geometry, e.g. the plum branch,
   reshapes); seed each stroke from object seed + index, derive extra randomness from existing seeds.
+- **Moving marks off the shared sequence:** give them their own `rng(objectSeed …)` AND burn the same number of draws
+  from the shared one where they used to be — the hetang backruns went stable, but the veins drawn after them reshuffled
+  into two curled "insect antennae" until the old draw count was restored. Spread several marks of one kind by slice
+  (one per slice of the range + jitter), not by independent random picks: two backruns landed on each other and merged
+  into one pale cartoon cloud.
 - **Texture coordinates along a limb:** store arc length in the skeleton and continue it from the parent at each
   joint — `dot(p, dir)` jumps by |p|·Δangle where the limb turns and draws rings.
 - **After filtering a polyline, split it where consecutive points are no longer adjacent** — a contour stroke
@@ -285,3 +400,102 @@ Joints were the most repeated failure. All of these hold:
   where a limb grows from another (`fuse`); take the max of per-segment values like knot darkness (averaging
   washes them out); anything drawn from it must also write depth.
 - **Scripted edits:** a Python patch that fails halfway writes nothing — re-run it complete.
+- **Writing writes near depth** (`drawInscription` does it now): unwritten depth is FAR, so the aerial veil and the
+  mist greyed the inscription and the seal out like a distant hill.
+- **Ma Shan Zheng has simplified characters only**: traditional ones fall back silently to a system Hei/Song face in
+  the middle of the brush writing (a classical scroll in simplified characters is an anachronism too). For
+  traditional text pass `font: 'LXGW WenKai TC', weight: .035` and load it in the page.
+- **A font is never brush writing** (one flat fill, even weight, glyphs centred on a grid), and the "brush" web fonts
+  don't fix it: Yuji Boku/Syuku/Mai are typeset Kai too, Zhi Mang Xing silently falls back on 風猶動鳥閒. Write the
+  glyphs stroke by stroke instead: `await loadStrokes(text)` (`kit/brush/text.js`, Make Me a Hanzi stroke outlines +
+  medians via hanzi-writer-data, traditional forms from AR PL UKai) before painting; `drawInscription` then lays each
+  stroke as a brush body along its median clipped to its outline — own tone per stroke, darker crossings, the ink
+  load running down the column (浓 → 枯, dry hairs at the end). UKai is a fine 小楷 hand: grow the outlines (`grow`,
+  ~14 em units, the union of shifted copies) or the inscription goes thin and grey and stops being an accent. The font
+  stays as the fallback (no network / no data).
+- **`feathered(g, r, draw)` draws into a SCRATCH canvas** and composites it onto `g`: a `destination-out` inside
+  `draw` erases only what the same `draw` painted, never what is already on the layer (the hetang bird's eye: the
+  cut-out did nothing, ring and pupil vanished into the black head). Erase on the layer itself, outside.
+
+## 11. Simulated paper (`kit/inkpaper.js`, `kit/brush/bristle.js`, lab: `examples/inklab`)
+- **What it bought (07.12 lab):** bleeding with fibrous fronts, a dark touch blooming into a wet wash (破墨), a
+  clear stroke into a damp one pushing the carbon to a dark front (the backrun), dry-brush 飞白 and ragged hair ends
+  all come out of one model; none is painted. Side by side with the layered renderer the material reads as ink, not
+  as a soft digital brush. The FORM did not improve by itself: the stroke plan is still the painter's job.
+- **Water spreads by diffusion, not as a flood:** overdamped lattice-Boltzmann (drag, partial bounce-back) moves a
+  front ~√t. With drying as fast as spreading the excess evaporated in place and a 3× wetter dab was no wider.
+  Spreading must be ~50× faster than drying (evapA ≈ .0005/step); bleed is then set by the water load over the
+  paper's capacity — a load at capacity stays crisp, the excess is what bleeds. That is the painter's control.
+- **A dry cell pinned at too high a threshold never wets:** the just-wetted front cell soaks its water into the
+  fibre and never reaches θ for the next one. θ ≈ .08 of capacity, absorption slow (.04/step).
+- **Carbon must bind to the fibre on its own clock**, not only as the fibre dries: with slow drying the loose carbon
+  diffused for the whole run and every dry streak looked motion-blurred. A steady bind rate (~1.5%/step) keeps the
+  streaks and still leaves a window for backruns.
+- **Pixel-level hash in the paper = sandpaper** once the tone reads it; keep the per-cell share small (~.12).
+- **Simulate only where ink has been** (scissored rects round each deposit, kappa outside = 1): 4× faster; the
+  margin must cover the bleed (160 px at s=2) or the front stops on a straight line.
+- **rAF runs once a second in a covered window** — step the sheet on a timer.
+- **Radial leaf wedges from the navel read as a fan or a flower**, whatever the material; wedges spaced by the
+  ellipse parameter leave gaps at the short ends (space them by angle in the leaf's own frame).
+- **A brush swung round a tight curve piles ink on the inside (07.12, `?study=leaf2`):** a stroke whose footprint
+  half-width exceeds the path's radius of curvature makes the inner hairs loop back over themselves; the deposit
+  doubled up, the sheet held ρ ≈ 20 there (`?debug&end=50`, `__probe`) and it dried as a dark round pool — the
+  "cabbage"/"tree rings" look. Fix: a pivot swing, `bristleSweep(dep, heel, tip)`, the heel nearly still and the
+  tip travelling, each hair depositing by its own travel (ρ there now ≈ .6). Probe the state before touching the
+  look: three rounds were spent tuning water and drag for what was a deposit bug.
+- **Five broad pivot swings round the navel still read as a four-petal flower / propeller, not a lotus leaf**, even
+  with no pools, wet near half and dry far half. The joins between swings show as radial seams and each swing ends
+  in a rounded petal tip; the layered renderer's leaf (many overlapping wedges, then a wavy rim, veins and blooms)
+  reads as a leaf at a glance. Cap reached (3 rounds + the bug fix): the hetang port was deferred. Next attempt
+  should paint the leaf the way a painter does — a few broad side-brush strokes ACROSS the disc (along the tilt,
+  not from the navel), the rim as its own wet line, the veins last — not a radial plan.
+- **What made the sheet's leaf read as a leaf (07.12, `?study=leaf3`, 3 rounds):** (1) the SILHOUETTE first — the
+  brush is kept inside the leaf (`o.mask` in `bristle.js`: hairs past the rim are in the air and keep their load),
+  so the rim is one continuous waving edge whatever the strokes inside do; the strokes start beyond the rim, so it
+  cuts them at full width. (2) Then the textbook fan: 8–10 broad drags from the rim in toward the navel, lifting,
+  each with the tip on one edge (the dark ribs), near half wet and dark, far half dry. (3) The fan must reach the
+  navel dry and broken — a clean white disc round the navel is a flower's eye (morning glory). Strokes laid ACROSS
+  the disc read as stacked planks. Wedges narrower than the gap between them reopen notches at the rim (a
+  pinwheel): keep them ≥ 1.2× the spacing.
+- **Laid into 荷塘 (main.js `paintSheet` + `shaders/simink.frag`):** the sheet's ink goes over the painted layers
+  AFTER their diffusion (the layered spreading must not blur marks that spread in the sheet); what the leaf covers
+  is cleared with `occlude` and its depth set near (the haze reads depth). Order is the catch: everything in the
+  sheet sits ON TOP of the layers, so a layered mark in front of a sheet mark (the bird on the great stem) needs
+  the sheet too, or a mask — why the stems, the pod and the bird were not moved yet. The regular fan converging
+  on a centred navel, with a stem under it, reads as an UMBRELLA next to the old windblown leaf: the next step is
+  irregularity — the navel off centre, a curled or torn near rim, a lost far edge.
+- **荷塘 on the sheet, round two (07.12):** the navel moved to the FAR side made the ribs meet at the top — an umbrella
+  seen from the side; a lotus leaf is a shallow cup, and seen from above its navel sits toward the NEAR rim, the
+  ribs fanning up and out. A tear pointing at the navel reads as a water-lily pad's notch: tear the far rim.
+  Stems: a thin bristle brush needs its hairs packed (`n` ≈ 5 per design unit of width) or it lays a pale streaky
+  line; little water (≈ .5) or the drying line carries its carbon to both edges (a coffee ring) and reads as a pipe;
+  pull it from the TOP down — the brush lands pressed at the pod or the bud and runs dry into the water (pulled up,
+  it reached the pod dry: a thin pale neck under a heavy pod). The far floating leaf on the sheet (`?farsim`) read
+  as standing up (its raised far lobes) and was left layered. Clear-water blooms (`blooms`) did not show in the
+  painting in three tries: early, the strokes are still wet (the water only dilutes); later, the carbon has bound
+  (bind .015/step: ~80% by 100 steps). A backrun needs a damp-but-unbound window — a slower bind for the leaf, or
+  probe the state at the touch before trying again.
+
+## 12. A many-motif scene (`examples/wandu`, 晚渡)
+- **Far reads, near fails.** At thumbnail the hills, mist and village worked on the first render; every failure was
+  in the near plane, at its true size. Check the near bank at 3-4× zoom before calling a scene done.
+- **A block cut by the frame's corner is a stump.** One axe-cut rock with a flat lit top and vertical chops that
+  fade above the ground read as a sawn stump, then (smaller) as crates/cakes. Low domed river stones (dark upper
+  contour, shadow side washed, moss on the crown, foot never outlined) read as stones at figure scale.
+- **A trunk must enter the ground.** The tree's chain starts with a round end: erase the ink at the foot with a soft
+  gradient, then roots spreading into a wet earth smudge and grass (`rootFoot`). Otherwise: a post stood on the bank.
+- **Scale props to the figures.** Reeds from another scene were taller than a man: stakes in the water. A diagonal
+  plank jetty read as a seesaw; two mooring posts with ripple rings said "landing" with less.
+- **A filled field reads as a plate; a filled strip as a shelf.** Grade land from its edge (the edge polyline
+  offset inland pass by pass, each paler, as for hill ridges), then texture with dry strokes down the slope.
+- **Paint order with occlusion:** `occlude` paints paper — call it before the motif's own washes (a pagoda drawn
+  tiers-then-occlude came out as a white candle).
+- **White robes on a pale ground are ghosts / salt shakers.** Grey robes and a dark one for the key figure (the
+  ferryman) give the figures weight; a hood instead of a hair-knot dot (the dot read as an antenna).
+- **A bridge's back must clear its arch:** with both as quadratic curves, the back's control point needs ≥ 2× the
+  arch's rise or the opening pokes through and the bridge reads as a mound.
+- **Any layered motif can go onto the simulated sheet** (`examples/wandu/scene/sheet.js`): paint its ink into a canvas
+  of its own (`captureInk` swaps `c.l`), turn darkness back into carbon with the sheet's inverse tone law and inject it
+  as an event (`inkEvent`), masking what stands in front (`occluder`). At water .5 the willow went to mush; water
+  ≈ .26, dry .3, gain ≈ 1.1 keeps the strokes and still feathers them. Inject one motif after the other has settled
+  (ferry t 0, willow t 240) or wet ink runs between them.

@@ -1,0 +1,248 @@
+{
+  "id": "ep08_chainik",
+  "title": "Ставь чайник",
+  "style_suffix": "shot on expired 35mm film in 1996, direct on-camera flash at night, harsh falloff into black, sickly green and amber cast, heavy grain, shabby russian provincial interior of the mid nineties, soviet era furniture and fittings, nothing modern anywhere, no plastic gadgets, police evidence photograph, deteriorated, nobody present, no people, no faces, no bodies",
+  "seed": 6104,
+  "width": 1080,
+  "height": 1920,
+  "gen_width": 1152,
+  "gen_height": 2048,
+  "steps": 8,
+  "backend": {
+    "name": "dtcli",
+    "model": "z_image_turbo_1.0_i8x.ckpt"
+  },
+  "look": {
+    "grain": 14,
+    "saturation": 0.62,
+    "contrast": 1.12,
+    "zoom_max": 1.16,
+    "pan_zoom": 1.13,
+    "crf": 21,
+    "analog": {
+      "enabled": true,
+      "softness": 0.5,
+      "chroma_shift": 3,
+      "smear": 2,
+      "flicker": 0.035,
+      "flicker_hz": 8.5,
+      "jitter": 3,
+      "vignette": 0.75,
+      "black_level": 0.02
+    }
+  },
+  "text_style": {
+    "fontsize": 74,
+    "line_spacing": 20,
+    "grain": true
+  },
+  "tts": {
+    "voice": "eugene",
+    "lead": 0.12,
+    "tail": 0.46,
+    "tighten": {
+      "enabled": true,
+      "threshold_db": -45,
+      "keep_silence": 0.14,
+      "edge_threshold_db": -55
+    },
+    "checkpoint": "podcaster",
+    "reference": {
+      "audio": "../assets/voice/reference.wav",
+      "text": "На сорок первой звук обрывается. Двенадцать секунд тишины. Потом голос вплотную к микрофону: не выключай."
+    },
+    "engine": "espeech",
+    "speed": 0.95,
+    "nfe_step": 40,
+    "prosody": {
+      "pause_short": 220,
+      "pause_long": 520,
+      "breaks": {
+        ",": 90,
+        ".": 330
+      },
+      "min_words": 4
+    }
+  },
+  "audio": {
+    "ambience_gain": 0.085,
+    "duck": true,
+    "layers": [
+      {
+        "synth": "rumble",
+        "gain": 0.55
+      },
+      {
+        "synth": "wind",
+        "gain": 0.3
+      },
+      {
+        "synth": "vinyl",
+        "gain": 0.4
+      },
+      {
+        "synth": "dust",
+        "gain": 0.3
+      },
+      {
+        "synth": "dread",
+        "gain": 0.45
+      },
+      {
+        "synth": "whine",
+        "gain": 0.14
+      }
+    ],
+    "voice_chain": [
+      "highpass=f=85",
+      "equalizer=f=180:t=q:w=1.0:g=1.5",
+      "equalizer=f=2700:t=q:w=1.4:g=3",
+      "acompressor=threshold=0.06:ratio=4:attack=8:release=160:makeup=2",
+      "deesser=i=0.35",
+      "aecho=0.9:0.55:38|72|127:0.22|0.14|0.08"
+    ],
+    "ambience_chain": [
+      "aecho=0.8:0.85:170|390|730|1450:0.55|0.4|0.28|0.16",
+      "aecho=0.85:0.7:2100|3300:0.3|0.18",
+      "lowpass=f=5200"
+    ]
+  },
+  "shots": [
+    {
+      "n": 1,
+      "dur": 3.0,
+      "type": "text",
+      "text": "4 октября 1996 года\nСергей Ковалёв\nпогиб в 17:50.\n\nВ 18:10\nон позвонил домой.",
+      "vo": ""
+    },
+    {
+      "n": 2,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "small electrical substation on the edge of a russian provincial town at dusk in 1996, concrete transformer housing behind a wire fence, ceramic insulators, warning stripes faded, wet autumn mud, bare poplars, nothing modern in sight, deserted, nobody outside",
+      "vo": "Сергей Ковалёв работал электриком на подстанции в Кулебаках."
+    },
+    {
+      "n": 3,
+      "dur": 2.8,
+      "type": "image",
+      "move": "left",
+      "prompt": "tiny kitchen of a soviet flat in 1996 at dusk, enamel kettle on a gas stove, oilcloth on the table, two cups set out, cheap net curtain, mid nineties fittings only, nothing modern, empty room, nobody present",
+      "vo": "Жена ждала мужа к ужину каждый вечер. || Он звонил ровно в десять минут седьмого."
+    },
+    {
+      "n": 4,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "close view of a black rotary dial telephone on a doily covered stand in a soviet hallway, coiled cord, chipped bakelite, 1996 interior, nothing modern nearby, harsh flash, nobody, no hands",
+      "vo": "Всегда одну фразу: ставь чайник, я вышел."
+    },
+    {
+      "n": 5,
+      "dur": 1.2,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 6,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "open high voltage switchgear cabinet inside a substation, bakelite handles and knife switches, one lever thrown up, warning plates without readable words, dust and oil, 1996, harsh flash, deserted, nobody",
+      "vo": "Четвёртого октября напарник поднял рубильник, пока Сергей был на линии."
+    },
+    {
+      "n": 7,
+      "dur": 2.6,
+      "type": "image",
+      "move": "in",
+      "prompt": "empty hospital corridor at night in a russian provincial town in 1996, chipped oil paint to shoulder height, gurney against the wall, one tube light out, worn linoleum, deserted, nobody in frame",
+      "vo": "Смерть зафиксировали в семнадцать пятьдесят."
+    },
+    {
+      "n": 8,
+      "dur": 2.8,
+      "type": "image",
+      "move": "right",
+      "prompt": "black rotary telephone on a hallway stand caught mid ring, handset in place, dim light from a kitchen doorway behind, 1996 soviet interior, nothing modern, harsh flash, nobody, no hands",
+      "vo": "В восемнадцать десять телефон дома зазвонил."
+    },
+    {
+      "n": 9,
+      "dur": 3.0,
+      "type": "image",
+      "move": "in",
+      "prompt": "extreme close view of a bakelite telephone handset lying off its cradle on a doily, coiled cord taut, deep black around it, 1996, harsh flash reflection, nobody, no hands",
+      "vo": "Нина сняла трубку. || Муж сказал ей: ставь чайник, я вышел."
+    },
+    {
+      "n": 10,
+      "dur": 1.2,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 11,
+      "dur": 3.0,
+      "type": "image",
+      "move": "out",
+      "prompt": "stairwell landing of a soviet block in 1996, two apartment doors, a shared telephone junction box on the wall with the cover hanging open, twisted wires, chipped paint, deserted, nobody there",
+      "vo": "Телефон был спаренный. || Соседка снизу тоже слышала, потом перестала подходить."
+    },
+    {
+      "n": 12,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "kitchen window of a soviet flat at dusk seen from inside, condensation on the glass, cold enamel kettle on the sill, courtyard with one lamp beyond, 1996, nothing modern, deserted, nobody",
+      "vo": "Звонок повторялся одиннадцать вечеров подряд."
+    },
+    {
+      "n": 13,
+      "dur": 3.0,
+      "type": "image",
+      "move": "left",
+      "prompt": "manual telephone exchange room in 1996, rows of jack panels and cloth patch cords, wooden operator chair pushed back, dim bulbs, dust, nothing modern anywhere, deserted, nobody at the panel",
+      "vo": "Междугородная станция вела учёт исходящих. || Все одиннадцать вызовов шли с подстанции."
+    },
+    {
+      "n": 14,
+      "dur": 2.8,
+      "type": "image",
+      "move": "out",
+      "prompt": "substation door sealed with a paper strip and wax, heavy padlock, frost on the metal, undisturbed snow at the threshold, 1996, harsh flash, deserted, nobody outside",
+      "vo": "Подстанцию опечатали в тот же вечер. || Печать никто не срывал до декабря."
+    },
+    {
+      "n": 15,
+      "dur": 1.2,
+      "type": "black",
+      "vo": ""
+    },
+    {
+      "n": 16,
+      "dur": 2.8,
+      "type": "image",
+      "move": "in",
+      "prompt": "cold enamel kettle standing alone on an unlit gas stove in a dark soviet kitchen, two cups still set out on the oilcloth, 1996, harsh flash, deep black around, deserted, nobody",
+      "vo": "На двенадцатый вечер звонка не было."
+    },
+    {
+      "n": 17,
+      "dur": 3.0,
+      "type": "image",
+      "move": "down",
+      "prompt": "wall telephone inside a substation control room, handset hanging off the hook on its cord, dust on the cradle, cable trays and bakelite panels behind, 1996, harsh flash, deserted, nobody",
+      "vo": "Нина добилась, чтобы подстанцию вскрыли. || Трубка на аппарате лежала снятой."
+    },
+    {
+      "n": 18,
+      "dur": 3.4,
+      "type": "text",
+      "text": "Нина прожила\nв той квартире\nещё двадцать лет.\n\nЧайник\nставила в шесть.",
+      "vo": ""
+    }
+  ]
+}

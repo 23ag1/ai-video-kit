@@ -1,0 +1,157 @@
+[
+ {
+  "file": "files/mockups/CLAUDE.md",
+  "source": "~/Desktop/Проекты/tools/mockups/CLAUDE.md",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы"
+ },
+ {
+  "file": "files/mockups/README.md",
+  "source": "~/Desktop/Проекты/tools/mockups/README.md",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы"
+ },
+ {
+  "file": "files/mockups/blender/animate_lid.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/animate_lid.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/build.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/build.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/devices.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/devices.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/export_web.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/export_web.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/inspect_model.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/inspect_model.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/mockup_kit.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/mockup_kit.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/orbit_phone.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/orbit_phone.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/blender/showcase.py",
+  "source": "~/Desktop/Проекты/tools/mockups/blender/showcase.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/tools/check_screen.py",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/check_screen.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/tools/encode.sh",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/encode.sh",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/tools/make_overlay.py",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/make_overlay.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/tools/make_test_pattern.py",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/make_test_pattern.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/tools/verify_rect.py",
+  "source": "~/Desktop/Проекты/tools/mockups/tools/verify_rect.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/mockups/web/index.html",
+  "source": "~/Desktop/Проекты/tools/mockups/web/index.html",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы"
+ },
+ {
+  "file": "files/mockups/web/iphone17.json",
+  "source": "~/Desktop/Проекты/tools/mockups/web/iphone17.json",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/CLAUDE.md",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/CLAUDE.md",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы"
+ },
+ {
+  "file": "files/tres-relief/model-licenses.txt",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/models/*/license.txt",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/planning/3d-session.md",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/.planning/3d-session.md",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы"
+ },
+ {
+  "file": "files/tres-relief/ref/BRIEF-relief.md",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/ref/BRIEF-relief.md",
+  "what": "санитизировано: убраны название проекта-заказчика, сервер, ссылки на закрытые ресурсы"
+ },
+ {
+  "file": "files/tres-relief/src/bake.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/bake.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/build_scene.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/build_scene.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/column.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/column.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/density.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/density.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/foliage.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/foliage.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/importer.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/importer.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/owl.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/owl.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/pack.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/pack.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/relief_lib.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/relief_lib.py",
+  "what": "копия через scrub.py"
+ },
+ {
+  "file": "files/tres-relief/src/vig_common.py",
+  "source": "~/Desktop/Проекты/art/tres/tres-relief/src/vig_common.py",
+  "what": "копия через scrub.py"
+ }
+]

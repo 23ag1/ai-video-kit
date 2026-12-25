@@ -1,0 +1,168 @@
+{
+  "url": "https://vercel.com",
+  "data": {
+    "fontSize": {
+      "16px": 16,
+      "14px": 140,
+      "20px": 36,
+      "22px": 4,
+      "18px": 36,
+      "24px": 10,
+      "64px": 1,
+      "56px": 5,
+      "11px": 10,
+      "12px": 12
+    },
+    "lineHeight": {
+      "24px": 16,
+      "20px": 142,
+      "32px": 44,
+      "21px": 8,
+      "33px": 4,
+      "28px": 36,
+      "64px": 1,
+      "56px": 5,
+      "16.5px": 1,
+      "26.4px": 2,
+      "16px": 11
+    },
+    "letterSpacing": {
+      "-0.96px": 8,
+      "-3.84px": 1,
+      "-0.32px": 3,
+      "-3.36px": 5,
+      "-1.2px": 2,
+      "0.2px": 9
+    },
+    "fontFamily": {
+      "GeistSans": 250,
+      "Geist Mono": 20
+    },
+    "fontWeight": {
+      "400": 199,
+      "450": 18,
+      "500": 53
+    },
+    "spacing": {
+      "-1px": 14,
+      "12px": 36,
+      "8px": 15,
+      "6px": 248,
+      "3px": 4,
+      "4px": 162,
+      "24px": 12,
+      "normal 16px": 2,
+      "5px": 6,
+      "16px": 13,
+      "32px": 6,
+      "-64px": 1,
+      "10px": 2,
+      "40px": 12,
+      "normal 32px": 1,
+      "208px": 2,
+      "256px": 2,
+      "44px": 6,
+      "4px 20px": 4,
+      "normal 20px": 3,
+      "1px": 2,
+      "80px": 1,
+      "20px": 10,
+      "276px": 2,
+      "16px normal": 1,
+      "2px": 338
+    },
+    "radius": {
+      "6px": 47,
+      "8px": 3,
+      "3.35544e+07px": 25,
+      "100%": 1,
+      "0px 0px 0px 1px": 1,
+      "0px 8px 8px 0px": 1,
+      "4px": 1
+    },
+    "shadow": {
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px, rgb(0, 114, 245) 0px 0px 0px 4px": 1,
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 0px 0px": 2,
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1px": 6,
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgb(250, 250, 250) 0px 0px 0px 1px": 5,
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1px inset": 3
+    },
+    "transition": {
+      "0s": 650,
+      "0.3s": 12,
+      "0.15s": 48,
+      "0.7s": 1,
+      "1.2s": 1,
+      "0.2s": 10,
+      "0.5s": 3,
+      "0.1s": 79,
+      "1s": 1
+    },
+    "easing": {
+      "ease": 652,
+      "cubic-bezier(0.4, 0, 0.2, 1)": 137,
+      "linear": 2,
+      "cubic-bezier(0, 0, 0.2, 1)": 12,
+      "cubic-bezier(0.23, 1, 0.32, 1)": 2
+    },
+    "colorText": {
+      "rgb(0, 114, 245)": 1,
+      "rgb(77, 77, 77)": 115,
+      "rgb(23, 23, 23)": 137,
+      "rgb(255, 255, 255)": 4,
+      "lab(80.976 0 -0.0000119209)": 6,
+      "rgb(41, 122, 58)": 3,
+      "rgb(0, 112, 243)": 1,
+      "rgb(143, 143, 143)": 3
+    },
+    "colorBg": {
+      "rgb(255, 255, 255)": 12,
+      "rgb(250, 250, 250)": 5,
+      "rgb(23, 23, 23)": 7,
+      "oklab(0.984799 0.0000446141 0.0000197291 / 0.5)": 1,
+      "lab(7.78201 -0.0000149012 0)": 2,
+      "rgb(0, 112, 243)": 1
+    },
+    "animation": {
+      "fade-in": 1
+    }
+  },
+  "canvases": [
+    {
+      "w": 1080,
+      "h": 720
+    }
+  ],
+  "textNodes": 304,
+  "sections": [
+    5076
+  ],
+  "container": [
+    1440,
+    1440,
+    1440,
+    1440
+  ],
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 5986,
+  "fontsLoaded": [
+    "Geist Mono 100 900",
+    "Geist Mono 100 900",
+    "Geist Mono 100 900",
+    "Geist Mono 100 900",
+    "Geist Mono 100 900",
+    "Geist Mono 100 900",
+    "GeistSans 100 900",
+    "GeistSans Fallback normal"
+  ],
+  "weights": {
+    "js": 1236,
+    "css": 394,
+    "image": 0,
+    "font": 0,
+    "total": 1818
+  }
+}

@@ -109,3 +109,20 @@ export function strandCurve(x, y, ang, reach, length, drift, samples = 14) {
   const vx = Math.cos(ang), vy = Math.min(.2, Math.sin(ang));
   return Array.from({ length: samples }, (_, i) => { const t = i / (samples - 1); return [x + vx * reach * t * (1 - t * .55) + drift * t * t, y + vy * reach * t + length * t * t]; });
 }
+
+// bark (皴) on thick wood, after LingDong Huang's {Shan, Shui}* barkify: small lens-shaped marks lying ALONG the
+// wood at random places across it (shorter and thinner toward the edges, where the surface turns away), now and
+// then a darker knot dot; only where the chain is wider than `minW`. draw(x, y, len, wid, ang, alpha, i) paints
+// one mark with your own brush (e.g. ink.js blob), so the look stays the caller's.
+export function barkMarks(ch, r, { every = 6, minW = 8, chance = .55, alpha = [.18, .42] } = {}, draw) {
+  const { P, W } = ch, S = arcLens(P);
+  let next = r() * every, k = 0;
+  for (let i = 1; i < P.length; i++) {
+    if (S[i] < next) continue;
+    next = S[i] + every * (.6 + r() * .8);
+    if (W[i] < minW || r() > chance) continue;
+    const a = Math.atan2(P[i][1] - P[i - 1][1], P[i][0] - P[i - 1][0]), p = (r() - .5) * .8, edge = 1 - Math.abs(p) * 2;
+    const x = P[i][0] - Math.sin(a) * p * W[i], y = P[i][1] + Math.cos(a) * p * W[i];
+    draw(x, y, (5 + r() * 7) * (.5 + .5 * edge) * Math.min(1.5, W[i] / 14), (1.2 + r() * 1.3) * (.4 + .6 * edge), a + (r() - .5) * .3, alpha[0] + r() * (alpha[1] - alpha[0]), k++);
+  }
+}

@@ -1,0 +1,16 @@
+[
+ [
+  "img",
+  "night",
+  "C5_drift_real",
+  "an old black Lada sedan sliding sideways through deep snow in an empty parking lot at night, huge spray of snow from the wheels, headlights glare, motion blur, harsh direct on-camera flash at night, deep black background falloff, candid amateur photo, slightly crooked framing, Russia 2015, unbranded, no logos, no text, everyone clearly adult around 20",
+  768,
+  1344,
+  4606,
+  {
+   "lora": 0.65,
+   "sampler": "res_multistep",
+   "scheduler": "simple"
+  }
+ ]
+]

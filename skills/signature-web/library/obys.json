@@ -1,0 +1,94 @@
+{
+  "url": "https://obys.agency",
+  "data": {
+    "fontSize": {
+      "11px": 463,
+      "79.9999px": 38
+    },
+    "lineHeight": {
+      "13.2px": 461,
+      "79.9999px": 38,
+      "11px": 2
+    },
+    "letterSpacing": {
+      "-0.11px": 459,
+      "-2.4px": 38
+    },
+    "fontFamily": {
+      "Obys": 501
+    },
+    "fontWeight": {
+      "400": 501
+    },
+    "spacing": {
+      "5px": 4,
+      "30px": 2,
+      "79.9999px 9.99999px": 1,
+      "79.9999px": 1,
+      "1px": 152,
+      "-1px": 76,
+      "9.99999px": 78,
+      "13px": 1,
+      "-0.999999px": 10
+    },
+    "radius": {},
+    "shadow": {},
+    "transition": {
+      "0s": 1282,
+      "0.8s": 39,
+      "1.6s": 38,
+      "0.6s": 1,
+      "0.4s": 1,
+      "1s": 3,
+      "3.5s": 1
+    },
+    "easing": {
+      "ease": 1282,
+      "cubic-bezier(0.16, 1, 0.3, 1)": 81,
+      "ease-out": 1,
+      "cubic-bezier(0.76, 0, 0.2, 1)": 1
+    },
+    "colorText": {
+      "rgb(0, 0, 0)": 495,
+      "rgb(201, 201, 201)": 1,
+      "rgb(255, 255, 255)": 5
+    },
+    "colorBg": {
+      "rgb(0, 0, 0)": 2
+    },
+    "animation": {}
+  },
+  "canvases": [
+    {
+      "w": 1440,
+      "h": 900
+    }
+  ],
+  "textNodes": 619,
+  "sections": [
+    900
+  ],
+  "container": [
+    1440,
+    1440,
+    1440,
+    218,
+    218
+  ],
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 900,
+  "fontsLoaded": [
+    "Obys 400",
+    "ObysSans4 normal"
+  ],
+  "weights": {
+    "js": 37,
+    "css": 9,
+    "image": 0,
+    "font": 0,
+    "total": 59
+  }
+}

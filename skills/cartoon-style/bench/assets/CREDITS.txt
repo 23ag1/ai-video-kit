@@ -1,0 +1,3 @@
+Props in this folder (BirchTree_1, CommonTree_1, Bush_1, Rock_1 .glb): Quaternius low-poly nature models, CC0 (public domain), https://quaternius.com
+(copied from the owner's blender-shorts/05_source/models). Bench human: MPFB 2 (MakeHuman Plugin For Blender) 2.0.18 output and MakeHuman system assets, CC0.
+No generative models were used for any asset or texture; the ground texture is generated procedurally with seeded noise in scene.py.

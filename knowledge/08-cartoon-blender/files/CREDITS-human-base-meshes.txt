@@ -1,0 +1,16 @@
+
+== Blender Studio "Human Base Meshes" bundle v1.4.1 ==
+Source file : assets/hbm_download/human-base-meshes-bundle-v1.4.1/human_base_meshes_bundle.blend
+Checked     : 2026-12-07, Blender asset_data of every object/collection in the bundle (license field)
+License     : CC0 (public domain dedication) - every asset in the bundle reports CC0. Attribution is not required; credited anyway.
+Used by us  : Collection "Head - Stylized" ("Generic stylized head topology", author Julien Kaspar, CC0):
+                GEO-head_stylized (4134 polys), GEO-head_stylized.eye.L / .eye.R (832 polys each, "Eye - Stylized": Julien Kaspar, CC0)
+Used in     : ~/.claude/skills/cartoon-style/bench/form/cf_base.py  (append -> warp in code -> flat-toon materials)
+Not used    : the rest of the bundle (bodies, realistic heads, skeleton, hands, feet, jaw)
+Authors in bundle (all CC0): Julien Kaspar, Paul Kotelevets, Dan Ulrich, Tonatiuh de San Julian
+
+== Round 4 addition: hand ==
+Checked     : 2026-12-07, Blender asset_data of the object "Hand - Stylized " (871 verts, 880 polys) -> license field = CC0, author Julien Kaspar, description "Generic stylized hand topology" (thumbnail thumbnails/stylized_hand.png)
+License     : CC0 (public domain dedication). Attribution not required; credited anyway.
+Used by us  : the right hand, cut at the wrist (cap removed), mirrored for the left hand, posed by vertices in code (finger flexion around MCP / PIP / DIP + thumb), welded to the forearm
+Used in     : ~/.claude/skills/cartoon-style/bench/form/cf_cast_hand.py (+ cf_cast_body.py make_body / build)

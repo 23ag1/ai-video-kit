@@ -1,0 +1,298 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>проект — 3D-модели устройств</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#0d0f12; color:#e8ecf5;
+         font:14px/1.5 system-ui, -apple-system, sans-serif; }
+  #stage { position:fixed; inset:0; }
+  .panel { position:fixed; left:16px; top:16px; z-index:2; background:#171a21cc;
+           backdrop-filter:blur(8px); border:1px solid #ffffff1a; border-radius:12px;
+           padding:14px 16px; max-width:290px; }
+  h1 { font-size:15px; margin:0 0 10px }
+  .row { display:flex; gap:6px; margin:0 0 10px; flex-wrap:wrap }
+  button { background:#232833; color:#e8ecf5; border:1px solid #ffffff1f;
+           border-radius:8px; padding:6px 11px; cursor:pointer; font:inherit }
+  button[aria-pressed="true"] { background:#3b82f6; border-color:#3b82f6 }
+  label { display:block; opacity:.7; font-size:12px; margin:10px 0 4px }
+  input[type=range] { width:100% }
+  #info { opacity:.65; font-size:12px; margin-top:10px; line-height:1.45 }
+  code { background:#ffffff14; padding:1px 5px; border-radius:4px }
+</style>
+
+<div class="panel">
+  <h1>3D-модели устройств</h1>
+  <div class="row" id="picker"></div>
+  <div id="lidBox" hidden>
+    <label>Крышка: <span id="lidVal">—</span></label>
+    <input type="range" id="lid" min="0" max="105" step="1" value="105">
+  </div>
+  <label>Поворот X (наклон): <span id="rxVal">0°</span></label>
+  <input type="range" id="rx" min="-180" max="180" step="1" value="0">
+  <label>Поворот Y (рыскание): <span id="ryVal">0°</span></label>
+  <input type="range" id="ry" min="-180" max="180" step="1" value="0">
+  <label>Поворот Z (крен): <span id="rzVal">0°</span></label>
+  <input type="range" id="rz" min="-180" max="180" step="1" value="0">
+  <div class="row" style="margin-top:10px">
+    <button id="reset">Сбросить</button>
+    <button id="spin" aria-pressed="false">Вращать</button>
+  </div>
+  <div id="info">Экран — живой <code>&lt;canvas&gt;</code>, рисуется каждый кадр.<br>
+    Мышь вращает камеру, ползунки — саму модель.</div>
+</div>
+<div id="stage"></div>
+
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const BUILD = '235109';
+const DEVICES = [
+  { id:'mbp14',    file:'mbp14.glb',    label:'MacBook',  dist:0.75 },
+  { id:'ipad13',   file:'ipad13.glb',   label:'iPad',     dist:0.65 },
+  { id:'iphone17', file:'iphone17.glb', label:'iPhone',   dist:0.42 },
+];
+
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;   // calibrated: 50% grey renders as 50% grey
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+stage.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+// A generated room lights metal convincingly without shipping an HDRI file.
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+// three r160 has no scene-level environment intensity — that is a per-material
+// setting. ENV_INTENSITY below is the one that actually does something.
+const ENV_INTENSITY = 0.35;
+
+const camera = new THREE.PerspectiveCamera(35, 1, 0.01, 100);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.minDistance = 0.15;
+controls.maxDistance = 3;
+
+// Daylight rig: one soft key casting a real contact shadow, a cool fill from
+// the sky and a warm bounce from the ground. A single hard lamp is what makes
+// a render look like a render.
+const key = new THREE.DirectionalLight(0xfff4e6, 1.26);
+key.position.set(-0.55, 1.05, 0.75);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.radius = 4;
+key.shadow.bias = -0.0009;
+key.shadow.normalBias = 0.004;
+const shadowCam = key.shadow.camera;
+shadowCam.near = 0.05;
+shadowCam.far = 4;
+shadowCam.left = shadowCam.bottom = -0.4;
+shadowCam.right = shadowCam.top = 0.4;
+scene.add(key, key.target);
+
+const fill = new THREE.DirectionalLight(0xdfe8ff, 0.46);
+fill.position.set(0.9, 0.5, -0.7);
+scene.add(fill);
+
+// Rim from behind. Without it the shaded side of a dark anodised body has
+// nothing at all falling on it and reads as a black cut-out.
+const rim = new THREE.DirectionalLight(0xf2f6ff, 0.46);
+rim.position.set(0.2, 0.75, -1.25);
+scene.add(rim);
+
+// Sky above, warm floor bounce below — the cheapest honest ambient there is.
+scene.add(new THREE.HemisphereLight(0xdce8ff, 0xb08d6a, 0.93));
+
+// Catches the shadow and nothing else, so the page background shows through.
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(6, 6),
+  new THREE.ShadowMaterial({ opacity: 0.34 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+// Live screen content: a canvas redrawn every frame, so nothing is pre-rendered.
+const canvas = document.createElement('canvas');
+canvas.width = 1024; canvas.height = 640;
+const ctx = canvas.getContext('2d');
+const screenTexture = new THREE.CanvasTexture(canvas);
+screenTexture.colorSpace = THREE.SRGBColorSpace;
+screenTexture.flipY = false;
+
+function drawScreen(t) {
+  const w = canvas.width, h = canvas.height;
+  ctx.fillStyle = '#f4f6f2'; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = '#e8ece4'; ctx.fillRect(0, 0, 190, h);
+  ctx.fillStyle = '#1f7a3f'; ctx.fillRect(24, 26, 26, 26);
+  ctx.fillStyle = '#16181d'; ctx.font = '600 30px system-ui';
+  ctx.fillText('Оценка эффективности', 230, 56);
+  ctx.font = '700 54px system-ui'; ctx.fillStyle = '#16181d';
+  const revenue = 151619 + Math.round(Math.sin(t / 900) * 2400);
+  ctx.fillText(revenue.toLocaleString('ru-RU') + ' ₽', 230, 150);
+  ctx.fillStyle = '#6b7280'; ctx.font = '20px system-ui';
+  ctx.fillText('выручка от рекомендаций · живой canvas', 230, 186);
+  ctx.strokeStyle = '#1f7a3f'; ctx.lineWidth = 3; ctx.beginPath();
+  for (let x = 0; x <= 760; x += 8) {
+    const y = 420 - Math.sin((x + t / 24) / 70) * 52 - Math.sin((x + t / 11) / 23) * 14;
+    x ? ctx.lineTo(230 + x, y) : ctx.moveTo(230 + x, y);
+  }
+  ctx.stroke();
+  screenTexture.needsUpdate = true;
+}
+
+const loader = new GLTFLoader();
+const draco = new DRACOLoader();
+draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.6/');
+loader.setDRACOLoader(draco);
+
+let current = null, hinge = null, root = null, manifest = null, spinning = false;
+
+function frame(object, distance) {
+  const box = new THREE.Box3().setFromObject(object);
+  const centre = box.getCenter(new THREE.Vector3());
+  ground.position.y = box.min.y - 0.0004;   // just under the feet
+  key.target.position.copy(centre);
+  key.target.updateMatrixWorld();
+  controls.target.copy(centre);
+  camera.position.set(centre.x + distance * 0.45, centre.y + distance * 0.35,
+                      centre.z + distance);
+  camera.updateProjectionMatrix();
+}
+
+async function load(device) {
+  if (current) { scene.remove(current); current = null; }
+  hinge = null;
+  // Cache-bust: a stale .glb in the browser looks exactly like a broken rig.
+  const v = '?v=' + BUILD;
+  manifest = await fetch(device.file.replace('.glb', '.json') + v).then(r => r.json());
+  const gltf = await loader.loadAsync(device.file + v);
+  root = gltf.scene;
+  // The model's own materials ship as they are. Every attempt to improve on
+  // them — baking the base colour, re-authoring the finish per part class,
+  // painting a colourway over the top — cost detail the model already had:
+  // the keycap legends, the trackpad, the camera rings. Side by side with the
+  // untouched original in tools/compare.html, the original wins every time.
+  // Only the display is replaced, because only the display is ours.
+  root.traverse(node => {
+    if (node.name === 'LidHinge') hinge = node;
+    if (node.name === 'Screen' && node.isMesh) {
+      node.material = new THREE.MeshBasicMaterial({ map: screenTexture });
+      return;
+    }
+    if (!node.isMesh || !node.material) return;
+    // The environment is dimmed to the level the rig is calibrated for, and
+    // that is the only thing touched.
+    for (const mat of Array.isArray(node.material) ? node.material : [node.material]) {
+      if ('envMapIntensity' in mat) mat.envMapIntensity = ENV_INTENSITY;
+    }
+  });
+  root.traverse(node => {
+    if (node.isMesh) { node.castShadow = true; node.receiveShadow = true; }
+  });
+  scene.add(root);
+  current = root;
+
+  // Hinge limits come from the model's manifest, so the lid cannot be driven
+  // through the chassis or past the angle it was built to open to.
+  const box = document.getElementById('lidBox');
+  box.hidden = !(hinge && manifest.hinge);
+  if (!box.hidden) {
+    const h = manifest.hinge;
+    lid.min = 0;
+    lid.max = Math.round(h.rest_angle_deg);
+    lid.value = lid.max;
+    applyLid();
+  }
+  resetRotation();
+  frame(root, device.dist);
+}
+
+const picker = document.getElementById('picker');
+DEVICES.forEach((d, i) => {
+  const b = document.createElement('button');
+  b.textContent = d.label;
+  b.setAttribute('aria-pressed', String(i === 0));
+  b.onclick = () => {
+    [...picker.children].forEach(c => c.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    load(d);
+  };
+  picker.appendChild(b);
+});
+
+const lid = document.getElementById('lid'), lidVal = document.getElementById('lidVal');
+function applyLid() {
+  const open = Number(lid.value);
+  lidVal.textContent = open + '°' + (open === 0 ? ' (закрыто)' : '');
+  if (!hinge || !manifest.hinge) return;
+  const shut = manifest.hinge.closed_rad;
+  const t = 1 - open / Number(lid.max);        // 0 open -> 1 closed
+  hinge.rotation.x = manifest.hinge.open_rad + t * shut;
+}
+lid.oninput = applyLid;
+
+const axes = ['rx', 'ry', 'rz'].map(id => ({
+  input: document.getElementById(id),
+  label: document.getElementById(id + 'Val'),
+  key: id[1],
+}));
+function applyRotation() {
+  if (!root) return;
+  axes.forEach(a => {
+    a.label.textContent = a.input.value + '°';
+    root.rotation[a.key] = THREE.MathUtils.degToRad(Number(a.input.value));
+  });
+}
+axes.forEach(a => { a.input.oninput = () => { spinning = false; setSpin(); applyRotation(); }; });
+
+function resetRotation() {
+  axes.forEach(a => { a.input.value = 0; });
+  applyRotation();
+}
+document.getElementById('reset').onclick = () => { spinning = false; setSpin(); resetRotation(); };
+
+const spinBtn = document.getElementById('spin');
+function setSpin() { spinBtn.setAttribute('aria-pressed', String(spinning)); }
+spinBtn.onclick = () => { spinning = !spinning; setSpin(); };
+
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize);
+resize();
+
+let lastTime = 0;
+renderer.setAnimationLoop(t => {
+  const dt = lastTime ? (t - lastTime) / 1000 : 0;
+  lastTime = t;
+  drawScreen(t);
+  if (spinning && root) {
+    const ry = axes[1].input;
+    ry.value = String(((Number(ry.value) + dt * 28 + 180) % 360) - 180);
+    axes[1].label.textContent = Math.round(Number(ry.value)) + '°';
+    root.rotation.y = THREE.MathUtils.degToRad(Number(ry.value));
+  }
+  controls.update();
+  renderer.render(scene, camera);
+});
+
+load(DEVICES[0]);
+</script>

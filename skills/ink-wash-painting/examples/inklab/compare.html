@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>墨 lab — the same leaf and stem, two renderers</title>
+<style>
+  :root { --mount: #1b1916; }
+  html, body { margin: 0; height: 100%; background: var(--mount); overflow: hidden; }
+  body { display: flex; gap: 1vw; justify-content: center; align-items: center; }
+  iframe { border: 0; height: 100vh; width: calc(100vh * 640 / 1120); }
+</style>
+</head>
+<body>
+<iframe src="../hetang/index.html?still&study=pair&s=2"></iframe>
+<iframe id="lab" src="index.html?s=2"></iframe>
+<!-- ?study=leaf2 etc. is passed on to the lab -->
+<script>const q = new URLSearchParams(location.search); q.set('s', '2'); document.getElementById('lab').src = 'index.html?' + q;</script>
+</body>
+</html>

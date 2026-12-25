@@ -1,0 +1,156 @@
+{
+ "name": "soft-clay",
+ "intent": "Premium handmade toy: rounded softened forms, no outlines, wrap-around light, gentle saturated pastels, tactile matte surface.",
+ "form": {
+  "head_scale": 1.2,
+  "neck_scale": 1.1,
+  "eye_scale": 1.0,
+  "hand_scale": 1.2,
+  "arm_thickness": 1.18,
+  "leg_thickness": 1.12,
+  "shade_smooth": "smooth",
+  "soften_iterations": 3,
+  "soften_factor": 0.5,
+  "soften_roles": [
+   "skin",
+   "cloth",
+   "shoe",
+   "prop"
+  ],
+  "subdivide": 1,
+  "decimate_ratio": 0.45,
+  "bevel_width": 0.03,
+  "simplify_roles": [
+   "prop"
+  ]
+ },
+ "line": {
+  "method": "none"
+ },
+ "shading": {
+  "model": "smooth_toon",
+  "steps": 5,
+  "threshold_low": 0.2,
+  "threshold_high": 0.85,
+  "softness": 1.0,
+  "shadow_multiplier": "#C9A5BE",
+  "light_multiplier": "#FFFFFF",
+  "light_gain": 1.04,
+  "rim_strength": 0.12,
+  "rim_width": 0.3,
+  "rim_colour": "#FFF0DC",
+  "spec_style": "soft",
+  "spec_strength": 0.06,
+  "spec_size": 0.9,
+  "sss_colour": "#D9B7AC",
+  "sss_hue_shift_deg": 6.0,
+  "sss_roles": [
+   "skin",
+   "cloth"
+  ]
+ },
+ "colour": {
+  "mode": "keep",
+  "palette": [
+   "#A8D5BA",
+   "#F6D58E",
+   "#F4B89D",
+   "#A9CDE8",
+   "#C7B6E3",
+   "#EFA6B2",
+   "#FFF2E0"
+  ],
+  "snap_stage": "albedo",
+  "role_colours": {
+   "skin": "#F2B69A",
+   "hair": "#A5745F",
+   "cloth": "#8CBBDA",
+   "shoe": "#E6A3B0",
+   "foliage": "#8FCBA6",
+   "wood": "#F0CBA8",
+   "stone": "#C7B6E3",
+   "ground": "#B9DEC0",
+   "prop": "#8FCBA6"
+  },
+  "role_detail": 0.45,
+  "saturation": 1.05,
+  "value": 1.03,
+  "contrast": 1.0,
+  "tint": "#FFFFFF",
+  "black_lift": 0.03,
+  "light_tint": "#FFF3E6"
+ },
+ "materials": {
+  "albedo": "keep",
+  "texture_keep": 0.4,
+  "overlay_type": "none",
+  "overlay_amount": 0.0,
+  "overlay_scale": 1.0,
+  "overlay_space": "object",
+  "bump_strength": 0.14,
+  "bump_scale": 90,
+  "eye_highlight": 0.8,
+  "bump_lump": 0.9,
+  "bump_lump_scale": 6.0,
+  "bump_print": 0.8,
+  "bump_print_cm": 3.0,
+  "wash_unevenness": 0.12,
+  "wash_scale": 6.0
+ },
+ "light": {
+  "preset": "soft_wrap",
+  "overrides": {
+   "key": {
+    "azimuth": -35,
+    "elevation": 45,
+    "energy": 0.95,
+    "colour": "#FFE8CF",
+    "softness": 10
+   },
+   "fill": {
+    "energy": 0.2
+   },
+   "rim": {
+    "energy": 0.12
+   }
+  },
+  "ambient": 0.18,
+  "ambient_colour": "#FFEBDD",
+  "shadows": true,
+  "shadow_softness": 1.5,
+  "time_of_day": "day",
+  "ao_strength": 0.7,
+  "ao_distance_m": 0.1,
+  "ao_bg_distance_m": 0.6
+ },
+ "space": {
+  "sky_model": "gradient",
+  "sky_zenith": "#BFE0F0",
+  "sky_horizon": "#FFF1E0",
+  "haze_strength": 0.2,
+  "haze_colour": "#F8EEE6",
+  "haze_start_m": 3.0,
+  "haze_depth_m": 8.0,
+  "dof_enabled": true,
+  "dof_fstop": 3.2,
+  "background": "simplified",
+  "bg_steps": 3,
+  "bg_texture_keep": 0.2,
+  "bg_saturation": 0.95,
+  "bg_value": 1.0,
+  "ground_albedo": "flatten"
+ },
+ "post": {
+  "saturation": 1.03,
+  "exposure": 0.0,
+  "shadow_tint": "#E7C9DC",
+  "highlight_tint": "#FFEBD5",
+  "tint_strength": 0.15,
+  "bloom_strength": 0.06,
+  "bloom_threshold": 0.85,
+  "bloom_size": 7,
+  "grain_amount": 0.03,
+  "grain_scale": 1.0,
+  "vignette": 0.22
+ }
+}

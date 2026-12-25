@@ -65,8 +65,34 @@ rock edges, fast calligraphy — anywhere the dry brush shows. `brush.js`: `rng 
 `tree.js`: `createTree()` → `{ chains, addChain, at, branch }`, `growLimb`, `crosses`, `chainShape`, `strandCurve`,
 `arcLens` — any branching plant as ONE growth graph (continuous thickness, gravity by thickness, departure angles,
 no crossings, collars) and its chains as tapered shapes to fill as ONE body; every option required, species
-choices are yours (`trees.md`). `inktime.js`: `recordInkTimes(inkCtx, w, h, { seed, dur })` — call before
+choices are yours (`trees.md`); `barkMarks(chain, r, opts, draw)` — lens bark marks along thick wood.
+`crown.js`: `growCrown(o)` → `{ segs, tips }` (branches grown INTO a crown ellipse; the leader continues the same
+stroke through forks; each seg has `s0`, its path length from the root), `keepClumps(r, groups, keep)` (foliage kept
+or dropped by whole groups), `rayEllipse`. `field.js`: `fieldBody(g, chains, { rgb, opacity, shade })` paints
+chains as ONE ink body from per-pixel stroke coordinates (u along, v across, d to the edge, D to the body's edge),
+`inkShade(p)` a ready shade (rims, side, dry streaks, fade). `inktime.js`: `recordInkTimes(inkCtx, w, h, { seed, dur })` — call before
 painting; returns the ink-time map for the reveal (brushes fill Path2D and set `g.__seg` entry → exit for it).
+`rock.js`: `brushShade(p)` — the shade of a LOADED side brush for `fieldBody` (hair streaks of tone growing toward
+the exit, a pale heel and a crisp tip edge, a pooled rim, a dry exit, a ragged lift-off, a fibrous edge; every
+parameter required); `slab`, `wedge` (one broad plane stroke / one axe chop: the tip edge straight, the head cut
+straight at `cut`), `planeStrokes(r, face, p)` / `wedgeStrokes` (a face built of sweeps hung from its upper edges,
+or rows of chops clustered along them), `ridge`, `faceWash`, `mossDots`, `upperEdges`. `feather.js`:
+`feathered(g, radius, draw, op)` — draw marks into a side canvas and lay them on through a small blur (Photoshop's
+Feather, растушёвка): vector-hard edges on wide marks read as cut paper; it keeps the reveal's time recording.
+`pine.js`: `pineSkeleton(r, sp)` → `{ limbs, pads }` (bent-iron trunk and limbs, a dragging limb, needle pads
+ALONG the limbs in tiers), `woodBody`, `woodLines` (double wet contours pressed at the bends), `shadowBand`,
+`barkScales`, `fishScales` (open arcs in staggered rows over a cylinder, patchy, denser on the shadow side), `padWash`,
+`needles` (fans: a dense core and a sparse fringe); `woodLines` `look.gaps` breaks the lit contour into runs. `figure.js` + `figure-glyphs.js`:
+`figure(c, glyph, { x, y, h, flip, lean, seed, depth })` — a figure as GLYPH parts painted back to front (a later
+part's robe erases the ink under it), lines in the broken-reed manner (`figLine`: pressed head, tense body pressed
+at every break, a rat tail or a hook), darks only for hair and shoes, hair-thin lines dropped below `h` 110;
+glyphs `SCHOLAR`, `ATTENDANT_QIN` (authored in a 100-unit box, feet at 0, facing +x); `at.ground` lays a feathered
+contact wash under the feet.
+Painting-local modules worth reading (not in the kit yet): `examples/hetang/scene/lotus.js` — `leafTop` (a xieyi
+lotus leaf: pale pass of unevenly spaced side strokes, dark pass on the shadow half, black accents, curved broken
+veins, hub toward the far rim, wet rim band), `bud` (没骨 bud, rouge-tipped load, unclipped petals), `rolledLeaf`, `seedPod` (莲蓬), backruns (水渍 painted as fronts), `stem` (pulled in
+two or three goes, thorn dots); `examples/hetang/scene/bird.js` — a Bada bird as a clipped ragged silhouette with
+a paper belly, white eye, depth written along every mark that leaves the body.
 
 ### What you always write yourself
 The scene field shader (background, masses, glazes), what goes into which layer and how wet, the depth model,
@@ -138,6 +164,10 @@ Commit after each step; screenshot and critique (`critique.md`) at each.
   'destination-out'` erased all fills once.
 
 ## 8c. Inspection tooling
+- Zoom in a small pane: set the viewport to the pane's size (e.g. 480×420, so screenshots are 1:1), copy the
+  finished canvas ONCE into a 2D snapshot right after it renders, then draw any region of the snapshot, scaled,
+  into a fixed overlay canvas (`__view(x, y, zoom, blur)` with a `blur(4px) grayscale(1)` filter is the squint /
+  notan test). Wait a second before the screenshot — it can show the previous view.
 - Zoom: CSS `transform` on the stage may not show in screenshots. Reliable: create the WebGL context with
   `preserveDrawingBuffer: true`, crop the canvas via `drawImage` into an overlay `<img>`, hide the scene
   (`visibility:hidden`); plus a `?s=3` debug param to render at high resolution.

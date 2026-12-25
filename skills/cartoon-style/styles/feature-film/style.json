@@ -1,0 +1,100 @@
+{
+ "name": "feature-film",
+ "intent": "Feature-film 3D look for fully modelled faces: physically based materials kept as authored (skin with subsurface, glossy corneas), no line, no cel steps, big soft warm key, cool fill, rim from behind, soft shadows, light bloom; the face is lit and shaded by geometry only.",
+ "form": {
+  "eye_scale": 0.94,
+  "shade_smooth": "smooth"
+ },
+ "line": {
+  "method": "none"
+ },
+ "shading": {
+  "model": "pbr",
+  "steps": 6,
+  "threshold_low": 0.4,
+  "threshold_high": 1.0,
+  "softness": 1.0,
+  "shadow_multiplier": "#A9B0D8",
+  "light_multiplier": "#FFFEFA",
+  "light_gain": 1.03,
+  "rim_strength": 0.22,
+  "rim_width": 0.3,
+  "rim_colour": "#C4DCFF",
+  "spec_style": "soft",
+  "spec_strength": 0.22,
+  "spec_size": 0.55,
+  "sss_colour": "#B8A39F",
+  "sss_hue_shift_deg": 20.0
+ },
+ "colour": {
+  "mode": "keep",
+  "saturation": 1.0,
+  "value": 1.0,
+  "contrast": 1.0,
+  "black_lift": 0.015,
+  "light_tint": "#FFEBD6"
+ },
+ "materials": {
+  "albedo": "keep",
+  "texture_keep": 1.0,
+  "eye_highlight": 0.9
+ },
+ "light": {
+  "preset": "three_point",
+  "overrides": {
+   "key": {
+    "azimuth": -42,
+    "elevation": 30,
+    "energy": 1.12,
+    "colour": "#FFE4C4",
+    "softness": 18
+   },
+   "fill": {
+    "azimuth": 62,
+    "elevation": 12,
+    "energy": 0.42,
+    "colour": "#C4D4F4",
+    "softness": 40
+   },
+   "rim": {
+    "azimuth": 158,
+    "elevation": 34,
+    "energy": 0.9,
+    "colour": "#E6EEFF",
+    "softness": 14
+   }
+  },
+  "ambient": 0.38,
+  "ambient_colour": "#E6D6C4",
+  "shadows": true,
+  "shadow_softness": 1.0,
+  "time_of_day": "day",
+  "ao_strength": 0.6,
+  "ao_distance_m": 0.12,
+  "ao_bg_distance_m": 0.8
+ },
+ "space": {
+  "sky_model": "gradient",
+  "sky_zenith": "#CDBBA6",
+  "sky_horizon": "#E3D3BF",
+  "haze_strength": 0.0,
+  "haze_colour": "#DCE8F2",
+  "haze_start_m": 4.0,
+  "haze_depth_m": 10.0,
+  "dof_enabled": false,
+  "dof_fstop": 4.5,
+  "background": "same"
+ },
+ "post": {
+  "saturation": 0.97,
+  "contrast": 0.0,
+  "shadow_tint": "#C4D2F2",
+  "highlight_tint": "#FFF0DC",
+  "tint_strength": 0.06,
+  "bloom_strength": 0.08,
+  "bloom_threshold": 0.78,
+  "bloom_size": 7,
+  "grain_amount": 0.015,
+  "vignette": 0.1
+ }
+}

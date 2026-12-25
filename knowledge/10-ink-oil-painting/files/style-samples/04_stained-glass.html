@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>stained glass</title>
+<style>html,body{margin:0;padding:0;background:#0b0a0a;overflow:hidden}canvas{display:block;position:absolute;left:0;top:0}</style></head>
+<body><canvas id="c" width="1200" height="1500"></canvas>
+<script>
+(function(){
+"use strict";
+const W=1200,H=1500,N=W*H;
+const ctx=document.getElementById('c').getContext('2d');
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function hash2(ix,iy,s){let h=Math.imul(ix,374761393)^Math.imul(iy,668265263)^Math.imul(s,1442695041);h=Math.imul(h^(h>>>13),1274126177);h^=h>>>16;return(h>>>0)/4294967296;}
+function vn(x,y,s){const xi=Math.floor(x),yi=Math.floor(y),fx=x-xi,fy=y-yi,u=fx*fx*(3-2*fx),v=fy*fy*(3-2*fy);const a=hash2(xi,yi,s),b=hash2(xi+1,yi,s),c=hash2(xi,yi+1,s),d=hash2(xi+1,yi+1,s);return a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v;}
+function fbm(x,y,s){return vn(x,y,s)*0.57+vn(x*2.03,y*2.03,s+7)*0.28+vn(x*4.1,y*4.1,s+13)*0.15;}
+function ss(a,b,x){x=(x-a)/(b-a);x=x<0?0:x>1?1:x;return x*x*(3-2*x);}
+function hex(h){return[parseInt(h.substr(1,2),16)/255,parseInt(h.substr(3,2),16)/255,parseInt(h.substr(5,2),16)/255];}
+function C(a){return a.map(hex);}
+function mix(a,b,t){return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];}
+const rnd=mulberry32(90417);
+
+/* ---------- geometry ---------- */
+const CX=600,CY=640,R=450,WX0=150,WX1=1050,WY1=1360;
+const SX=720,SY=795,SR=105;
+function sdf(x,y){if(y<CY)return Math.hypot(x-CX,y-CY)-R;return Math.max(WX0-x,x-WX1,y-WY1);}
+function h1(x){return 862+20*Math.sin(x/140+1.0)+12*Math.sin(x/53+2)+(x-600)*0.02;}
+function h2(x){return 950+34*Math.sin(x/190+2.2)+11*Math.sin(x/71+0.5);}
+function h3(x){return 1045+46*Math.sin(x/240-0.6)+12*Math.sin(x/83+1.3);}
+function h4(x){return 1160+30*Math.sin(x/280+1.4)+9*Math.sin(x/97);}
+function pathCx(y){return 735+115*Math.sin((y-870)/120)*Math.min(1,(y-870)/200);}
+function pathW(y){return 3+(y-870)*0.105;}
+
+/* ---------- palettes (transmission colours) ---------- */
+const RUBY=C(['#a8102e','#b5162f']),EMER=C(['#16703e','#1c7a44']),STRAW=C(['#f4e5a8','#efdb98']);
+const SUNCORE=C(['#fffbd8','#fff6c0']),SUNA=C(['#fff0a0']),SUNB=C(['#ffe272']);
+const RING=[null,[C(['#f08a1c']),C(['#e8641c'])],[C(['#ffc83a']),C(['#f59a1f'])],[C(['#e8566a']),C(['#f7b84a'])],[C(['#2aa39a']),C(['#d9487a'])],[C(['#2f80d4']),C(['#3d93de'])],[C(['#2347b0']),C(['#2f58c0'])],[C(['#1e2a82']),C(['#2a3a94'])]];
+const BR=[0,170,255,365,505,690,920];
+const HILLPAL=[null,C(['#6d86c4','#8571b8','#5f7fbf']),C(['#2a8f86','#3aa18a','#2f7f9a']),C(['#d1ac3a','#a9b23c','#e0b84a','#b8932f']),C(['#1d6b3c','#2a7d3f','#18603a'])];
+const ROWS=[0,2,3,3,4],CW=[0,130,150,180,210];
+const PATHPAL=C(['#f4e6a2','#efd98a','#f8edb8']);
+const TRUNKPAL=C(['#6e3b20','#8a4b26','#5c3220']);
+const GL=C(['#d4c640','#e0b83c','#b5c23a']),GM=C(['#4a9c3e','#3a8a40','#5aa040']),GD=C(['#1d6d38','#175a30','#217a45']),GA=C(['#c4262e','#e8892a']);
+
+/* ---------- tree ---------- */
+const CIR=[[355,560,165,0.4],[240,615,110,1.7],[480,585,115,2.9],[365,440,122,4.1],[225,470,90,5.0],[510,470,80,0.9],[300,350,78,2.2]];
+const HF=[null,h1,h2,h3,h4],HS=[null,[],[],[],[]];
+(function(){const sp=[0,125,145,170,200],nr=[0,2,3,3,3];for(let k=1;k<=4;k++){for(let r=0;r<nr[k];r++){const f=(r+0.5)/nr[k];for(let gx=-60+((r&1)?sp[k]*0.5:0);gx<1300;gx+=sp[k]){const x=gx+(rnd()-0.5)*sp[k]*0.45;const tt=HF[k](x),bb=k<4?HF[k+1](x):WY1+40;HS[k].push([x,tt+(bb-tt)*f+(rnd()-0.5)*(bb-tt)*0.12]);}}}})();
+const SEEDS=[];
+for(let gy=290;gy<740;gy+=56)for(let gx=110;gx<650;gx+=56){const sx=gx+(rnd()-0.5)*36,sy=gy+(rnd()-0.5)*36;const lit=ss(150,620,sx)*0.7+ss(740,300,sy)*0.3+(rnd()-0.5)*0.35;let pal=lit>0.6?GL:lit>0.36?GM:GD;if(rnd()<0.08)pal=GA;SEEDS.push([sx,sy,pal]);}
+const SEG=[[332,1185,342,960,36,28],[342,960,352,790,28,21],[352,790,345,680,21,17],[350,775,250,688,14,7],[352,762,458,676,14,7],[344,905,255,838,11,5],[348,862,438,806,10,4]];
+let _side=0;
+function segHit(x,y){for(let k=0;k<SEG.length;k++){const s=SEG[k];const vx=s[2]-s[0],vy=s[3]-s[1];const l2=vx*vx+vy*vy;let t=((x-s[0])*vx+(y-s[1])*vy)/l2;t=t<0?0:t>1?1:t;const dx=x-(s[0]+vx*t),dy=y-(s[1]+vy*t);const r=s[4]+(s[5]-s[4])*t;if(dx*dx+dy*dy<r*r){_side=dx>0?1:0;return k;}}return-1;}
+
+/* ---------- pieces ---------- */
+const lab=new Int32Array(N),rg=new Uint8Array(N);
+const pmap=new Map();const P=[null];
+function newPiece(pal,bias){
+  const c1=pal[(rnd()*pal.length)|0];const j=0.9+rnd()*0.2;
+  const A=[Math.min(1,c1[0]*j+(rnd()-0.5)*0.07),Math.min(1,c1[1]*j+(rnd()-0.5)*0.07),Math.min(1,c1[2]*j+(rnd()-0.5)*0.07)];
+  let B;const q=rnd();
+  if(q<0.4)B=mix(A,[1,0.97,0.88],0.18+rnd()*0.2);
+  else if(q<0.8){const c2=pal[(rnd()*pal.length)|0];B=mix(A,c2,0.5);B=[Math.min(1,B[0]*1.1+0.05),B[1]*1.05,B[2]*0.95];}
+  else B=[A[1]*0.7+A[0]*0.3,A[2]*0.7+A[1]*0.3,A[0]*0.7+A[2]*0.3];
+  const ga=rnd()*6.2832,sa=rnd()*3.1416;
+  return{A:A,B:B,t0:0.85+rnd()*0.6+bias,gx:Math.cos(ga),gy:Math.sin(ga),gs:0.3+rnd()*0.5,ca:Math.cos(sa),sn:Math.sin(sa),sfa:0.025+rnd()*0.05,sfl:0.0035+rnd()*0.008,marble:rnd()<0.65?0.35+rnd()*0.55:0.08,seed:(rnd()*500)|0,nb:rnd()<0.6?1+((rnd()*5)|0):0,n:0,sx:0,sy:0,cx:0,cy:0,rad:1};
+}
+function getP(key,pal,bias){let id=pmap.get(key);if(id===undefined){id=P.length;pmap.set(key,id);P.push(newPiece(pal,bias||0));}return id;}
+
+let _rg=0;
+function pic(x,y){
+  if(x>110&&x<650&&y>250&&y<745){
+    let inC=false;
+    for(let k=0;k<CIR.length;k++){const c=CIR[k];const dx=x-c[0],dy=y-c[1];const d=Math.sqrt(dx*dx+dy*dy);if(d<c[2]*1.15){const a=Math.atan2(dy,dx);const lim=c[2]*(1+0.06*Math.sin(a*7+c[3])+0.045*Math.sin(a*13+c[3]*2));if(d<lim){inC=true;break;}}}
+    if(inC){let bi=0,bd=1e9;for(let k=0;k<SEEDS.length;k++){const s=SEEDS[k];const dx=x-s[0],dy=y-s[1];const dd=dx*dx+dy*dy;if(dd<bd){bd=dd;bi=k;}}_rg=10;return getP(10000+bi,SEEDS[bi][2],0.05);}
+  }
+  if(x>215&&x<480&&y>640&&y<1200){const k=segHit(x,y);if(k>=0){_rg=9;return getP(9000+k*2+(k<2?_side:0),TRUNKPAL,0.1);}}
+  const t1=h1(x);
+  if(y<t1){
+    const dx=x-SX,dy=y-SY;const a=Math.atan2(dy,dx);
+    const r0=Math.sqrt(dx*dx+dy*dy);const r=r0+(14*Math.sin(3*a+1.0)+6*Math.sin(7*a))*Math.min(1,Math.max(0,(r0-100)/150));
+    if(r<SR){_rg=11;if(r<54)return getP(21000,SUNCORE,0);const w=((Math.floor((a+Math.PI)/(2*Math.PI)*16)%16)+16)%16;return getP(21100+w,(w&1)?SUNA:SUNB,-0.1);}
+    _rg=3;let ring=1;while(ring<7&&r>=BR[ring])ring++;
+    const a2=a+0.03*Math.sin(r/70+2);const w=((Math.floor((a2+Math.PI)/(2*Math.PI)*16)%16)+16)%16;
+    return getP(20000+ring*100+w,RING[ring][w&1],0);
+  }
+  const t2=h2(x),t3=h3(x),t4=h4(x);
+  if(y>t1+14){const pc=pathCx(y),pw=pathW(y);if(Math.abs(x-pc)<pw){_rg=8;const band=Math.floor(Math.log((y-t1)/14+1)*3.4);const side=(pw>34&&x>pc)?1:0;return getP(8000+band*2+side,PATHPAL,0);}}
+  let k,top,bot;
+  if(y<t2){k=1;top=t1;bot=t2;}else if(y<t3){k=2;top=t2;bot=t3;}else if(y<t4){k=3;top=t3;bot=t4;}else{k=4;top=t4;bot=WY1+2;}
+  let hb=0,hd=1e9;const hl=HS[k];for(let q=0;q<hl.length;q++){const s=hl[q];const dx=(x-s[0])*0.55,dy=y-s[1];const dd=dx*dx+dy*dy;if(dd<hd){hd=dd;hb=q;}}
+  _rg=3+k;return getP(k*1000+hb,HILLPAL[k],0);
+}
+
+for(let y=0;y<H;y++){for(let x=0;x<W;x++){
+  const i=y*W+x;const d=sdf(x,y);
+  if(d>0){lab[i]=0;rg[i]=0;continue;}
+  const ins=-d;
+  if(ins<82){
+    let side,u;
+    if(y<CY){side=0;const th=Math.atan2(CY-y,x-CX);u=(Math.PI-th)*420;}
+    else{const dl=x-WX0,dr=WX1-x,db=WY1-y;if(db<dl&&db<dr){side=3;u=x-CX;}else if(dl<dr){side=1;u=-(y-CY);}else{side=2;u=1320+(y-CY);}}
+    if(ins<60){const idx=Math.floor(u/150);rg[i]=1;lab[i]=getP(100000+side*1000+idx+50,((idx+side)&1)?RUBY:EMER,0);}
+    else{const idx=Math.floor(u/300);rg[i]=2;lab[i]=getP(200000+side*1000+idx+50,STRAW,0.05);}
+  }else{const id=pic(x,y);lab[i]=id;rg[i]=_rg;}
+}}
+
+/* piece stats */
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const id=lab[y*W+x];if(id){const p=P[id];p.n++;p.sx+=x;p.sy+=y;}}
+for(let id=1;id<P.length;id++){const p=P[id];p.cx=p.sx/p.n;p.cy=p.sy/p.n;p.rad=Math.sqrt(p.n/Math.PI)*1.2+6;}
+
+/* ---------- lead came ---------- */
+const mA=new Uint8Array(N),mB=new Uint8Array(N);
+for(let y=0;y<H-1;y++)for(let x=0;x<W-1;x++){const i=y*W+x;const l=lab[i];
+  if(l!==lab[i+1]){mA[i]=1;mA[i+1]=1;}if(l!==lab[i+W]){mA[i]=1;mA[i+W]=1;}
+  const r=rg[i];if(r!==rg[i+1]){mB[i]=1;mB[i+1]=1;}if(r!==rg[i+W]){mB[i]=1;mB[i+W]=1;}}
+function dtransform(mask){const d=new Float32Array(N);for(let i=0;i<N;i++)d[i]=mask[i]?0:1e6;
+  for(let y=0;y<H;y++){for(let x=0;x<W;x++){const i=y*W+x;let v=d[i];if(v===0)continue;
+    if(x>0){const a=d[i-1]+1;if(a<v)v=a;}
+    if(y>0){let a=d[i-W]+1;if(a<v)v=a;if(x>0){a=d[i-W-1]+1.4142;if(a<v)v=a;}if(x<W-1){a=d[i-W+1]+1.4142;if(a<v)v=a;}}
+    d[i]=v;}}
+  for(let y=H-1;y>=0;y--){for(let x=W-1;x>=0;x--){const i=y*W+x;let v=d[i];if(v===0)continue;
+    if(x<W-1){const a=d[i+1]+1;if(a<v)v=a;}
+    if(y<H-1){let a=d[i+W]+1;if(a<v)v=a;if(x<W-1){a=d[i+W+1]+1.4142;if(a<v)v=a;}if(x>0){a=d[i+W-1]+1.4142;if(a<v)v=a;}}
+    d[i]=v;}}
+  return d;}
+const dA=dtransform(mA),dB=dtransform(mB);
+const hf=new Float32Array(N);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x;
+  const nz=0.86+0.28*vn(x*0.013,y*0.013,21);
+  const wa=7*nz,wb=10.5*nz;
+  const a=dA[i]<wa?ss(1,0.6,dA[i]/wa):0;
+  const b=dB[i]<wb?ss(1,0.6,dB[i]/wb):0;
+  hf[i]=Math.max(a,b*1.12);}
+const hs=new Float32Array(N);
+for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){const i=y*W+x;hs[i]=(hf[i-W-1]+hf[i-W]+hf[i-W+1]+hf[i-1]+hf[i]+hf[i+1]+hf[i+W-1]+hf[i+W]+hf[i+W+1])/9;}
+
+/* ---------- shading ---------- */
+const buf=new Float32Array(N*3);
+const Lr=Math.hypot(-0.5,-0.6,0.62),Lx=-0.5/Lr,Ly=-0.6/Lr,Lz=0.62/Lr;
+const Hx0=Lx,Hy0=Ly,Hz0=Lz+1,Hn=Math.hypot(Hx0,Hy0,Hz0),Hx=Hx0/Hn,Hy=Hy0/Hn,Hz=Hz0/Hn;
+let cr=0,cg=0,cb=0,_sill=false;
+function stone(x,y,d){
+  _sill=false;
+  let jt=0,tint;const rr=Math.hypot(x-CX,y-CY);
+  if(y<CY&&rr<R+140){
+    const a=Math.atan2(CY-y,x-CX);const wa=a*15/Math.PI;const k=Math.floor(wa);const fr=wa-k;const dj=Math.min(fr,1-fr)*(Math.PI/15)*rr;
+    jt=Math.max(1-ss(1.2,3.4,dj),1-ss(1.2,3.4,Math.abs(rr-(R+140))));tint=hash2(k,77,5);
+  }else{
+    const ch=104,row=Math.floor(y/ch);const jy=Math.min(y-row*ch,(row+1)*ch-y);
+    const bw=230+hash2(row,3,9)*80;const xx=x+((row&1)?bw*0.5:0)+row*37;const col=Math.floor(xx/bw);const jx=Math.min(xx-col*bw,(col+1)*bw-xx);
+    jt=Math.max(1-ss(1.2,3.4,jy),1-ss(1.2,3.4,jx));tint=hash2(col,row,11);
+    if(y>=CY-3&&y<CY+3&&rr<R+140)jt=Math.max(jt,0.9);
+  }
+  const g=fbm(x*0.045,y*0.045,31),g2=vn(x*0.6,y*0.6,32),wea=fbm(x*0.004,y*0.004,33);
+  let v=(0.15+0.075*tint)*(0.72+0.56*g)*(0.88+0.24*g2)*(0.72+0.56*wea);
+  let sill=false;
+  if(y>WY1&&y<WY1+62&&x>WX0-34&&x<WX1+34){sill=true;_sill=true;v=(0.16+0.04*tint)*(0.8+0.4*g)*(0.9+0.2*g2);jt=Math.max(1-ss(1.2,3.4,Math.abs(y-(WY1+62))),jt*0.0);}
+  v*=1-0.72*jt;
+  const glow=Math.exp(-d/52);
+  let lr=v*(1.02+2.3*glow),lg=v*(0.97+1.5*glow),lb=v*(0.92+0.9*glow);
+  const wm=glow*(0.12+0.22*g)*(sill?1.1:1);
+  lr+=wm*0.95;lg+=wm*0.6;lb+=wm*0.28;
+  const ar=1-ss(0,2.6,Math.abs(d-44));lr+=ar*0.05;lg+=ar*0.045;lb+=ar*0.04;
+  cr=lr;cg=lg;cb=lb;
+}
+for(let y=0;y<H;y++){for(let x=0;x<W;x++){
+  const i=y*W+x,j=i*3;let r,g,b;const id=lab[i];
+  if(id>0){
+    const p=P[id];
+    const tx=(x-p.cx)/p.rad,ty=(y-p.cy)/p.rad;const grad=tx*p.gx+ty*p.gy;
+    const u=(x*p.ca+y*p.sn)*p.sfa+p.seed,v=(-x*p.sn+y*p.ca)*p.sfl+p.seed*0.37;
+    const s=vn(u,v,3)*0.62+vn(u*2.3,v*2.3,4)*0.38;
+    const mm=ss(0.4,0.58,s)*p.marble;
+    const rip=vn(x*0.06,y*0.06,5)-0.5;
+    let th=p.t0+p.gs*grad+0.85*(s-0.5)+0.4*rip+0.3*(vn(u*4.3,v*1.2,8)-0.5);th=th<0.4?0.4:th>2.3?2.3:th;
+    const A=p.A,B=p.B;
+    r=Math.pow(A[0]+(B[0]-A[0])*mm,th);g=Math.pow(A[1]+(B[1]-A[1])*mm,th);b=Math.pow(A[2]+(B[2]-A[2])*mm,th);
+    const sd=Math.hypot(x-SX,y-SY);
+    const I=(0.86+0.42*Math.exp(-sd*sd/(2*380*380)))*(1-0.26*Math.exp(-Math.max(0,dA[i]-5)/9));
+    const sp=ss(0.64,0.92,vn(x*0.18,y*0.18,6))*0.06;
+    r=(r+sp)*I;g=(g+sp)*I;b=(b+sp)*I;
+  }else{stone(x,y,Math.max(0,sdf(x,y)));if(_sill){const sy2=WY1-8-(y-WY1)*5;let ar=0,ag=0,ab=0;for(let q=-2;q<=2;q++){const sx2=Math.max(0,Math.min(W-1,x+q*9));const jj=(((sy2|0)*W)+sx2)*3;ar+=buf[jj];ag+=buf[jj+1];ab+=buf[jj+2];}const fa=0.62*(1-ss(0,70,y-WY1)*0.5);cr+=ar/5*fa;cg+=ag/5*fa;cb+=ab/5*fa;}r=cr;g=cg;b=cb;}
+  const hv=hf[i];
+  if(hv>0){
+    const il=x>0?i-1:i,ir=x<W-1?i+1:i,iu=y>0?i-W:i,idn=y<H-1?i+W:i;
+    let nx=-(hs[ir]-hs[il])*3.6,ny=-(hs[idn]-hs[iu])*3.6,nz=1;const nl=Math.sqrt(nx*nx+ny*ny+nz*nz);nx/=nl;ny/=nl;nz/=nl;
+    const diff=Math.max(0,nx*Lx+ny*Ly+nz*Lz);
+    const spec=Math.pow(Math.max(0,nx*Hx+ny*Hy+nz*Hz),40);
+    const tex=0.84+0.32*vn(x*0.8,y*0.8,9);
+    const base=(0.026+0.19*diff)*tex;
+    const lr=base*0.95+spec*0.34*0.9,lg=base*0.97+spec*0.34*0.92,lbb=base*1.08+spec*0.34;
+    const a=Math.min(1,hv*3.5);
+    r=r*(1-a)+lr*a;g=g*(1-a)+lg*a;b=b*(1-a)+lbb*a;
+  }
+  buf[j]=r;buf[j+1]=g;buf[j+2]=b;
+}}
+
+/* ---------- seeds / bubbles ---------- */
+function drawBubble(px,py,rb){
+  const R2=rb+3;
+  for(let y=Math.floor(py-R2);y<=py+R2;y++)for(let x=Math.floor(px-R2);x<=px+R2;x++){
+    const dx=x-px,dy=y-py;const dd=Math.sqrt(dx*dx+dy*dy);const d=dd/rb;if(d>1.4)continue;
+    const j=(y*W+x)*3;let f=1,add=0;
+    if(d<1){const rim=ss(0.5,1,d);const facing=(dx*0.6+dy*0.8)/(dd+0.001);
+      f=1.07-0.34*rim*Math.max(0,facing)+0.55*rim*Math.max(0,-facing)*(1-ss(0.92,1,d));
+      const hx=dx+0.42*rb,hy=dy+0.42*rb;add=0.55*Math.max(0,1-Math.sqrt(hx*hx+hy*hy)/(0.3*rb));}
+    else{f=1-0.2*(1-ss(1,1.4,d));}
+    buf[j]=buf[j]*f+add*0.8;buf[j+1]=buf[j+1]*f+add*0.8;buf[j+2]=buf[j+2]*f+add*0.8;
+  }
+}
+for(let id=1;id<P.length;id++){const p=P[id];for(let b=0;b<p.nb;b++){for(let tr=0;tr<10;tr++){
+  const px=p.cx+(rnd()-0.5)*p.rad*1.5,py=p.cy+(rnd()-0.5)*p.rad*1.5;const ix=px|0,iy=py|0;
+  if(ix<12||iy<12||ix>W-13||iy>H-13)continue;const rb=2+rnd()*3.8;const i=iy*W+ix;
+  if(lab[i]!==id||dA[i]<rb+12)continue;drawBubble(px,py,rb);break;}}}
+
+/* ---------- solder joints ---------- */
+const seen=new Set();
+function solder(cx,cy){for(let y=cy-12;y<=cy+12;y++)for(let x=cx-12;x<=cx+12;x++){const dx=x-cx,dy=y-cy;const d=Math.sqrt(dx*dx+dy*dy)/6.2;if(d>1)continue;const a=ss(1,0.7,d);const sh=0.17+0.2*(1-d)-0.08*(dx*0.6+dy*0.8)/8+0.07*vn(x*0.5,y*0.5,15);const j=(y*W+x)*3;buf[j]=buf[j]*(1-a)+sh*a*0.98;buf[j+1]=buf[j+1]*(1-a)+sh*a*0.99;buf[j+2]=buf[j+2]*(1-a)+sh*a*1.04;}}
+for(let y=14;y<H-14;y+=4)for(let x=14;x<W-14;x+=4){const i=y*W+x;if(hs[i]<0.8)continue;
+  const s=new Set([lab[i-6*W-6],lab[i-6*W+6],lab[i+6*W-6],lab[i+6*W+6]]);if(s.size<3)continue;
+  const key=((x/18)|0)*1000+((y/18)|0);if(seen.has(key))continue;seen.add(key);solder(x,y);}
+
+/* ---------- bloom ---------- */
+function blur1(src,dst,w,h,r,horiz){const n=horiz?w:h,m=horiz?h:w,st=horiz?3:w*3,ls=horiz?w*3:3;
+  for(let l=0;l<m;l++)for(let c=0;c<3;c++){const base=l*ls+c;let acc=0;for(let k=-r;k<=r;k++){const q=k<0?0:k>=n?n-1:k;acc+=src[base+q*st];}
+    for(let i=0;i<n;i++){dst[base+i*st]=acc/(2*r+1);const o=i-r<0?0:i-r,nw=i+r+1>=n?n-1:i+r+1;acc+=src[base+nw*st]-src[base+o*st];}}}
+function blur(a,w,h,r,passes){const t=new Float32Array(a.length);for(let p=0;p<passes;p++){blur1(a,t,w,h,r,true);blur1(t,a,w,h,r,false);}return a;}
+const BS=6,bw=W/BS,bh=H/BS;
+const sm=new Float32Array(bw*bh*3);
+for(let by=0;by<bh;by++)for(let bx=0;bx<bw;bx++){let r=0,g=0,b=0;for(let yy=0;yy<BS;yy++)for(let xx=0;xx<BS;xx++){const j=((by*BS+yy)*W+bx*BS+xx)*3;r+=Math.max(0,buf[j]-0.42);g+=Math.max(0,buf[j+1]-0.42);b+=Math.max(0,buf[j+2]-0.42);}
+  const k=(by*bw+bx)*3;sm[k]=r/36;sm[k+1]=g/36;sm[k+2]=b/36;}
+const s1=blur(sm.slice(),bw,bh,4,3),s2=blur(sm.slice(),bw,bh,16,3);
+function bil(a,fx,fy,c){fx=fx<0?0:fx>bw-1.001?bw-1.001:fx;fy=fy<0?0:fy>bh-1.001?bh-1.001:fy;const x0=fx|0,y0=fy|0,tx=fx-x0,ty=fy-y0;const i0=(y0*bw+x0)*3+c;return(a[i0]*(1-tx)+a[i0+3]*tx)*(1-ty)+(a[i0+bw*3]*(1-tx)+a[i0+bw*3+3]*tx)*ty;}
+
+/* ---------- output ---------- */
+function tone(v){return v<0.85?v:0.85+0.15*(1-Math.exp(-(v-0.85)/0.15));}
+const img=ctx.createImageData(W,H),od=img.data;
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  const i=y*W+x,j=i*3,o=i*4;const fx=(x+0.5)/BS-0.5,fy=(y+0.5)/BS-0.5;
+  const qx=(x-600)/760,qy=(y-760)/900;const vig=1-0.34*Math.min(1,qx*qx+qy*qy);
+  const gr=(hash2(x,y,99)-0.5)*0.022;
+  for(let c=0;c<3;c++){
+    let v=buf[j+c]+0.62*bil(s1,fx,fy,c)+0.5*bil(s2,fx,fy,c);
+    v=tone(v)*vig+gr;
+    od[o+c]=v<0?0:v>1?255:(v*255+0.5)|0;
+  }
+  od[o+3]=255;
+}
+ctx.putImageData(img,0,0);
+})();
+</script></body></html>
