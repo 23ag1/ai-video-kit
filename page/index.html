@@ -178,7 +178,7 @@ function recipe(id){
   <p class="meta src">${esc(ST[r.st])}. Источник: ${esc(r.src)}</p></div>
   ${r.code?`<div class="wide"><h3>Готовый текст</h3>${code(r.code)}</div>`:''}
   <div id="kit-skills"><h3>Скиллы</h3>${r.noskill?`<p class="note">${esc(r.noskill)}</p>`:''}${kit((r.skills||[]).map(s=>[s[0],s[1],s[2]]))}</div>
-  <div id="kit-code"><h3>Код</h3>${r.files?kit(r.files.map(f=>[f[0],f[2],[['Открыть, '+f[3],f[1]]]]))+'<p class="note">Каждый конвейер и скилл лежит одним текстовым файлом. Открой его, сохрани и распакуй командой из первых строк или отдай Claude со словами «распакуй по маркерам». Внутри только свой код и описания. Модели, окружения и чужие библиотеки ставятся отдельно, порядок в README или CLAUDE.md.</p>':''}${r.nocode?`<p class="note">${esc(r.nocode)}</p>`:''}</div>
+  <div id="kit-code"><h3>Код</h3>${r.files?kit(r.files.map(f=>[f[0],f[2],[['Открыть, '+f[3],f[1]]]]))+'<p class="note">Кнопка открывает папку в репозитории. Внутри только свой код и описания. Модели, окружения и чужие библиотеки ставятся отдельно, порядок в README или CLAUDE.md.</p>':''}${r.nocode?`<p class="note">${esc(r.nocode)}</p>`:''}</div>
   </div>`;
 }
 const entry=i=>`<article class="e"><h3>${esc(i.t)}</h3><p class="t">${esc(i.d)}</p>${pics(i.img)}
