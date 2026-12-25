@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ИИ-ролики и картинки</title>
+<meta name="claude:search" content="Справочник по роликам и картинкам через ИИ: 15 рецептов по шагам, 453 ошибки, репозитории, модели и настройки Z-Image, Qwen, LTX, LoRA, промпты, монтаж и звук, скиллы, разборы каналов, посты из Telegram, правила YouTube и Instagram, что бросили и почему, все ссылки.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Golos+Text:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f0e8,#0e0e0e);--ink:light-dark(#0c0b09,#f1eee6);--dim:light-dark(#5a564c,#aaa598);--line:light-dark(#cfcabc,#35332e);--code:light-dark(#e6e2d5,#1c1b19);--sun:#e8e80c;--film:light-dark(#0c0b09,#000);--no:light-dark(#a3220f,#ff8d78);--head:"Fira Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow-wrap:anywhere}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1;margin:0;overflow-wrap:normal;text-wrap:balance}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid light-dark(#1b4bd8,#8fb0ff);outline-offset:2px}
+
+/* жёлтая шапка с выбором рецепта */
+.top{background:var(--sun);color:#0c0b09;padding:max(28px,env(safe-area-inset-top)) 0 28px}
+.top h1{font-size:clamp(52px,15vw,132px);line-height:.86;letter-spacing:-.01em}
+.top .say{font-size:19px;line-height:1.4;max-width:34em;margin:18px 0 26px}
+.top h2{font-size:28px;margin-bottom:12px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pick button{min-height:48px;padding:8px 12px;text-align:left;line-height:1.2;background:none;border:2px solid #0c0b09;border-radius:3px;font-weight:600;font-size:16px;color:#0c0b09}
+.pick button[aria-pressed=true]{background:#0c0b09;color:var(--sun)}
+.pick button:focus-visible{outline-color:#1b4bd8}
+
+/* рецепт как плёнка */
+.film{background:var(--film);color:#f1eee6;padding:32px 0 36px;scroll-margin-top:0}
+.film h2{font-size:clamp(38px,8vw,64px)}
+.film .res{margin:12px 0 22px;max-width:40em}
+.strip{list-style:none;margin:0;padding:0 26px;display:grid;gap:6px;position:relative}
+.strip::before,.strip::after{content:"";position:absolute;top:0;bottom:0;width:12px;background:repeating-linear-gradient(#f1eee6 0 14px,transparent 14px 28px)}
+.strip::before{left:2px}.strip::after{right:2px}
+.strip li{background:#f1eee6;color:#0c0b09;padding:14px 16px;border-radius:2px}
+.strip b{display:block;font:800 25px/1.05 var(--head);margin-bottom:4px;overflow-wrap:normal}
+.strip span{font-size:16px;line-height:1.35;display:block}
+.under{margin-top:26px;display:grid;gap:26px}
+.under dl{margin:0;display:grid;gap:10px}
+.under dt{color:#b9b4a6;font-size:15px}.under dd{margin:0}
+.under h3{font-size:24px;margin-bottom:8px;color:var(--sun)}
+.under .code pre{background:#1f1e1b}
+.film .src{color:#b9b4a6}
+@media(min-width:760px){
+ .strip{padding:26px 0;grid-template-columns:repeat(4,1fr)}
+ .strip::before,.strip::after{left:0;right:0;width:auto;height:12px;bottom:auto;background:repeating-linear-gradient(90deg,#f1eee6 0 14px,transparent 14px 28px)}
+ .strip::before{top:4px}.strip::after{top:auto;bottom:4px;right:0}
+ .under{grid-template-columns:1fr 1fr}
+ .under .wide{grid-column:1/-1}
+}
+
+/* справочник */
+.find{padding:34px 0 0}
+.find label{font:800 28px/1 var(--head);display:block;margin-bottom:10px}
+.find input{width:100%;min-height:50px;font-size:17px;padding:10px 14px;background:transparent;border:2px solid var(--ink);border-radius:3px}
+.find input::placeholder{color:var(--dim);opacity:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:none}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav{display:grid;grid-template-columns:1fr 1fr;margin:26px 0 0;border-top:2px solid var(--ink);column-gap:18px}
+nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:46px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;line-height:1.2}
+nav a i{font-style:normal;font-weight:400;color:var(--dim);font-size:15px}
+nav a[aria-current=true]{background:var(--sun);color:#0c0b09;padding:0 8px;margin:0 -8px}
+nav a[aria-current=true] i{color:#0c0b09}
+@media(min-width:760px){.pick{grid-template-columns:repeat(5,1fr)}.pics:not(.one){grid-template-columns:repeat(3,1fr)}nav{grid-template-columns:repeat(4,1fr)}}
+section{padding:40px 0 0;scroll-margin-top:0}
+section>h2{font-size:clamp(40px,9vw,68px)}
+section>.lead{margin:12px 0 22px;max-width:40em;font-size:18px}
+.e{padding:18px 0;border-top:1px solid var(--line);max-width:46em}
+.e h3{font-size:27px}
+.e .t{margin-top:6px}
+.meta{margin-top:8px;font-size:15px;line-height:1.4;color:var(--dim)}
+.st{font-weight:600;color:var(--ink)}
+.st.d{color:var(--no)}
+.st.u{background:var(--sun);color:#0c0b09;padding:1px 6px;border-radius:2px}
+.ls{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:4px}
+.ls a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.ls small,.links small{font-size:14px;color:var(--dim);font-weight:400}
+.rows{margin:10px 0 0;display:grid;grid-template-columns:minmax(90px,9em) 1fr;gap:4px 16px;font-size:16px}
+.rows dt{color:var(--dim)}.rows dd{margin:0}
+.code{margin-top:12px}
+.code pre{margin:0;padding:14px;background:var(--code);border-radius:3px;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.code pre.long{max-height:11.5em;overflow:hidden}
+.code button{min-height:44px;padding:0 14px 0 0;background:none;border:0;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.links h3{font-size:27px;margin-top:30px}
+.links ul{list-style:none;margin:8px 0 0;padding:0}
+.links li{border-top:1px solid var(--line)}
+.links li a{display:block;padding:10px 0;text-decoration:none}
+.links li b{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.links li span{color:var(--dim);margin-left:8px}
+.gone{text-decoration:line-through}
+.found{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.found button{min-height:44px;padding:6px 14px;background:none;border:2px solid var(--ink);border-radius:3px;font-weight:600}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px;align-items:start}
+.pics.one{grid-template-columns:1fr;max-width:760px}
+.pics figure{margin:0}
+.pics img,.pics video{display:block;width:100%;height:auto;border-radius:3px;background:var(--code)}
+.pics figcaption{font-size:14px;line-height:1.35;margin-top:6px;color:var(--dim)}
+.film .pics figcaption{color:#b9b4a6}
+.links li small{margin-left:8px}.links .r-u{background:var(--sun);color:#0c0b09;padding:1px 6px;border-radius:2px}.links .r-d{color:var(--no)}
+.none{padding:18px 0;border-top:1px solid var(--line)}
+footer{padding:44px 0 60px;color:var(--dim);font-size:15px}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <h1>ИИ-ролики и картинки</h1>
+ <p class="say">Лучшее вышло кодом. Нейросеть давала сырьё: кадры, фактуру и голос. Здесь всё, что пробовали, с настройками и ошибками.</p>
+ <h2>Что делаем?</h2>
+ <div class="pick" id="pick"></div>
+</div></header>
+<div class="film" id="film" aria-live="polite"><div class="w" id="recipe"></div></div>
+<main class="w">
+ <div class="find">
+  <label for="q">Найти что угодно</label>
+  <input id="q" type="search" placeholder="LoRA, голос, Blender" autocomplete="off">
+  <div class="chips" id="chips" role="group" aria-label="Что показать"></div>
+ </div>
+ <nav id="nav" aria-label="Разделы"></nav>
+ <div id="out"></div>
+</main>
+<footer class="w">Собрано 25 декабря 2026. Проверял, открываются ли ссылки, в тот же день. Доходы и охваты чужих авторов даны с их слов. Чужие работы не копировали, на них стоят ссылки.</footer>
+<script src="recipes.js"></script>
+<script src="entries.js"></script>
+<script src="links.js"></script>
+<script src="repos.js"></script>
+<script src="oshibki.js"></script>
+<script src="checks.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ST={u:'Использовали',m:'Готово, не запускали',w:'Только смотрели',d:'Бросили',g:'Примечание'};
+const R=window.RECIPES,S=window.SECTIONS,L=window.LINKS.map(g=>({...g,l:g.l.filter(l=>!/github\.com\/[^/]+\/[^/]+$/.test(l[1]))})).filter(g=>g.l.length),C=window.CHECK,G=window.REPOS,E=window.ERRS;
+const TAGS=['фото','видео','монтаж','звук','3D','вкус','работа с агентом','публикация'];let tag='фото';
+const pics=a=>a?`<div class="pics${a.length===1?' one':''}">${a.map(p=>`<figure>${/mp4$/.test(p[0])?`<video src="${esc(p[0])}" muted loop playsinline controls preload="metadata"></video>`:`<img src="${esc(p[0])}" alt="${esc(p[1])}" loading="lazy">`}<figcaption>${esc(p[1])}</figcaption></figure>`).join('')}</div>`:'';
+const mark=u=>C[u]?`<small>&nbsp;${C[u]==='dead'?'не работает':'не проверил'}</small>`:'';
+const code=t=>`<div class="code"><pre${t.length>420?' class="long"':''}>${esc(t)}</pre><button type="button" data-copy>Копировать</button>${t.length>420?'<button type="button" data-more>Показать целиком</button>':''}</div>`;
+const link=l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener"${C[l[1]]==='dead'?' class="gone"':''}>${esc(l[0])}${mark(l[1])}</a>`;
+const addr=h=>{try{history.replaceState(null,'','#'+h)}catch{}};
+let sec='sdelali',filter='',cur='klip';
+
+function recipe(id){
+  cur=id;const r=R.find(x=>x.id===id);
+  for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.id===id);
+  $('recipe').innerHTML=`<h2>${esc(r.name)}</h2><p class="res">${esc(r.res)}</p>${pics(r.img)}
+  <ol class="strip">${r.steps.map(s=>`<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join('')}</ol>
+  <div class="under">
+  <div><h3>Настройки</h3><dl>${r.set.map(s=>`<div><dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd></div>`).join('')}</dl></div>
+  <div>${r.warn?`<h3>Сейчас не работает</h3><p style="margin-bottom:22px">${esc(r.warn)}</p>`:''}<h3>Чему научились</h3><p>${esc(r.lesson)}</p>
+  <p class="meta src">${esc(ST[r.st])}. Источник: ${esc(r.src)}</p></div>
+  ${r.code?`<div class="wide"><h3>Готовый текст</h3>${code(r.code)}</div>`:''}
+  </div>`;
+}
+const entry=i=>`<article class="e"><h3>${esc(i.t)}</h3><p class="t">${esc(i.d)}</p>${pics(i.img)}
+${i.rows?`<dl class="rows">${i.rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>`:''}
+${i.code?code(i.code):''}
+<p class="meta">${i.st==='g'?'':`<span class="st ${i.st}">${ST[i.st]}</span> `}${esc(i.src)}</p>
+${i.l.length?`<div class="ls">${i.l.map(link).join('')}</div>`:''}</article>`;
+const group=g=>`<div class="links"><h3>${esc(g.name)}</h3><p class="meta">${esc(g.src)}</p><ul>${g.l.map(l=>`<li><a href="${esc(l[1])}" target="_blank" rel="noopener"><b${C[l[1]]==='dead'?' class="gone"':''}>${esc(l[0])}</b><span>${esc(l[2])}</span>${mark(l[1])}</a></li>`).join('')}</ul></div>`;
+const err=x=>`<article class="e"><h3>${esc(x[0])}</h3><p class="t">${esc(x[1])}</p><p class="meta">${esc(x[2])}. ${esc(x[3])}</p></article>`;
+const RS={u:'использовали',m:'начали',w:'только смотрели',d:'бросили'};
+const repo=g=>`<div class="links"><h3>${esc(g.name)}</h3><ul>${g.l.map(l=>`<li><a href="https://github.com/${esc(l[0])}" target="_blank" rel="noopener"><b>${esc(l[0].split('/')[1])}</b><span>${esc(l[1])}</span><small class="r-${l[2]}">${RS[l[2]]}</small></a></li>`).join('')}</ul></div>`;
+const norm=s=>s.toLowerCase().replace(/ё/g,'е');
+const words=()=>norm($('q').value).split(/\s+/).filter(Boolean);
+const hit=(t,w)=>{const n=norm(t);return w.every(x=>n.includes(x))};
+function draw(){
+  const w=words(),all=w.length>0;
+  const ok=i=>(!filter||i.st===filter)&&(!all||hit([i.t,i.d,i.src,i.code||'',(i.rows||[]).flat().join(' '),i.l.flat().join(' ')].join(' '),w));
+  const groups=()=>filter?[]:L.map(g=>({...g,l:g.l.filter(l=>!all||hit(l.join(' ')+' '+g.name,w))})).filter(g=>g.l.length);
+  const errs=()=>filter?[]:E.filter(x=>!all||hit(x.join(' '),w));
+  const repos=()=>G.map(g=>({...g,l:g.l.filter(l=>(!filter||l[2]===filter)&&(!all||hit(l.join(' ')+' '+g.name,w)))})).filter(g=>g.l.length);
+  const sum=g=>g.reduce((x,y)=>x+y.l.length,0);
+  for(const a of $('nav').children){
+    const id=a.dataset.id,n=id==='ssylki'?sum(groups()):id==='repo'?sum(repos()):id==='oshibki'?errs().length:S.find(s=>s.id===id).items.filter(ok).length;
+    a.querySelector('i').textContent=n;a.setAttribute('aria-current',!all&&id===sec);
+  }
+  for(const b of $('chips').children)b.setAttribute('aria-pressed',b.dataset.f===filter);
+  let h='';
+  const rs=all?R.filter(x=>(!filter||x.st===filter)&&hit(JSON.stringify([x.name,x.res,x.steps,x.set,x.code||'',x.lesson]),w)):[];
+  if(rs.length)h+=`<section><h2>Рецепты</h2><div class="found">${rs.map(x=>`<button type="button" data-r="${x.id}">${esc(x.name)}</button>`).join('')}</div></section>`;
+  if(all||sec==='oshibki'){const x=errs();if(x.length||!all)h+=`<section id="s-oshibki"><h2>Ошибки</h2>${all?'':`<p class="lead">На чём уже споткнулись мы и авторы роликов, и чем это лечится.</p><div class="chips" id="tags">${TAGS.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===tag}">${t} ${E.filter(y=>y[2]===t).length}</button>`).join('')}</div>`}${(all?x:x.filter(y=>y[2]===tag)).map(err).join('')||'<p class="none">У ошибок нет такого фильтра. Нажми «Всё».</p>'}</section>`;}
+  if(all||sec==='repo'){const g=repos();if(g.length||!all)h+=`<section id="s-repo"><h2>Репозитории</h2>${all?'':'<p class="lead">Всё, что ставили или разбирали, в одном месте. Чужой код перед запуском прочитай.</p>'}${g.map(repo).join('')||'<p class="none">С таким фильтром здесь пусто. Нажми «Всё».</p>'}</section>`;}
+  for(const s of S){if(!all&&s.id!==sec)continue;const it=s.items.filter(ok);if(!it.length&&all)continue;
+    h+=`<section id="s-${s.id}"><h2>${esc(s.name)}</h2>${all?'':`<p class="lead">${esc(s.lead)}</p>`}${it.map(entry).join('')||'<p class="none">С таким фильтром здесь пусто. Нажми «Всё».</p>'}</section>`;}
+  if(all||sec==='ssylki'){const g=groups();if(g.length||!all)h+=`<section id="s-ssylki"><h2>Ссылки</h2>${all?'':'<p class="lead">То, чего нет в записях других разделов. «Не проверил» значит, что сайт не пустил проверку, а не что ссылка мёртвая.</p>'}${g.map(group).join('')||'<p class="none">У ссылок нет такого фильтра. Нажми «Всё».</p>'}</section>`;}
+  $('out').innerHTML=h||'<section><p class="none">Ничего не нашлось. Попробуй слово короче.</p></section>';
+}
+$('pick').innerHTML=R.map(r=>`<button type="button" data-id="${r.id}">${esc(r.name)}</button>`).join('');
+$('chips').innerHTML=[['','Всё'],['u','Использовали'],['m','Не запускали'],['w','Смотрели'],['d','Бросили']].map(f=>`<button type="button" data-f="${f[0]}">${f[1]}</button>`).join('');
+$('nav').innerHTML=S.map(s=>[s.id,s.name]).flatMap((s,i)=>i?[s]:[s,['oshibki','Ошибки'],['repo','Репозитории']]).concat([['ssylki','Ссылки']]).map(s=>`<a href="#${s[0]}" data-id="${s[0]}">${esc(s[1])}<i></i></a>`).join('');
+$('pick').onclick=e=>{const b=e.target.closest('button');if(b)open(b.dataset.id)};
+const open=id=>{recipe(id);addr('r-'+id);$('film').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('out').onclick=e=>{const b=e.target.closest('[data-r]');if(b)return open(b.dataset.r);const t=e.target.closest('[data-t]');if(t){tag=t.dataset.t;draw()}};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;draw()};
+$('q').oninput=draw;
+$('nav').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const w=words();
+  const go=document.getElementById('s-'+a.dataset.id);
+  if(w.length){if(go)go.scrollIntoView();return}
+  sec=a.dataset.id;addr(sec);draw();$('out').scrollIntoView()};
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-copy]'),m=e.target.closest('[data-more]');
+  if(m){const p=m.parentNode.querySelector('pre');m.textContent=p.classList.toggle('long')?'Показать целиком':'Свернуть'}
+  if(c){const p=c.parentNode.querySelector('pre');
+    const done=t=>{c.textContent=t;setTimeout(()=>c.textContent='Копировать',1800)};
+    const hand=()=>{p.classList.remove('long');getSelection().selectAllChildren(p);done('Выделил, скопируй')};
+    try{navigator.clipboard.writeText(p.textContent).then(()=>done('Скопировано'),hand)}catch{hand()}}
+});
+const h=location.hash.slice(1);
+if(['ssylki','repo','oshibki'].includes(h)||S.some(s=>s.id===h))sec=h;
+recipe(R.some(r=>'r-'+r.id===h)?h.slice(2):cur);draw();
+}
+</script>
+</body>
+</html>
