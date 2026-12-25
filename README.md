@@ -33,13 +33,17 @@ cp -r skills/* ~/.claude/skills/
 
 ## Скиллы
 
-| Скилл | Для чего | Как вызвать |
-|---|---|---|
-| `music-visual` | клип под трек от разметки до готового файла | `/music-visual` |
-| `cartoon-style` | стили мультика в Blender | `/cartoon-style` |
-| ink-wash-painting | живая китайская тушь | ставится с [GitHub](https://github.com/23ag1/ink-wash-painting-skill) |
-| site-teardown | разобрать сайт на приёмы | ставится с [GitHub](https://github.com/23ag1/site-teardown-skill) |
-| frontend-quality, visual-taste | вкус и проверка вёрстки | ставятся с [GitHub](https://github.com/23ag1/frontend-quality) |
+Все лежат в `skills` целиком, ставятся одной командой из шага 3. Вызываются косой чертой и именем, например `/music-visual`.
+
+| Скилл | Для чего |
+|---|---|
+| `music-visual` | клип под трек от разметки до готового файла |
+| `cartoon-style` | стили мультика в Blender |
+| `ink-wash-painting` | живая китайская тушь в браузере, внутри три готовые сцены ([отдельный репозиторий](https://github.com/23ag1/ink-wash-painting-skill)) |
+| `site-teardown` | разобрать чужой сайт на приёмы ([отдельный репозиторий](https://github.com/23ag1/site-teardown-skill)) |
+| `visual-taste` | цвет, шрифты, ритм, иерархия |
+| `frontend-quality` | проверка вёрстки в настоящем браузере ([отдельный репозиторий](https://github.com/23ag1/frontend-quality), там же агент-проверяющий) |
+| `frontend-performance` | почему страница тормозит и чем лечить |
 
 ## Честно о слабых местах
 
